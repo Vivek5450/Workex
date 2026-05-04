@@ -1,0 +1,877 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>report_abuse_list</key>
+        <value>Report Abuse</value>
+    </entry>
+    <entry>
+        <key>minimum_version_code</key>
+        <value>1</value>
+    </entry>
+    <entry>
+        <key>minimum_version_name</key>
+        <value>1.0</value>
+    </entry>
+    <entry>
+        <key>play_store_app_url</key>
+        <value>https://play.google.com/store/apps/details?id=com.workexjobapp</value>
+    </entry>
+    <entry>
+        <key>key_price_multiplier</key>
+        <value>1.00</value>
+    </entry>
+    <entry>
+        <key>key_price_decimal</key>
+        <value>2</value>
+    </entry>
+    <entry>
+        <key>whatsapp_support</key>
+        <value>+91 9513998959</value>
+    </entry>
+    <entry>
+        <key>support_number</key>
+        <value>+91 8792739818</value>
+    </entry>
+
+    <entry>
+        <key>email_support</key>
+        <value>support@workex.xyz</value>
+    </entry>
+    <entry>
+        <key>support_default_query</key>
+        <value>Hi, I’ve a query in mind. Could you please help me out with the same?</value>
+    </entry>
+    <entry>
+        <key>refer_and_earn_url</key>
+        <value>https://www.workex.jobs/blog/refer-and-earn-with-workex/</value>
+    </entry>
+    <entry>
+        <key>refund_policy_text</key>
+        <value>7 days Refund guaranteed if you do not receive relevant candidate response</value>
+    </entry>
+    <entry>
+        <key>android_job_posting_strings</key>
+        <value>
+            {"employment_type":[{"key":"FULL_TIME","value":"Full
+            Time"},{"key":"PART_TIME","value":"Part
+            Time"},{"key":"INTERNSHIP","value":"Internship"}],"shifts":[{"key":"DAY","value":"Day
+            Shift"},{"key":"NIGHT","value":"Night Shift"},{"key":"MORNING","value":"Morning
+            Shift"},{"key":"EVENING","value":"Evening
+            Shift"},{"key":"ROTATIONAL","value":"Rotational
+            Shift"}],"working_days":[{"key":"6","value":"6 days working"},{"key":"5","value":"5 days
+            working"},{"key":"4","value":"4 days
+            working"}],"salary_types":[{"key":"MONTHLY","value":"Per
+            Month"},{"key":"YEARLY","value":"Per
+            Year"}],"languages":["English","Hindi","Kannada","Tamil","Telugu","Malayalam","Bengali","Marathi"],"no_of_openings":["1-2","2-5","5-10","10+"],"perks":["Flexible
+            Working Hours","Insurance","Free Meals","Performance Incentives","Shift
+            Allowances","Food/Sodexo coupons","Health Insurance","Cab Facility (Pickup &amp;Drop)","Travel
+            allowance/petrol allowance","Over-time allowances","Performance-based appraisals","Bonus
+            - annual/half yearly/quarterly","Attendance
+            bonus"],"yearly_salary":["60000","75000","100000","125000","150000","175000","200000","250000","300000","350000","400000","450000","500000","600000","700000","800000","900000","1000000"],"monthly_salary":["5000","10000","15000","20000","25000","30000","35000","40000","45000","50000","55000","60000","65000","70000","75000","80000","85000","90000","95000","100000","125000","150000","175000","200000"],"expected_salary_range":["5000
+            - 10000","11000 - 15000","16000 - 20000","21000 - 25000","26000 - 30000","31000 -
+            35000","36000 - 40000","41000 - 45000","46000 - 50000","51000 - 55000","56000 -
+            60000","61000 - 65000","66000 - 70000","71000 - 75000","76000 - 80000","81000 -
+            85000","86000 - 90000","91000 - 95000","96000 - 100000"]}
+        </value>
+    </entry>
+    <entry>
+        <key>job_posting_result_strings</key>
+        <value>
+            {"en":{"ACTIVE":{"title":"Your Job is Live!","info":"You can now start receiving
+            applications and contacting the candidates for this job","button_text":"See All
+            Recommended Candidates","param_name":"RECOMMENDATION"},"ACTION_PENDING":{"title":"LOW or
+            NO credits 😐","info":"There are not enough credits in your wallet to take this job
+            live. Please buy/upgrade to a new plan to take this action","button_text":"Explore more
+            Plans","param_name":"BUY_PACKAGE"},"TO_BE_VERIFIED":{"title":"Job posted
+            successfully!","info":"Your job post is under review. It will be published in the next 3
+            hours if it matches the eligibility requirements !","button_text":"See All Recommended
+            Candidates","param_name":"RECOMMENDATION"}},"hi":{"ACTIVE":{"title":"आपकी नौकरी लाइव
+            है!","info":"अब आप आवेदन प्राप्त करना शुरू कर सकते हैं और इसके लिए उम्मीदवारों से संपर्क
+            कर सकते हैं काम","button_text":"सभी अनुशंसित उम्मीदवार
+            देखें","param_name":"RECOMMENDATION"},"ACTION_PENDING":{"title":"कम या कोई क्रेडिट नहीं
+            😐","info":"इस नौकरी को लाइव करने के लिए आपके वॉलेट में पर्याप्त क्रेडिट नहीं हैं। कृपया
+            इस क्रिया को करने के लिए किसी नई योजना को खरीदें / अपग्रेड करें","button_text":"अधिक
+            योजनाओं का अन्वेषण करें","param_name":"BUY_PACKAGE"},"TO_BE_VERIFIED":{"title":"नौकरी
+            सफलतापूर्वक पोस्ट की गई!","info":"आपके जॉब पोस्ट की समीक्षा चल रही है। यह अगले 3 घंटों
+            में प्रकाशित किया जाएगा यदि यह पात्रता आवश्यकताओं से मेल खाता है!","button_text":"सभी
+            अनुशंसित उम्मीदवार देखें","param_name":"RECOMMENDATION"}}}
+        </value>
+    </entry>
+    <entry>
+        <key>feedback_options</key>
+        <value>
+            {"employer":[{"key":"SHORTLIST","value":"Shortlist","vernacular":[{"key":"en","value":"Shortlist"},{"key":"hi","value":"शॉर्टलिस्ट"}]},{"key":"REJECT","value":"Rejected","vernacular":[{"key":"en","value":"Rejected"},{"key":"hi","value":"अस्वीकृत"}]},{"key":"CALL_AGAIN","value":"Call
+            Again","vernacular":[{"key":"en","value":"Call Again"},{"key":"hi","value":"दोबारा फोन
+            करें"}]},{"key":"HIRE","value":"Hired","vernacular":[{"key":"en","value":"Hired"},{"key":"hi","value":"काम
+            पर लगाया हुआ"}]}],"employee":[{"key":"REQUEST_INTERVIEW","value":"Request
+            Interview","vernacular":[{"key":"en","value":"Request
+            Interview"},{"key":"hi","value":"साक्षात्कार का अनुरोध
+            करें"}]},{"key":"REJECT_OFFER","value":"Reject","vernacular":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]},{"key":"CALL_AGAIN","value":"Call
+            Again","vernacular":[{"key":"en","value":"Call Again"},{"key":"hi","value":"दोबारा फोन
+            करें"}]}]}
+        </value>
+    </entry>
+    <entry>
+        <key>uxcam_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>help_page_configs</key>
+        <value>
+            [{"event_name":"FAQ","text_name":"faq","action_class":"com.workexjobapp.ui.activities.common.WebViewActivity","action_key":"WEBLINK_URL","action_value_recruiter":"https://workex.jobs/app-faq","action_value_candidate":"https://www.workex.jobs/blog/faq-candidate/","action_value_staff":"https://staging.workex.ai/app-faq","arrow_visibility":1},{"event_name":"TERMS_AND_CONDITIONS","text_name":"tAndC","action_class":"com.workexjobapp.ui.activities.common.WebViewActivity","action_key":"WEBLINK_URL","action_value_recruiter":"https://panel.workex.jobs/tnc","action_value_candidate":"https://panel.workex.jobs/tnc","action_value_staff":"https://panel.workex.jobs/tnc","arrow_visibility":1}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_job_stats_label_mapping</key>
+        <value>
+            [{"__comment":"This is the mapping that dictates the arrangement of stats in recruiter
+            job list card. key -> the job application status key; values -> vernacular values to be
+            displayed; url -> icon link; action -> the ats tab this stat should open; priority ->
+            priority of this stat; sub_action -> the application state filter that this stat should
+            apply in ats tabs. Works only for the latest
+            build"},{"key":"CALL_AGAIN","values":[{"key":"en","value":"Candidates to be called
+            today"}],"url":"https://storage.googleapis.com/wxproperties/job_card_stat_icons/call_again_08_04_2020.png","action":"CONTACTED","sub_action":"CALL_AGAIN","priority":1},{"key":"SHORTLISTED","values":[{"key":"en","value":"Candidates
+            to be
+            interviewed"}],"url":"https://storage.googleapis.com/wxproperties/job_card_stat_icons/interview_08_04_2020.png","action":"CONTACTED","sub_action":"SHORTLISTED","priority":2},{"key":"APPLIED","values":[{"key":"en","value":"Candidates
+            interested in your
+            job"}],"url":"https://storage.googleapis.com/wxproperties/job_card_stat_icons/contacted_08_04_2020.png","action":"CONTACTED","sub_action":"APPLIED","priority":3},{"key":"HIRED","values":[{"key":"en","value":"Candidates
+            hired so
+            far"}],"url":"https://storage.googleapis.com/wxproperties/job_card_stat_icons/recommended_candidates_08_04_2020.png","action":"DECIDED","sub_action":"HIRED","priority":4},{"key":"RECOMMENDED_CANDIDATES","values":[{"key":"en","value":"Outstanding
+            candidates for your
+            job"}],"url":"https://storage.googleapis.com/wxproperties/job_card_stat_icons/search_08_04_2020.png","action":"RECOMMENDED","priority":5},{"key":"SEARCH","values":[{"key":"en","value":"Search
+            candidates for this
+            job"}],"url":"https://storage.googleapis.com/wxproperties/job_card_stat_icons/search_08_04_2020.png","action":"SEARCH_CANDIDATES","priority":6}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_job_list_card_style</key>
+        <value>
+            [{"__comment":"This dictates the style of the job card in recruiter chat
+            list"},{"state":"ACTIVE","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#009688","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"3","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]},{"state":"TO_BE_VERIFIED","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#fbc02d","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"3","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]},{"state":"REJECTED","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#c62828","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"0","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]},{"state":"HIRED","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#000000","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"0","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]},{"state":"CLOSED","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#000000","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"0","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]},{"state":"PAUSED","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#fbc02d","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"3","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]},{"state":"ACTION_PENDING","text_color_primary":"#000000","text_color_secondary":"#979797","state_background_color":"#fbc02d","state_text_color":"#FFFFFF","job_info_background_color":"#FFFFFF","show_additional_job_info":"false","max_visible_stats":"3","stats_style":[{"key":"CALL_AGAIN","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SHORTLISTED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"APPLIED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"HIRED","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"RECOMMENDED_CANDIDATES","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"},{"key":"SEARCH","text_color":"#000000","elevation":2,"background_color":"#FFFFFF"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_job_state_label_mapping</key>
+        <value>
+            [{"key":"ACTIVE","parent_state":"Active","values":[{"key":"english","value":"Active"}]},{"key":"TO_BE_VERIFIED","parent_state":"Inactive","values":[{"key":"english","value":"Under
+            Review"}]},{"key":"PAUSED","parent_state":"Inactive","values":[{"key":"english","value":"Inactive"}]},{"key":"ACTION_PENDING","parent_state":"Inactive","values":[{"key":"english","value":"Inactive"}]},{"key":"REJECTED","parent_state":"Inactive","values":[{"key":"english","value":"Rejected"}]},{"key":"HIRED","parent_state":"Closed","values":[{"key":"english","value":"Hiring
+            Complete"}]},{"key":"CLOSED","parent_state":"Closed","values":[{"key":"english","value":"Admin
+            Closed"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_money_warning</key>
+        <value>
+            [{"language_key":"en","title":"Warning","message":"We DO NOT encourage any recruiter to
+            seek money from any candidate during the hiring process. If found to be indulging in
+            such an activity, the recruiter would be banned from our platform and reported to
+            authorities.","positive_action":"Ok, got
+            it","disabled":"false","cancelable":"false","repeat_time_interval_days":"1"},{"language_key":"hi","title":"चेतावनी","message":"हम
+            भर्ती प्रक्रिया के दौरान किसी भी उम्मीदवार से पैसे लेने के लिए किसी भी भर्ती को
+            प्रोत्साहित नहीं करते हैं। अगर इस तरह की गतिविधि में लिप्त पाया जाता है, तो भर्तीकर्ता
+            को हमारे मंच से प्रतिबंधित कर दिया जाएगा और अधिकारियों को सूचना दी
+            जाएगी।","positive_action":"ठीक मिल
+            गया","disabled":"false","cancelable":"false","repeat_time_interval_days":"1"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_money_warning</key>
+        <value>
+            [{"language_key":"en","title":"Warning","message":"There are fraudsters who act as
+            recruiters and demand for money in return for providing you the job. DO NOT engage with
+            them or pay any money. We strictly discourage such acts. If you come across any such
+            issue, please feel free to REPORT and BLOCK the profile immediately with necessary
+            reasoning (if needed).","positive_action":"Ok, got
+            it","disabled":"false","cancelable":"false","repeat_time_interval_days":"1"},{"language_key":"hi","title":"चेतावनी","message":"ऐसे
+            धोखेबाज हैं जो भर्ती करने वाले के रूप में कार्य करते हैं और आपको नौकरी प्रदान करने के
+            बदले में पैसे की मांग करते हैं। उनके साथ संलग्न न करें और न ही कोई पैसा दें। हम ऐसे
+            कृत्यों को कड़ाई से हतोत्साहित करते हैं। यदि आप इस तरह के किसी भी मुद्दे पर आते हैं, तो
+            कृपया आवश्यक रीजनिंग (यदि आवश्यक हो) के साथ प्रोफ़ाइल को तुरंत रीपोर्ट और ब्लॉक
+            करें।","positive_action":"ठीक मिल
+            गया","disabled":"false","cancelable":"false","repeat_time_interval_days":"1"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>hiring_feedback_dialog</key>
+        <value>
+            [{"language_key":"en","title":"Hiring Completed!","message":"We are thrilled to know
+            that you have finished hiring. Please rate our service. We look forward to helping you
+            out with your hiring needs in the future too! :D","positive_action":"Rate and
+            Close","negative_action":"Cancel"},{"language_key":"hi","title":"हायरिंग पूरा हो
+            गया!","message":"हमें बहुत ख़ुशी है की आपकी हायरिंग पूरी हो गयी है। हमारी सेवाओं के बारे
+            में अपनी राय दें, हम कोसिस करेंगे की भविष्य में भी आपकी हायरिंग जरूरतों को पूरा करने में
+            आपकी मदद करें। :D","positive_action":"रेटिंग दें","negative_action":"कैंसिल करें"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>job_paused_dialog</key>
+        <value>
+            [{"language_key":"en","title":"Job Hidden","message":"Your job will no longer appear in
+            job search. You can activate to start receiving applications
+            anytime","positive_action":"Ok, got it","disabled":"false","cancelable":"true"}]
+        </value>
+    </entry>
+    <entry>
+        <key>app_languages</key>
+        <value>
+            [{"key":"en","value":"English","default_value":"English","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_english.png"},{"key":"hi","value":"हिन्दी","default_value":"Hindi","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_hindi.png"},{"key":"he","value":"Hinglish","default_value":"Hinglish","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_hinglish.png"},{"key":"bn","value":"বাংলা","default_value":"Bengali","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_bengali.png"},{"key":"gu","value":"ગુજરાતી","default_value":"Gujarati","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_gujarati.png"},{"key":"kn","value":"ಕನ್ನಡ","default_value":"Kannada","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_kannada.png"},{"key":"ml","value":"മലയാളം","default_value":"Malayalam","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_malayalam.png"},{"key":"mr","value":"मराठी","default_value":"Marathi","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_marathi.png"},{"key":"ta","value":"தமிழ்","default_value":"Tamil","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_tamil.png"},{"key":"te","value":"తెలుగు","default_value":"Telugu","image_url":"https://storage.googleapis.com/wx_app_language_icons/app_language_telegu.png"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>support_config</key>
+        <value>
+            {"employer":{"support_type":"BOT","support_number":"+91
+            9513998959","support_default_query":[{"key":"en","value":"Hi, I’ve a query in mind.
+            Could you please help me out with the same?"},{"key":"hi","value":"Hi, मुझे कुछ सवाल
+            पूछने हैं। क्या आप मेरी मदद कर सकते हैं?"},{"key":"bn","value":"Hi, I’ve a query in
+            mind. Could you please help me out with the same?"},{"key":"gu","value":"Hi, I’ve a
+            query in mind. Could you please help me out with the same?"},{"key":"kn","value":"Hi,
+            I’ve a query in mind. Could you please help me out with the
+            same?"},{"key":"mr","value":"Hi, I’ve a query in mind. Could you please help me out with
+            the same?"},{"key":"ta","value":"Hi, I’ve a query in mind. Could you please help me out
+            with the same?"},{"key":"te","value":"Hi, I’ve a query in mind. Could you please help me
+            out with the
+            same?"}],"bot_url":"https://bot.workex.ai/bot/4014445f-b0a3-4d73-9ab7-07c057efc0f3?"},"employee":{"support_type":"WHATSAPP","support_number":"+91
+            9513998959","support_default_query":[{"key":"en","value":"Hi, I’ve a query in mind.
+            Could you please help me out with the same?"},{"key":"hi","value":"Hi, मुझे कुछ सवाल
+            पूछने हैं। क्या आप मेरी मदद कर सकते हैं?"},{"key":"bn","value":"Hi, I’ve a query in
+            mind. Could you please help me out with the same?"},{"key":"gu","value":"Hi, I’ve a
+            query in mind. Could you please help me out with the same?"},{"key":"kn","value":"Hi,
+            I’ve a query in mind. Could you please help me out with the
+            same?"},{"key":"mr","value":"Hi, I’ve a query in mind. Could you please help me out with
+            the same?"},{"key":"ta","value":"Hi, I’ve a query in mind. Could you please help me out
+            with the same?"},{"key":"te","value":"Hi, I’ve a query in mind. Could you please help me
+            out with the
+            same?"}],"bot_url":"https://bot.workex.ai/bot/4014445f-b0a3-4d73-9ab7-07c057efc0f3?"},"staff":{"support_type":"WHATSAPP","support_number":"+91
+            9513998959","support_default_query":[{"key":"en","value":"Hi, I’ve a query in mind.
+            Could you please help me out with the same?"},{"key":"hi","value":"Hi, मुझे कुछ सवाल
+            पूछने हैं। क्या आप मेरी मदद कर सकते हैं?"},{"key":"bn","value":"Hi, I’ve a query in
+            mind. Could you please help me out with the same?"},{"key":"gu","value":"Hi, I’ve a
+            query in mind. Could you please help me out with the same?"},{"key":"kn","value":"Hi,
+            I’ve a query in mind. Could you please help me out with the
+            same?"},{"key":"mr","value":"Hi, I’ve a query in mind. Could you please help me out with
+            the same?"},{"key":"ta","value":"Hi, I’ve a query in mind. Could you please help me out
+            with the same?"},{"key":"te","value":"Hi, I’ve a query in mind. Could you please help me
+            out with the
+            same?"}],"bot_url":"https://bot.workex.ai/bot/4014445f-b0a3-4d73-9ab7-07c057efc0f3?"}}
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_chat_list_job_application_state_action_mapping</key>
+        <value>
+            [{"state":"SHORTLISTED","actions":[]},{"state":"CALL_AGAIN","actions":[{"action":"REQUEST_INTERVIEW","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REQUEST_INTERVIEW"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Request
+            Interview"},{"key":"hi","value":"साक्षात्कार का अनुरोध
+            करें"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT_OFFER"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"APPLIED","actions":[]},{"state":"INTERVIEW_REQUESTED","actions":[]},{"state":"REJECTED","actions":[]},{"state":"OFFER_REJECTED","actions":[{"action":"REOPEN","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"RE_OPEN"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Re-open
+            Application"},{"key":"hi","value":"एप्लिकेशन को फिर से
+            खोलें"}]}]},{"state":"HIRED","actions":[]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_chat_list_job_application_state_action_mapping</key>
+        <value>
+            [{"state":"SHORTLISTED","actions":[{"action":"HIRE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"HIRE"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Hire"},{"key":"hi","value":"काम
+            पर
+            रखा"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"CALL_AGAIN","actions":[{"action":"SHORTLIST","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"SHORTLIST"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Shortlist"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"APPLIED","actions":[{"action":"SHORTLIST","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"SHORTLIST"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Shortlist"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"INTERVIEW_REQUESTED","actions":[{"action":"SHORTLIST","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"SHORTLIST"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Shortlist"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"REJECTED","actions":[{"action":"REOPEN","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"RE_OPEN"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Re-open
+            Application"},{"key":"hi","value":"एप्लिकेशन को फिर से
+            खोलें"}]}]},{"state":"OFFER_REJECTED","actions":[]},{"state":"HIRED","actions":[]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_chat_list_card_label</key>
+        <value>
+            {"detail_1_label":[{"key":"en","value":"Monthly Salary"},{"key":"hi","value":"मासिक
+            वेतन"}],"detail_2_label":[{"key":"en","value":"Employment
+            Type"},{"key":"hi","value":"रोजगार के प्रकार"}],"link_label":[{"key":"en","value":"View
+            job details >"},{"key":"hi","value":"नौकरी का विवरण देखें
+            >"}],"new_label":[{"key":"en","value":"New"},{"key":"hi","value":"नया"}],"timestamp_label":[{"key":"en","value":"Application
+            created on "},{"key":"hi","value":"पर बनाया गया आवेदन "}]}
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_chat_list_card_label</key>
+        <value>
+            {"detail_1_label":[{"key":"en","value":"Qualification"},{"key":"hi","value":"शिक्षा"}],"detail_2_label":[{"key":"en","value":"Total
+            Experience"},{"key":"hi","value":"कुल अनुभव"}],"link_label":[{"key":"en","value":"View
+            full resume >"},{"key":"hi","value":"प्रोफ़ाइल देखें
+            >"}],"new_label":[{"key":"en","value":"New"},{"key":"hi","value":"नया"}],"timestamp_label":[{"key":"en","value":"Application
+            created on "},{"key":"hi","value":"पर बनाया गया आवेदन "}]}
+        </value>
+    </entry>
+
+    <entry>
+        <key>job_application_state_colors</key>
+        <value>
+            [{"key":"SHORTLISTED","value":"#2269FF"},{"key":"CALL_AGAIN","value":"#23BB72"},{"key":"INTERVIEW_REQUESTED","value":"#37486E"},{"key":"APPLIED","value":"#37486E"},{"key":"HIRED","value":"#0091FF"},{"key":"REJECTED","value":"#E02020"},{"key":"OFFER_REJECTED","value":"#E02020"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>job_application_state_filter_label_mapping</key>
+        <value>
+            [{"__comment":"This the mapping of the display values of filter elements in chat list
+            page. This exists to support vernacular design, when that
+            arrives"},{"key":"ALL","values":[{"key":"en","value":"All"},{"key":"hi","value":"सारे"}]},{"key":"SHORTLISTED","values":[{"key":"en","value":"Shortlisted"},{"key":"hi","value":"शॉर्टलिस्ट
+            किये हुए"}]},{"key":"CALL_AGAIN","values":[{"key":"en","value":"Call
+            Again"},{"key":"hi","value":"दोबारा कॉल
+            करें"}]},{"key":"INTERVIEW_REQUESTED","values":[{"key":"en","value":"Interview\nRequested"},{"key":"hi","value":"इंटरव्यू
+            का\nअनुरोध किया
+            है"}]},{"key":"APPLIED","values":[{"key":"en","value":"Applied"},{"key":"hi","value":"अप्लाई
+            किये
+            हुए"}]},{"key":"HIRED","values":[{"key":"en","value":"Hired"},{"key":"hi","value":"भर्ती
+            किये
+            हुए"}]},{"key":"REJECTED","values":[{"key":"en","value":"Rejected"},{"key":"hi","value":"रिजेक्ट
+            किये हुए"}]},{"key":"OFFER_REJECTED","values":[{"key":"en","value":"Offer
+            rejected"},{"key":"hi","value":"ऑफर रिजेक्ट हो गया"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>filter_key_job_application_state_mapping</key>
+        <value>
+            [{"__comment:":"This the mapping of the states that each filter element in the chat list
+            page maps to. Eg. When the user selects 'Rejected', he should see both 'Rejected' and
+            'Offer Rejected'. Rejected -> [Rejected, Offer Rejected] (All is a special
+            case)"},{"key":"SHORTLISTED","values":[{"key":"SHORTLISTED"}]},{"key":"CALL_AGAIN","values":[{"key":"CALL_AGAIN"}]},{"key":"INTERVIEW_REQUESTED","values":[{"key":"INTERVIEW_REQUESTED"}]},{"key":"APPLIED","values":[{"key":"APPLIED"}]},{"key":"HIRED","values":[{"key":"HIRED"}]},{"key":"REJECTED","values":[{"key":"REJECTED"},{"key":"OFFER_REJECTED"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_ats_tabs_label_mapping</key>
+        <value>
+            [{"__comment":"This is the mapping of the tabs in my candidates section of the
+            app(recruiter side) to vernacular labels. priority denotes the index of the tab, 0 being
+            the left most
+            tab"},{"key":"RECOMMENDED","priority":"0","values":[{"key":"en","value":"Suggestions"},{"key":"hi","value":"सुझाव"}]},{"key":"CONTACTED","priority":"1","values":[{"key":"en","value":"Applications"},{"key":"hi","value":"एप्लिकेशन"}]},{"key":"DECIDED","priority":"2","values":[{"key":"en","value":"Hired/Rejected"},{"key":"hi","value":"काम
+            पर रखा/अस्वीकृत"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_ats_tabs_label_mapping</key>
+        <value>
+            [{"__comment":"This is the mapping of the tabs in interviews section of the
+            app(candidates side) to vernacular labels. priority denotes the index of the tab, 0
+            being the left most
+            tab"},{"key":"CONTACTED","priority":"0","values":[{"key":"en","value":"Applications"},{"key":"hi","value":"एप्लिकेशन"}]},{"key":"DECIDED","priority":"1","values":[{"key":"en","value":"Interviews"},{"key":"hi","value":"साक्षात्कार"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_ats_tab_to_application_state_mapping</key>
+        <value>
+            [{"__comment":"This json is the configuration for each chat list fragment. Variables::
+            (key: the key for the fragment), (action: specific action that this fragment should
+            perform, can be HIDE_BOUND_FILTER or SHOW_BOUND_FILTER), (values: the list of states of
+            job application fitler that should be present in this fragment). This is the config for
+            recruiter
+            side."},{"key":"CONTACTED","action":"SHOW_BOUND_FILTER","values":[{"key":"ALL"},{"key":"SHORTLISTED"},{"key":"CALL_AGAIN"},{"key":"APPLIED"},{"key":"INTERVIEW_REQUESTED"}]},{"key":"DECIDED","action":"HIDE_BOUND_FILTER","values":[{"key":"ALL"},{"key":"HIRED"},{"key":"REJECTED"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_ats_tab_to_application_state_mapping</key>
+        <value>
+            [{"__comment":"This json is the configuration for each chat list fragment. Variables::
+            (key: the key for the fragment), (action: specific action that this fragment should
+            perform, can be HIDE_BOUND_FILTER or SHOW_BOUND_FILTER), (values: the list of states of
+            job application fitler that should be present in this fragment). This is the config for
+            candidate
+            side."},{"key":"CONTACTED","action":"HIDE_BOUND_FILTER","values":[{"key":"ALL"},{"key":"SHORTLISTED"},{"key":"CALL_AGAIN"},{"key":"APPLIED"},{"key":"INTERVIEW_REQUESTED"}]},{"key":"DECIDED","action":"HIDE_BOUND_FILTER","values":[{"key":"ALL"},{"key":"HIRED"},{"key":"REJECTED"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_chat_messaging_quick_actions_to_job_application_state_action_mapping</key>
+        <value>
+            [{"state":"SHORTLISTED","actions":[{"action":"DOCUMENT_MESSAGE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Send
+            Resume"},{"key":"hi","value":"पुनः आरंभ करें
+            भेजें"}]},{"action":"VIEW_JOB","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"1","icon_url":"","labels":[{"key":"en","value":"View
+            Job"},{"key":"hi","value":" जॉब
+            देखें"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT_OFFER"},"index":"2","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"CALL_AGAIN","actions":[{"action":"REQUEST_INTERVIEW","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REQUEST_INTERVIEW"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Request
+            Interview"},{"key":"hi","value":"साक्षात्कार का अनुरोध
+            करें"}]},{"action":"DOCUMENT_MESSAGE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Send
+            Resume"},{"key":"hi","value":"पुनः आरंभ करें
+            भेजें"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT_OFFER"},"index":"2","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]}]},{"state":"APPLIED","actions":[]},{"state":"INTERVIEW_REQUESTED","actions":[{"action":"DOCUMENT_MESSAGE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Send
+            Resume"},{"key":"hi","value":"पुनः आरंभ करें
+            भेजें"}]},{"action":"VIEW_JOB","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"1","icon_url":"","labels":[{"key":"en","value":"View
+            Job"},{"key":"hi","value":" जॉब
+            देखें"}]}]},{"state":"REJECTED","actions":[]},{"state":"OFFER_REJECTED","actions":[{"action":"REOPEN","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"RE_OPEN"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Re-open
+            Application"},{"key":"hi","value":"एप्लिकेशन को फिर से
+            खोलें"}]},{"action":"VIEW_JOB","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"0","icon_url":"","labels":[{"key":"en","value":"View
+            Job"},{"key":"hi","value":" जॉब देखें"}]}]},{"state":"HIRED","actions":[]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_chat_messaging_quick_actions_to_job_application_state_action_mapping</key>
+        <value>
+            [{"state":"SHORTLISTED","actions":[{"action":"HIRE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"HIRE"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Hire"},{"key":"hi","value":"काम
+            पर
+            रखा"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]},{"action":"VIEW_PROFILE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"2","icon_url":"","labels":[{"key":"en","value":"View
+            Profile"},{"key":"hi","value":"प्रोफ़ाइल
+            देखें"}]}]},{"state":"CALL_AGAIN","actions":[{"action":"HIRE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"HIRE"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Hire"},{"key":"hi","value":"काम
+            पर
+            रखा"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]},{"action":"SHORTLIST","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"SHORTLIST"},"index":"2","icon_url":"","labels":[{"key":"en","value":"Shortlist"}]}]},{"state":"APPLIED","actions":[{"action":"HIRE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"HIRE"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Hire"},{"key":"hi","value":"काम
+            पर
+            रखा"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]},{"action":"SHORTLIST","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"SHORTLIST"},"index":"2","icon_url":"","labels":[{"key":"en","value":"Shortlist"}]}]},{"state":"INTERVIEW_REQUESTED","actions":[{"action":"HIRE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"HIRE"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Hire"},{"key":"hi","value":"काम
+            पर
+            रखा"}]},{"action":"REJECT","type":"in-app","style":{"text_color":"#E02020","background_color":"#FFFFFF"},"meta":{"intermediate_state":"REJECT"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Reject"},{"key":"hi","value":"अस्वीकृत"}]},{"action":"SHORTLIST","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"SHORTLIST"},"index":"2","icon_url":"","labels":[{"key":"en","value":"Shortlist"}]}]},{"state":"REJECTED","actions":[{"action":"REOPEN","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"meta":{"intermediate_state":"RE_OPEN"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Re-open
+            Application"},{"key":"hi","value":"एप्लिकेशन को फिर से
+            खोलें"}]},{"action":"VIEW_PROFILE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"2","icon_url":"","labels":[{"key":"en","value":"View
+            Profile"},{"key":"hi","value":" प्रोफ़ाइल
+            देखें"}]}]},{"state":"OFFER_REJECTED","actions":[]},{"state":"HIRED","actions":[{"action":"LOCATION_MESSAGE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"0","icon_url":"","labels":[{"key":"en","value":"Send
+            Location"},{"key":"hi","value":"स्थान
+            भेजें"}]},{"action":"DOCUMENT_MESSAGE","type":"in-app","style":{"text_color":"#37486E","background_color":"#FFFFFF"},"index":"1","icon_url":"","labels":[{"key":"en","value":"Send
+            Document"},{"key":"hi","value":" दस्तावेज़ भेजें"}]}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_reject_application_warning_dialog</key>
+        <value>
+            [{"language_key":"en","title":"Are you sure?","message":"You will stop receiving any
+            sort of interaction from this candidate if you reject them. However, you can 'Reopen
+            Application' to enable incoming and outgoing communication again. Do you still want to
+            proceed?","positive_action":"YES","negative_action":"NO","cancelable":"false"},{"language_key":"hi","title":"क्या
+            आप चुनाव यही है?","message":"अगर अपने इस कैंडिडेट को रिजेक्ट किया उसके बाद इससे आपकी बात
+            समाप्त हो जाएगी. हलाकि, आप दुबारा उनसे संपर्क कर सकते है 'Reopen Application' कर
+            के.lक्या आपका अब भी यही विचार
+            है?","positive_action":"हाँ","negative_action":"ना","cancelable":"false"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_reject_application_warning_dialog</key>
+        <value>
+            [{"language_key":"en","title":"Are you sure?","message":"You will stop receiving any
+            sort of interaction from this recruiter if you reject their offer. However, you can
+            'Reopen Application' to enable incoming and outgoing communication again. Do you still
+            want to
+            proceed?","positive_action":"YES","negative_action":"NO","cancelable":"false"},{"language_key":"hi","title":"क्या
+            आप चुनाव यही है?","message":"आप इस रिक्रूइटेर से सभी तरीके के सम्बन्ध खत्म कर सकते हैं।
+            हलाकि, आप दुबारा उनसे संपर्क कर सकते है 'Reopen Application' कर के.lक्या आपका अब भी यही
+            विचार है?","positive_action":"हाँ","negative_action":"नहीं","cancelable":"false"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>hire_application_warning_dialog</key>
+        <value>
+            [{"language_key":"en","title":"Congratulations!","message":"We're really happy you've
+            found the right candidate for the job. By doing this, the candidate would be marked as
+            hired and moved to hired/rejected
+            tab.","positive_action":"Continue","negative_action":"Cancel","cancelable":"false"},
+            {"language_key":"hi","title":"Congratulations!","message":"ऐसा करने से ये कैंडिडेट
+            हायर्ड मार्क हो जाएगा और भर्ती किये हुए/रिजेक्ट किये हुए टैब में डाल दिया
+            जाएगा|","positive_action":"कंटिन्यू करें","negative_action":"कैंसिल
+            करें","cancelable":"false"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>rec_call_feedback_cancelable</key>
+        <value>
+            false
+        </value>
+    </entry>
+
+    <entry>
+        <key>cand_call_feedback_cancelable</key>
+        <value>
+            true
+        </value>
+    </entry>
+
+    <entry>
+        <key>employment_type_vernacular_labels</key>
+        <value>
+            [{"key":"FULL_TIME","values":[{"key":"en","value":"Full
+            Time"}]},{"key":"PART_TIME","values":[{"key":"en","value":"Part Time"}]}]
+        </value>
+    </entry>
+    <entry>
+        <key>ntf_rpt_tkn</key>
+        <value>
+            trial_token
+        </value>
+    </entry>
+
+    <entry>
+        <key>osm_tkn</key>
+        <value>XEondsSFVQUOBn55MtMKIanYH1K2lr6CAO7rrPb1I6gH0nKGCSbzmLh4OMufyUNB1k7FlPWgfhfGegPl34rRu691tBtbYmxcPhVllhl9rTeHZUnJeUB0L4O7psOP1bfY1iz9fp2jEAEWMz</value>
+    </entry>
+
+    <!--    ntf_rpt_tkn : trial_token -->
+    <!--    ntf_rpt_tkn : j2BXoZXfvOAfETzLWZB4fr6OmKr5TLzUgZI6b6INcSXMCj43x5zbxKq7BZksEgBK -->
+
+    <entry>
+        <key>gst_state_list</key>
+        <value>
+            [{"number":"35","key":"AN","value":"Andaman and Nicobar
+            Islands"},{"number":"28","key":"AP","value":"Andhra
+            Pradesh"},{"number":"12","key":"AR","value":"Arunachal
+            Pradesh"},{"number":"18","key":"AS","value":"Assam"},{"number":"10","key":"BR","value":"Bihar"},{"number":"04","key":"CG","value":"Chandigarh"},{"number":"22","key":"CH","value":"Chhattisgarh"},{"number":"26","key":"DN","value":"Dadra
+            and Nagar Haveli"},{"number":"25","key":"DD","value":"Daman and
+            Diu"},{"number":"07","key":"DL","value":"Delhi"},{"number":"30","key":"GA","value":"Goa"},{"number":"24","key":"GJ","value":"Gujarat"},{"number":"06","key":"HR","value":"Haryana"},{"number":"02","key":"HP","value":"Himachal
+            Pradesh"},{"number":"01","key":"JK","value":"Jammu and
+            Kashmir"},{"number":"20","key":"JH","value":"Jharkhand"},{"number":"29","key":"KA","value":"Karnataka"},{"number":"32","key":"KL","value":"Kerala"},{"number":"38","key":"LA","value":"Ladakh"},{"number":"31","key":"LD","value":"Lakshadweep
+            Islands"},{"number":"23","key":"MP","value":"Madhya
+            Pradesh"},{"number":"27","key":"MH","value":"Maharashtra"},{"number":"14","key":"MN","value":"Manipur"},{"number":"17","key":"ML","value":"Meghalaya"},{"number":"15","key":"MZ","value":"Mizoram"},{"number":"13","key":"NL","value":"Nagaland"},{"number":"21","key":"OR","value":"Odisha"},{"number":"34","key":"PY","value":"Pondicherry"},{"number":"03","key":"PB","value":"Punjab"},{"number":"08","key":"RJ","value":"Rajasthan"},{"number":"11","key":"SK","value":"Sikkim"},{"number":"33","key":"TN","value":"Tamil
+            Nadu"},{"number":"36","key":"TS","value":"Telangana"},{"number":"16","key":"TR","value":"Tripura"},{"number":"09","key":"UP","value":"Uttar
+            Pradesh"},{"number":"05","key":"UT","value":"Uttarakhand"},{"number":"19","key":"WB","value":"West
+            Bengal"}]
+        </value>
+    </entry>
+    <entry>
+        <key>is_billing_detail_editable</key>
+        <value>
+            false
+        </value>
+    </entry>
+
+    <entry>
+        <key>intermediate_state_to_application_state_mapping</key>
+        <value>
+            [{"__comment":"This is the mapping of intermediate states (that the app sends in PUT
+            requests) to the states which the applications move into for those intermediate
+            states"},{"key":"SHORTLIST","value":"SHORTLISTED"},{"key":"REJECT_OFFER","value":"OFFER_REJECTED"},{"key":"HIRE","value":"HIRED"},{"key":"REJECT","value":"REJECTED"},{"key":"REQUEST_INTERVIEW","value":"INTERVIEW_REQUESTED"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>log_vizury_rec_events</key>
+        <value>
+            false
+        </value>
+    </entry>
+
+    <entry>
+        <key>log_vizury_cand_events</key>
+        <value>
+            false
+        </value>
+    </entry>
+
+    <entry>
+        <key>log_vizury_pre_login_events</key>
+        <value>
+            false
+        </value>
+    </entry>
+
+    <entry>
+        <key>log_facebook_rec_events</key>
+        <value>
+            true
+        </value>
+    </entry>
+
+    <entry>
+        <key>log_facebook_cand_events</key>
+        <value>
+            true
+        </value>
+    </entry>
+    <entry>
+        <key>enable_inapp_without_login</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>places_search_api</key>
+        <value>OSM</value>
+    </entry>
+
+    <entry>
+        <key>enum_job_type</key>
+        <value>
+            [{"key":"FULL_TIME","values":[{"key":"en","value":"Full
+            Time"}]},{"key":"PART_TIME","values":[{"key":"en","value":"Part
+            Time"}]},{"key":"INTERNSHIP","values":[{"key":"en","value":"Internship"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_working_shits</key>
+        <value>
+            [{"key":"DAY","values":[{"key":"en","value":"Day
+            Shift"}]},{"key":"NIGHT","values":[{"key":"en","value":"Night
+            Shift"}]},{"key":"MORNING","values":[{"key":"en","value":"Morning
+            Shift"}]},{"key":"EVENING","values":[{"key":"en","value":"Evening
+            Shift"}]},{"key":"ROTATIONAL","values":[{"key":"en","value":"Rotational Shift"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_no_of_working_days</key>
+        <value>
+            [{"key":"6","values":[{"key":"en","value":"6 days
+            working"}]},{"key":"5","values":[{"key":"en","value":"5 days
+            working"}]},{"key":"4","values":[{"key":"en","value":"4 days working"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_salary_type</key>
+        <value>
+            [{"key":"MONTHLY","values":[{"key":"en","value":"Per
+            Month"}]},{"key":"YEARLY","values":[{"key":"en","value":"Per Year"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_languages</key>
+        <value>
+            [{"key":"English","values":[{"key":"en","value":"English"}]},{"key":"Hindi","values":[{"key":"en","value":"Hindi"}]},{"key":"Kannada","values":[{"key":"en","value":"Kannada"}]},{"key":"Tamil","values":[{"key":"en","value":"Tamil"}]},{"key":"Telugu","values":[{"key":"en","value":"Telugu"}]},{"key":"Malayalam","values":[{"key":"en","value":"Malayalam"}]},{"key":"Bengali","values":[{"key":"en","value":"Bengali"}]},{"key":"Marathi","values":[{"key":"en","value":"Marathi"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_no_of_openings</key>
+        <value>
+            [{"key":"1-2","values":[{"key":"en","value":"1-2"}]},{"key":"2-5","values":[{"key":"en","value":"2-5"}]},{"key":"5-10","values":[{"key":"en","value":"5-10"}]},{"key":"10+","values":[{"key":"en","value":"10+"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_perks</key>
+        <value>
+            [{"key":"Flexible Working Hours","values":[{"key":"en","value":"Flexible Working
+            Hours"}]},{"key":"Insurance","values":[{"key":"en","value":"Insurance"}]},{"key":"Free
+            Meals","values":[{"key":"en","value":"Free Meals"}]},{"key":"Performance
+            Incentives","values":[{"key":"en","value":"Performance Incentives"}]},{"key":"Shift
+            Allowances","values":[{"key":"en","value":"Shift Allowances"}]},{"key":"Food/Sodexo
+            coupons","values":[{"key":"en","value":"Food/Sodexo coupons"}]},{"key":"Health
+            Insurance","values":[{"key":"en","value":"Health Insurance"}]},{"key":"Cab Facility
+            (Pickup &amp;Drop)","values":[{"key":"en","value":"Cab Facility (Pickup and
+            Drop)"}]},{"key":"Travel allowance/petrol
+            allowance","values":[{"key":"en","value":"Travel allowance/petrol
+            allowance"}]},{"key":"Over-time allowances","values":[{"key":"en","value":"Over-time
+            allowances"}]},{"key":"Performance-based
+            appraisals","values":[{"key":"en","value":"Performance-based
+            appraisals"}]},{"key":"Bonus - annual/half
+            yearly/quarterly","values":[{"key":"en","value":"Bonus - annual/half
+            yearly/quarterly"}]},{"key":"Attendance bonus","values":[{"key":"en","value":"Attendance
+            bonus"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_yearly_salary</key>
+        <value>
+            [{"key":"60000","values":[{"key":"en","value":"60000"}]},{"key":"75000","values":[{"key":"en","value":"75000"}]},{"key":"100000","values":[{"key":"en","value":"100000"}]},{"key":"125000","values":[{"key":"en","value":"125000"}]},{"key":"150000","values":[{"key":"en","value":"150000"}]},{"key":"175000","values":[{"key":"en","value":"175000"}]},{"key":"200000","values":[{"key":"en","value":"200000"}]},{"key":"250000","values":[{"key":"en","value":"250000"}]},{"key":"300000","values":[{"key":"en","value":"300000"}]},{"key":"350000","values":[{"key":"en","value":"350000"}]},{"key":"400000","values":[{"key":"en","value":"400000"}]},{"key":"450000","values":[{"key":"en","value":"450000"}]},{"key":"500000","values":[{"key":"en","value":"500000"}]},{"key":"600000","values":[{"key":"en","value":"600000"}]},{"key":"700000","values":[{"key":"en","value":"700000"}]},{"key":"800000","values":[{"key":"en","value":"800000"}]},{"key":"900000","values":[{"key":"en","value":"900000"}]},{"key":"1000000","values":[{"key":"en","value":"1000000"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_monthly_salary</key>
+        <value>
+            [{"key":"5000","values":[{"key":"en","value":"5000"}]},{"key":"10000","values":[{"key":"en","value":"10000"}]},{"key":"15000","values":[{"key":"en","value":"15000"}]},{"key":"20000","values":[{"key":"en","value":"20000"}]},{"key":"25000","values":[{"key":"en","value":"25000"}]},{"key":"30000","values":[{"key":"en","value":"30000"}]},{"key":"35000","values":[{"key":"en","value":"35000"}]},{"key":"40000","values":[{"key":"en","value":"40000"}]},{"key":"45000","values":[{"key":"en","value":"45000"}]},{"key":"50000","values":[{"key":"en","value":"50000"}]},{"key":"55000","values":[{"key":"en","value":"55000"}]},{"key":"60000","values":[{"key":"en","value":"60000"}]},{"key":"65000","values":[{"key":"en","value":"65000"}]},{"key":"70000","values":[{"key":"en","value":"70000"}]},{"key":"75000","values":[{"key":"en","value":"75000"}]},{"key":"80000","values":[{"key":"en","value":"80000"}]},{"key":"85000","values":[{"key":"en","value":"85000"}]},{"key":"90000","values":[{"key":"en","value":"90000"}]},{"key":"95000","values":[{"key":"en","value":"95000"}]},{"key":"100000","values":[{"key":"en","value":"100000"}]},{"key":"125000","values":[{"key":"en","value":"125000"}]},{"key":"150000","values":[{"key":"en","value":"150000"}]},{"key":"175000","values":[{"key":"en","value":"175000"}]},{"key":"200000","values":[{"key":"en","value":"200000"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_expected_salary</key>
+        <value>
+            [{"key":"5000 - 10000","values":[{"key":"en","value":"5000 - 10000"}]},{"key":"11000 -
+            15000","values":[{"key":"en","value":"11000 - 15000"}]},{"key":"16000 -
+            20000","values":[{"key":"en","value":"16000 - 20000"}]},{"key":"21000 -
+            25000","values":[{"key":"en","value":"21000 - 25000"}]},{"key":"26000 -
+            30000","values":[{"key":"en","value":"26000 - 30000"}]},{"key":"31000 -
+            35000","values":[{"key":"en","value":"31000 - 35000"}]},{"key":"36000 -
+            40000","values":[{"key":"en","value":"36000 - 40000"}]},{"key":"41000 -
+            45000","values":[{"key":"en","value":"41000 - 45000"}]},{"key":"46000 -
+            50000","values":[{"key":"en","value":"46000 - 50000"}]},{"key":"51000 -
+            55000","values":[{"key":"en","value":"51000 - 55000"}]},{"key":"56000 -
+            60000","values":[{"key":"en","value":"56000 - 60000"}]},{"key":"61000 -
+            65000","values":[{"key":"en","value":"61000 - 65000"}]},{"key":"66000 -
+            70000","values":[{"key":"en","value":"66000 - 70000"}]},{"key":"71000 -
+            75000","values":[{"key":"en","value":"71000 - 75000"}]},{"key":"76000 -
+            80000","values":[{"key":"en","value":"76000 - 80000"}]},{"key":"81000 -
+            85000","values":[{"key":"en","value":"81000 - 85000"}]},{"key":"86000 -
+            90000","values":[{"key":"en","value":"86000 - 90000"}]},{"key":"91000 -
+            95000","values":[{"key":"en","value":"91000 - 95000"}]},{"key":"96000 -
+            100000","values":[{"key":"en","value":"96000 - 100000"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_qualification</key>
+        <value>
+            [{"key":"Phd","values":[{"key":"en","value":"Phd"}]},{"key":"Masters","values":[{"key":"en","value":"Masters"}]},{"key":"Graduate","values":[{"key":"en","value":"Graduate"}]},{"key":"Diploma","values":[{"key":"en","value":"Diploma"}]},{"key":"10+2
+            Pass","values":[{"key":"en","value":"10+2 Pass"}]},{"key":"10th
+            Pass","values":[{"key":"en","value":"10th Pass"}]},{"key":"Below
+            10th","values":[{"key":"en","value":"Below 10th"}]},{"key":"Other than
+            mentioned","values":[{"key":"en","value":"Other than mentioned"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>enum_gender</key>
+        <value>
+            [{"key":"Other","values":[{"key":"en","value":"Any"}]},{"key":"Male","values":[{"key":"en","value":"Male"}]},{"key":"Female","values":[{"key":"en","value":"Female"}]}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>packages_page_ad_banner</key>
+        <value>
+            [{"key":"en","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_480.png","deep_link":"https://works.jobs/hiring-rewards"}]
+        </value>
+    </entry>
+
+    <entry>
+        <key>ux_analytics_sdk</key>
+        <value>
+            {"ux_cam_sdk":{"enabled":false,"role":"ALL","events_enabled":false},"smart_look_sdk":{"enabled":false,"role":"EMPLOYER","events_enabled":false}}
+        </value>
+    </entry>
+
+    <entry>
+        <key>allow_whats_app</key>
+        <value>
+            ["recruiter","candidate"]
+        </value>
+    </entry>
+
+    <entry>
+        <key>vernacular_sync_time_interval_hours</key>
+        <value>
+            0.25
+        </value>
+    </entry>
+
+    <entry>
+        <key>packages_ui_components</key>
+        <value>{"recommended_packages":{"show":true,"pages":["home","job_details"],"total_items_to_show":2,"min_credits_to_show":50},"additional_discount":{"show":true},"ad_banners":{"show":true,"ads":[{"key":"en","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"hi","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"kn","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"bn","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"gu","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"mr","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"ta","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"te","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"},{"key":"ml","enabled":true,"banner_image":"https://storage.googleapis.com/nakula/ic_pricing_banner_01.png","deep_link":"https://works.jobs/hiring-rewards"}]},"customized_plan":{"show":false,"openings":["2-5","5-10","10+"],"max_budget":10000,"min_budget":2000,"increment_by":100,"initial_progress":1500},"book_staff":{"show":false}}</value>
+    </entry>
+
+    <entry>
+        <key>vernacular_path_prefix</key>
+        <value>
+            /app_content/v2/
+        </value>
+    </entry>
+
+    <entry>
+        <key>app_contact_sync_config</key>
+        <value>
+            {"role":"BOTH","enabled":true,"notification_title":"Synching
+            Contacts...","enable_stop_sync_button":true,"show_contact_sync_info":false,"permission_message":"","permission_ask_threshold":2,
+            "upload_batch_size" : 200}
+        </value>
+    </entry>
+
+    <entry>
+        <key>in_app_message_config</key>
+        <value>
+            {"enabled":true,"video_message_view":"FLOATING_WINDOW","info_message_view":"DIALOG","banner_message_view":"DIALOG"}
+        </value>
+    </entry>
+
+    <entry>
+        <key>home_ui_config</key>
+        <value>
+            {"feature_cards":{"show":true,"auto_scroll_enabled":true,"auto_scroll_interval":3000,"max_items_to_show":10,"fetch_sources":["firestore","remote_config"],"roles":["EMPLOYEE","EMPLOYER"]},"search_ui":{"show_free_text_search_button":true, "show_company_tab" : false},"how_it_works_videos":{"show":true,"visibility":"ALL","EMPLOYER":[{"key":"en","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"hi","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"kn","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"gu","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"bn","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"he","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"ml","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"mr","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"ta","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"key":"te","url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"}],"STAFF":[{"key":"en","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"hi","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"kn","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"gu","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"bn","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"he","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"ml","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"mr","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"ta","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"},{"key":"te","url":"https://www.youtube.com/watch?v=sdzzO9dgbsc"}]},"employer_help_videos":[{"title":"How
+            Workex works","description":"Quickly know what all you can do on
+            Workex","placeholder":"https://storage.googleapis.com/nakula/banner_workex_help_video.jpg","video_url":"https://www.youtube.com/watch?v=n9dgJd-fpFQ"},{"title":"How
+            to add staff","description":"A short guide to adding your
+            employees","placeholder":"https://storage.googleapis.com/nakula/banner_workex_add_staff_video.jpg","video_url":"https://www.youtube.com/watch?v=McNqHHLwtVc"},{"title":"How
+            to post a job?","description":"Learn about easy job posting on
+            Workex","placeholder":"https://storage.googleapis.com/nakula/banner_workex_post_job_video.jpg","video_url":"https://www.youtube.com/watch?v=oquKlT5Bikw"}],"staff_help_videos":[{"title":"How
+            to mark attendance","description":"All about attendance
+            management","placeholder":"https://storage.googleapis.com/nakula/banner_workex_mark_attendance_video.jpg","video_url":"https://www.youtube.com/watch?v=4crtKw-3OV4"}],"covid_popup_interval": 30000}
+        </value>
+    </entry>
+
+    <entry>
+        <key>user_profile_config</key>
+        <value>
+            {"EMPLOYEE":{"is_name_editable":true,"is_email_editable":true},"EMPLOYER":{"is_profile_editable":true,"is_pic_editable":true,"is_name_editable":true,"is_number_editable":false,"is_email_editable":true,"is_email_verifiable":true,"is_gender_editable":true,"is_location_editable":true,"is_company_editable":false,"is_designation_editable":true},"STAFF":{"is_profile_editable":false,"is_pic_editable":true,"is_name_editable":true,"is_number_editable":false,"is_email_editable":true,"is_designation_editable":false,"is_gender_editable":true}}
+        </value>
+    </entry>
+
+    <entry>
+        <key>vizury_enabled</key>
+        <value>
+            true
+        </value>
+    </entry>
+
+    <entry>
+        <key>mo_engage_token_sync_interval_minutes</key>
+        <value>
+            5
+        </value>
+    </entry>
+
+    <entry>
+        <key>in_app_update_config</key>
+        <value>
+            {"roles":["CANDIDATE", "RECRUITER", "STAFF"],"min_interval":
+            180,"is_in_app_update_enabled":true,"check_pages":["home", "login"]}
+        </value>
+    </entry>
+
+    <entry>
+        <key>manage_staff_packages_ad_banner</key>
+        <value>
+            []
+        </value>
+    </entry>
+
+    <entry>
+        <key>server_maintenance_config</key>
+        <value>{"is_server_down":false,"roles":[]}</value>
+    </entry>
+    <entry>
+        <key>payroll_config</key>
+        <value>{"show_0_value_components_in_preview":false,"min_monthly_salary":5000}</value>
+    </entry>
+
+    <entry>
+        <key>profile_config_staff</key>
+        <value>[{"key":"SWITCH_TO_BUSINESS","is_visible":true,"title":"button_switch_business","desc":"label_switch_business_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_switch_to_business.png"},{"key":"SWITCH_TO_CANDIDATE","is_visible":true,"title":"button_switch_candidate","desc":"label_switch_candidate_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_switch_to_jobseeker.png"},{"key":"DOWNLOAD_PAYSLIP","is_visible":false,"title":"button_download_payslips","desc":"label_download_payslips_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_download_payslips.png"},{"key":"DOCUMENT","is_visible":true,"title":"label_document_locker_title","desc":"label_document_locker_sub_title","status":"label_status","end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_document_locker.png"},{"key":"SELFIE","is_visible":true,"title":"button_selfie","desc":"label_selfie_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_selfie.png"},{"key":"MY_SALARY","is_visible":true,"title":"button_my_salary","desc":"label_my_salary_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_salary.png"},{"key":"MY_BONUS_DEDUCTION_HISTORY","is_visible":true,"title":"button_bonus_deductions","desc":"label_bonus_deductions_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_salary.png"},{"key":"LANGUAGE","is_visible":true,"title":"button_language","desc":"label_language_desc","status":null,"end_text":"Language","image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_change_language.png"},{"key":"REWARDS","is_visible":false,"title":"button_rewards","desc":"label_rewards_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_rewards.png"},{"key":"SEARCH_JOBS","is_visible":true,"title":"button_jobs","desc":"label_jobs_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_job_search.png"},{"key":"HELP","is_visible":true,"title":"button_help","desc":"label_help_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_help_support.png"},{"key":"LOGOUT","is_visible":true,"title":"button_logout","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_logout.png"}]</value>
+    </entry>
+
+    <entry>
+        <key>profile_config_employer</key>
+        <value>[{"key":"SWITCH_TO_CANDIDATE","is_visible":true,"title":"button_switch_candidate","desc":"label_switch_candidate_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_switch_to_jobseeker.png"},{"key":"LANGUAGE","is_visible":true,"title":"label_language","desc":null,"status":null,"end_text":"Language","image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_change_language.png"},{"key":"MY_POSTED_JOBS","is_visible":true,"title":"button_my_posted_jobs","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_job_posted.png"},{"key":"MY_TRANSACTIONS","is_visible":true,"title":"button_my_transactions","desc":"label_document_locker_sub_title","desc":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_transactions.png"},{"key":"TAX_DETAILS","is_visible":true,"title":"button_tax_details","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_tax_details.png"},{"key":"REFER_EARN","is_visible":true,title:"button_refer_earn","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_refer_earn.png"},{"key":"REWARDS","is_visible":false,"title":"button_my_rewards","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_rewards.png"},{"key":"DOCUMENT","is_visible":true,"title":"button_document_locker","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_document_locker.png"},{"key":"HELP","is_visible":true,"title":"button_help_support","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_help_support.png"},{"key":"LOGOUT","is_visible":true,"title":"button_logout","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_logout.png"}]</value>
+    </entry>
+
+    <entry>
+        <key>profile_config_candidate</key>
+        <value>[{"key":"SWITCH_TO_BUSINESS","is_visible":true,"title":"button_switch_business","desc":"label_switch_business_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_switch_to_business.png"},{"key":"SAVED_JOBS","is_visible":true,"title":"label_saved","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_saved.png"},{"key":"EMPLOYMENT_HISTORY","is_visible":true,"title":"label_employment_history","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_employment_history.png"},{"key":"COVID_STATUS","is_visible":true,"title":"label_covid_status","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_vaccine_status.png"},{"key":"LANGUAGE","is_visible":true,"title":"label_change_language_default","desc":null,"desc":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_change_language.png"},{"key":"DOCUMENT","is_visible":true,"title":"label_document_locker","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_document_locker.png"},{"key":"FEEDBACK","is_visible":true,title:"label_feedback","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_feedback.png"},{"key":"HELP","is_visible":true,"title":"label_help","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_help_support.png"},{"key":"LOGOUT","is_visible":true,"title":"label_signout","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_logout.png"}]</value>
+    </entry>
+
+    <entry>
+        <key>profile_config_manager</key>
+        <value>[{"key":"SWITCH_TO_BUSINESS","is_visible":true,"title":"button_switch_business","desc":"label_switch_business_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_switch_to_business.png"},{"key":"SWITCH_TO_CANDIDATE","is_visible":true,"title":"button_switch_candidate","desc":"label_switch_candidate_desc","status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_switch_to_jobseeker.png"},{"key":"LANGUAGE","is_visible":true,"title":"label_language","desc":null,"status":null,"end_text":"Language","image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_change_language.png"},{"key":"MY_POSTED_JOBS","is_visible":true,"title":"button_my_posted_jobs","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_job_posted.png"},{"key":"MY_TRANSACTIONS","is_visible":true,"title":"button_my_transactions","desc":"label_document_locker_sub_title","desc":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_transactions.png"},{"key":"TAX_DETAILS","is_visible":true,"title":"button_tax_details","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_tax_details.png"},{"key":"REFER_EARN","is_visible":true,title:"button_refer_earn","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_refer_earn.png"},{"key":"REWARDS","is_visible":false,"title":"button_my_rewards","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_rewards.png"},{"key":"DOCUMENT","is_visible":true,"title":"button_document_locker","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_document_locker.png"},{"key":"HELP","is_visible":true,"title":"button_help_support","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_help_support.png"},{"key":"LOGOUT","is_visible":true,"title":"button_logout","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/profile_page_icons/ic_logout.png"}]</value>
+    </entry>
+
+    <entry>
+        <key>manager_access_config</key>
+        <value>{"is_attendance_config_editable":"false","is_payroll_config_editable":"false","can_add_department":"false","is_tax_details_editable":"false","show_manage_packages":"false","can_verify_company":"false","can_update_company_details":"false","can_update_overtime_settings":"false","can_modify_shifts":"false","can_employer_edit_shift":"false","show_compliance_report":"false"}</value>
+    </entry>
+
+    <entry>
+        <key>company_settings_config</key>
+        <value>[{"key":"ATTENDANCE_SETTINGS","is_visible":true,"title":"button_attendance_settings","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/company_settings_icons/ic_attendance_settings.png"},{"key":"AUTO_PAYROLL_SETTINGS","is_visible":true,"title":"button_auto_payroll_settings","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/company_settings_icons/ic_payroll_settings.png"},{"key":"OFFICE_LOCATIONS","is_visible":true,"title":"button_office_locations_settings","desc":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/company_settings_icons/ic_office_locations.png"},{"key":"SHIFTS","is_visible":true,"title":"button_shifts","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/company_settings_icons/ic_shifts.png"},{"key":"DEPARTMENTS","is_visible":true,"title":"button_departments_settings","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/company_settings_icons/ic_departments.png"},{"key":"TRACK_STAFF_ENTRY_EXIT","is_visible":true,"title":"button_track_entry_exit","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/staffpe_icons/company_settings_icons/ic_overtime_settings.png"},{"key":"PREFERENCE_SETTINGS","is_visible":true,"title":"button_preferences_config","desc":null,"status":null,"end_text":null,"image_url":"https://storage.googleapis.com/nakula/ic_preference_menu.png"}]</value>
+    </entry>
+
+    <entry>
+        <key>fetch_user_profile_config_list_interval</key>
+        <value>1440</value>
+    </entry>
+</defaultsMap>
