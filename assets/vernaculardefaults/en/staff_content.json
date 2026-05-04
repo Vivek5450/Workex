@@ -1,0 +1,1708 @@
+{
+  "common_data": [
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "Please check the internet connectivity!"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "Loading, please wait…"
+    }
+  ],
+  "array_staff_gender": [
+    {
+      "key": "Male",
+      "value": "Male"
+    },
+    {
+      "key": "Female",
+      "value": "Female"
+    },
+    {
+      "key": "Other",
+      "value": "Other"
+    }
+  ],
+  "array_staff_holiday": [
+    {
+      "key": "0",
+      "value": "M"
+    },
+    {
+      "key": "1",
+      "value": "T"
+    },
+    {
+      "key": "2",
+      "value": "W"
+    },
+    {
+      "key": "3",
+      "value": "T"
+    },
+    {
+      "key": "4",
+      "value": "F"
+    },
+    {
+      "key": "5",
+      "value": "S"
+    },
+    {
+      "key": "6",
+      "value": "S"
+    }
+  ],
+  "array_staff_duration": [
+    {
+      "key": "PERMANENT",
+      "value": "Permanent",
+      "desc": "<![CDATA[<font style=\"font-weight:bold\" color=\"#373656\">Permanent:</font> <font style=\"font-weight:600\" color=\"#A8B5BA\">Permanent employees are on-roll employees with no fixed employment end date</font>]]>"
+    },
+    {
+      "key": "TEMPORARY",
+      "value": "Temporary",
+      "desc": "<![CDATA[<font style=\"font-weight:bold\" color=\"#373656\">Temporary:</font> <font style=\"font-weight:600\" color=\"#A8B5BA\">Temporary employees are off-roll/casual/seasonal/contractual employees with a fixed employment end date</font>]]>"
+    }
+  ],
+  "array_staff_name_info": [
+    {
+      "key": "NAME_AS_EMPLOYMENT",
+      "value": "Legal Name",
+      "desc": "<![CDATA[<font style=\"font-weight:bold\" color=\"#373656\">Legal Name:</font> <font style=\"font-weight:600\" color=\"#A8B5BA\">This is the name by which employer manages your attendance & payslip details, if you find it incorrect please ask them to update!</font>]]>"
+    }
+  ],
+  "add_staff": [
+    {
+      "key": "title_add_staff",
+      "value": "Add Staff"
+    },
+    {
+      "key": "title_add_salary_type",
+      "value": "Add Employment Details"
+    },
+    {
+      "key": "title_add_staff_salary",
+      "value": "Add Shift Details"
+    },
+    {
+      "key": "label_step_count",
+      "value": "%1$s/%2$s"
+    },
+    {
+      "key": "button_next",
+      "value": "Next"
+    },
+    {
+      "key": "button_add",
+      "value": "Add"
+    },
+    {
+      "key": "message_staff_added",
+      "value": "Staff Added Successfully."
+    },
+    {
+      "key": "message_delete_incomplete_staff",
+      "value": "Please complete profile or add another staff."
+    },
+    {
+      "key": "label_discard",
+      "value": "Discard"
+    },
+    {
+      "key": "label_continue",
+      "value": "CONTINUE"
+    },
+    {
+      "key": "message_adding_staff",
+      "value": "Adding Staff…"
+    },
+    {
+      "key": "message_updating_staff",
+      "value": "Updating Staff Details…"
+    },
+    {
+      "key": "message_verifying_staff",
+      "value": "Verifying Staff…"
+    },
+    {
+      "key": "title_staff_invitation_sent_to",
+      "value": "Invitation sent to %1$s"
+    },
+    {
+      "key": "title_staff_invitation_sent_to_desc",
+      "value": "We have sent an SMS invite to %1$s. Ask them to accept the invite to start clocking attendance."
+    },
+    {
+      "key": "label_add_additional_details",
+      "value": "Add additional details"
+    },
+    {
+      "key": "hint_office_location",
+      "value": "Branch"
+    },
+    {
+      "key": "label_enter_office_location",
+      "value": "Please enter the work location of the staff"
+    },
+    {
+      "key": "hint_manager_name",
+      "value": "Manager Name"
+    },
+    {
+      "key": "hint_department",
+      "value": "Department"
+    },
+    {
+      "key": "label_mark_as_manager",
+      "value": "Mark as manager"
+    },
+    {
+      "key": "label_hint_mark_as_manager",
+      "value": "Will other staff report to  %1$s?"
+    },
+    {
+      "key": "hint_choose_state",
+      "value": "Choose State"
+    },
+    {
+      "key": "label_payroll_configuration",
+      "value": "Payroll Configuration"
+    },
+    {
+      "key": "label_desc_payroll_configuration",
+      "value": "Workex Auto Payroll Configuration"
+    },
+    {
+      "key": "button_confirm_salary_and_add_details",
+      "value": "Confirm &amp; Add Details"
+    },
+    {
+      "key": "label_staff_salary_break_up",
+      "value": "Staff Salary Configuration"
+    },
+    {
+      "key": "label_workex_salary_structure",
+      "value": "Workex Salary Structure"
+    },
+    {
+      "key": "label_ctc",
+      "value": "CTC"
+    },
+    {
+      "key": "label_agree_to_workex_auto_payroll_terms",
+      "value": "I Agree all the workex Terms &amp; Condition"
+    },
+    {
+      "key": "button_edit_salary",
+      "value": "Edit"
+    },
+    {
+      "key": "button_calculate",
+      "value": "Calculate"
+    },
+    {
+      "key": "hint_enter_monthly_ctc",
+      "value": "Enter Monthly CTC"
+    }
+  ],
+  "add_staff_1": [
+    {
+      "key": "label_add_from_contact_desc",
+      "value": "Add your Employee Details directly from your Contact List or Manually"
+    },
+    {
+      "key": "label_add_from_contact",
+      "value": "Add from Contacts"
+    },
+    {
+      "key": "label_or",
+      "value": "Or"
+    },
+    {
+      "key": "hint_staff_full_name",
+      "value": "Staff Full Name"
+    },
+    {
+      "key": "hint_staff_mobile_number",
+      "value": "Staff Mobile Number"
+    },
+    {
+      "key": "hint_staff_designation",
+      "value": "Staff Designation"
+    },
+    {
+      "key": "hint_join_date",
+      "value": "Joining Date"
+    },
+    {
+      "key": "title_join_date",
+      "value": "Select Joining Date"
+    },
+    {
+      "key": "label_staff_duration",
+      "value": "Staff Duration"
+    },
+    {
+      "key": "label_gender",
+      "value": "Gender"
+    },
+    {
+      "key": "error_empty_name",
+      "value": "Please enter staff's full name!"
+    },
+    {
+      "key": "error_name_invalid2",
+      "value": "Name cannot contain numbers and special characters!"
+    },
+    {
+      "key": "error_name_invalid3",
+      "value": "Name cannot contain numbers!"
+    },
+    {
+      "key": "error_name_invalid4",
+      "value": "Name cannot contain special characters!"
+    },
+    {
+      "key": "error_name_invalid5",
+      "value": "Name cannot contain less than 3 characters!"
+    },
+    {
+      "key": "error_empty_number",
+      "value": "Please enter staff's number!"
+    },
+    {
+      "key": "error_invalid_number",
+      "value": "Please enter valid mobile number!"
+    },
+    {
+      "key": "error_empty_designation",
+      "value": "Please enter staff's designation!"
+    },
+    {
+      "key": "error_empty_joining_date",
+      "value": "Please select staff's joining date!"
+    },
+    {
+      "key": "error_empty_staff_duration",
+      "value": "Please select staff duration!"
+    },
+    {
+      "key": "error_empty_gender",
+      "value": "Please select staff's gender!"
+    },
+    {
+      "key": "error_staff_duration_detail",
+      "value": "Information not available, try again later!"
+    },
+    {
+      "key": "error_contact_permission",
+      "value": "Please grant contacts permission to add from Contact!"
+    },
+    {
+      "key": "label_why_permission",
+      "value": "Why we need permission?"
+    },
+    {
+      "key": "msg_contact_permission_denied",
+      "value": "This permission will allow you to directly pick up the name & number of the contact and not need you to enter it manually. Retry to give us the permission in next dialog box."
+    },
+    {
+      "key": "msg_contact_need_permission",
+      "value": "This permission will allow you to directly pick up the name & number of the contact and not need you to enter it manually. You can provide these permissions later by going to 'Settings > Application Manager > Permissions'."
+    },
+    {
+      "key": "button_permission_later",
+      "value": "You Can Change Later"
+    },
+    {
+      "key": "button_i_am_sure",
+      "value": "I/'M SURE"
+    },
+    {
+      "key": "button_retry",
+      "value": "RE-TRY"
+    },
+    {
+      "key": "label_ok",
+      "value": "OK"
+    },
+    {
+      "key": "label_update_from_contact_desc",
+      "value": "Update your Employee Details directly from your Contact List or Manually"
+    }
+  ],
+  "add_staff_2": [
+    {
+      "key": "label_add_designation_and_salary_desc",
+      "value": "Add designation and salary details"
+    },
+    {
+      "key": "label_update_designation_and_salary_desc",
+      "value": "Update designation and salary details"
+    },
+    {
+      "key": "hint_staff_designation",
+      "value": "Staff Designation"
+    },
+    {
+      "key": "hint_join_date",
+      "value": "Joining Date"
+    },
+    {
+      "key": "title_join_date",
+      "value": "Select Joining Date"
+    },
+    {
+      "key": "label_salary_type",
+      "value": "Select Salary Type"
+    },
+    {
+      "key": "title_add_salary_type",
+      "value": "Add Employment Details"
+    },
+    {
+      "key": "title_add_staff_salary",
+      "value": "Add Shift Details"
+    },
+    {
+      "key": "label_staff_duration",
+      "value": "Staff Duration"
+    },
+    {
+      "key": "error_empty_salary_type",
+      "value": "Please select salary type!"
+    },
+    {
+      "key": "hint_staff_salary",
+      "value": "%1$s salary of staff (CTC)"
+    },
+    {
+      "key": "label_weekly_holiday",
+      "value": "Weekly Holiday"
+    },
+    {
+      "key": "label_working_hour",
+      "value": "Working Hour"
+    },
+    {
+      "key": "hint_start_time",
+      "value": "Start Time"
+    },
+    {
+      "key": "title_start_time",
+      "value": "Select Start Time"
+    },
+    {
+      "key": "hint_end_time",
+      "value": "End Time"
+    },
+    {
+      "key": "title_end_time",
+      "value": "Select End Time"
+    },
+    {
+      "key": "hint_manage_date",
+      "value": "Manage from Date"
+    },
+    {
+      "key": "title_manage_date",
+      "value": "Select Manage from Date"
+    },
+    {
+      "key": "title_present_default",
+      "value": "Mark Present as Default"
+    },
+    {
+      "key": "message_present_default",
+      "value": "Default attendance would be present unless you change."
+    },
+    {
+      "key": "hint_paid_leave",
+      "value": "Paid Leave"
+    },
+    {
+      "key": "error_empty_salary",
+      "value": "Please enter salary!"
+    },
+    {
+      "key": "error_salary_zero",
+      "value": "Entered salary cannot be zero(0)!"
+    },
+    {
+      "key": "error_salary_min",
+      "value": "Entered salary cannot be less than ₹100!"
+    },
+    {
+      "key": "error_end_time_exceed",
+      "value": "Start time cannot exceed End time!"
+    },
+    {
+      "key": "error_empty_paid_leave",
+      "value": "Please enter paid leave!"
+    },
+    {
+      "key": "error_empty_manage_date",
+      "value": "Please select staff's manage date!"
+    },
+    {
+      "key": "hint_staff_salary",
+      "value": "%1$s salary of staff (CTC)"
+    },
+    {
+      "key": "error_empty_salary",
+      "value": "Please enter salary!"
+    },
+    {
+      "key": "error_salary_zero",
+      "value": "Entered salary cannot be zero(0)!"
+    },
+    {
+      "key": "error_salary_min",
+      "value": "Entered salary cannot be less than ₹100!"
+    },
+    {
+      "key": "error_salary_type_modified",
+      "value": "Sorry, Salary Type cannot be modified!"
+    },
+    {
+      "key": "label_text_salary_type",
+      "value": "Salary Type"
+    },
+    {
+      "key": "hint_text_staff_salary",
+      "value": "Salary of staff (CTC)"
+    },
+    {
+      "key": "error_manage_date_after_joining",
+      "value": "Manage from date cannot be before joining date!"
+    }
+  ],
+  "add_staff_3": [
+    {
+      "key": "label_add_shift_details",
+      "value": "Add shift details"
+    },
+    {
+      "key": "hint_staff_salary",
+      "value": "%1$s salary of staff (CTC)"
+    },
+    {
+      "key": "label_weekly_holiday",
+      "value": "Weekly Holiday"
+    },
+    {
+      "key": "label_working_hour",
+      "value": "Working Hour"
+    },
+    {
+      "key": "hint_start_time",
+      "value": "Start Time"
+    },
+    {
+      "key": "title_start_time",
+      "value": "Select Start Time"
+    },
+    {
+      "key": "hint_end_time",
+      "value": "End Time"
+    },
+    {
+      "key": "title_end_time",
+      "value": "Select End Time"
+    },
+    {
+      "key": "hint_manage_date",
+      "value": "Manage from Date"
+    },
+    {
+      "key": "title_manage_date",
+      "value": "Select Manage from Date"
+    },
+    {
+      "key": "title_present_default",
+      "value": "Mark Present as Default"
+    },
+    {
+      "key": "message_present_default",
+      "value": "Default attendance would be present unless you change."
+    },
+    {
+      "key": "hint_paid_leave",
+      "value": "Paid Leave"
+    },
+    {
+      "key": "error_empty_salary",
+      "value": "Please enter salary!"
+    },
+    {
+      "key": "error_salary_zero",
+      "value": "Entered salary cannot be zero(0)!"
+    },
+    {
+      "key": "error_salary_min",
+      "value": "Entered salary cannot be less than ₹100!"
+    },
+    {
+      "key": "error_end_time_exceed",
+      "value": "Start time cannot exceed End time!"
+    },
+    {
+      "key": "error_empty_paid_leave",
+      "value": "Please enter paid leave!"
+    },
+    {
+      "key": "error_empty_manage_date",
+      "value": "Please select staff's manage date!"
+    },
+    {
+      "key": "hint_office_location",
+      "value": "Branch"
+    },
+    {
+      "key": "label_enter_office_location",
+      "value": "Please enter the work location of the staff"
+    },
+    {
+      "key": "hint_manager_name",
+      "value": "Manager Name"
+    },
+    {
+      "key": "hint_department",
+      "value": "Department"
+    },
+    {
+      "key": "label_mark_as_manager",
+      "value": "Mark as manager"
+    },
+    {
+      "key": "label_hint_mark_as_manager",
+      "value": "Will other staff report to  %1$s?"
+    },
+    {
+      "key": "hint_select_shift",
+      "value": "Select Shift"
+    },
+    {
+      "key": "error_select_shift",
+      "value": "Please assign shift to a staff"
+    },
+    {
+      "key": "label_staff_assigned_desc",
+      "value": "Shift will be effective from %1$s."
+    },
+    {
+      "key": "label_shift_colon",
+      "value": "Shift Code: %1$s"
+    },
+    {
+      "key": "label_next_shift",
+      "value": "%1$s will be activated from %2$s."
+    },
+    {
+      "key": "label_next_shift_not_found",
+      "value": "Next shift details not found."
+    },
+    {
+      "key": "hint_current_shift",
+      "value": "Current Shift"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_shift_move_desc",
+      "value": "You want to move %1$s to different shift?"
+    },
+    {
+      "key": "label_move",
+      "value": "Move"
+    },
+    {
+      "key": "label_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "message_can_not_edit_shift",
+      "value": "Cannot be updated from here, go to Shift Details page!"
+    }
+  ],
+  "edit_staff": [
+    {
+      "key": "title_edit_staff",
+      "value": "Edit Staff"
+    },
+    {
+      "key": "button_save",
+      "value": "Save"
+    },
+    {
+      "key": "label_delete_staff",
+      "value": "Delete Staff"
+    },
+    {
+      "key": "label_delete_staff_desc",
+      "value": "This action will delete all the details of the staff."
+    },
+    {
+      "key": "message_saving",
+      "value": "Saving…"
+    },
+    {
+      "key": "message_staff_updated",
+      "value": "Staff Details Updated Successfully."
+    },
+    {
+      "key": "error_salary_type_modified",
+      "value": "Sorry, Salary Type cannot be modified!"
+    }
+  ],
+  "staff_detail": [
+    {
+      "key": "title_staff_details",
+      "value": "Staff Details"
+    },
+    {
+      "key": "button_edit",
+      "value": "Edit"
+    },
+    {
+      "key": "label_manager",
+      "value": "Manager"
+    },
+    {
+      "key": "label_duration_colon",
+      "value": "Duration: %1$s"
+    },
+    {
+      "key": "label_reporting_colon",
+      "value": "Reporting to: %1$s"
+    },
+    {
+      "key": "label_salary_colon",
+      "value": "CTC Salary: \u20B9 %1$s"
+    },
+    {
+      "key": "label_bracket_salary_type",
+      "value": "(%1$s)"
+    },
+    {
+      "key": "label_crn_colon",
+      "value": "CRN: %1$s"
+    },
+    {
+      "key": "label_declined",
+      "value": "This staff has DECLINED your invitation!"
+    },
+    {
+      "key": "label_exit_requested",
+      "value": "EXIT REQUESTED"
+    },
+    {
+      "key": "label_exit_denied",
+      "value": "EXIT DENIED"
+    },
+    {
+      "key": "label_exit_initiated",
+      "value": "EXIT INITIATED"
+    },
+    {
+      "key": "label_exit_completed",
+      "value": "EXIT COMPLETED"
+    },
+    {
+      "key": "label_last_date",
+      "value": "Last working day: %1$s"
+    },
+    {
+      "key": "label_ff_date",
+      "value": "F&F Date: %1$s"
+    },
+    {
+      "key": "label_present_today",
+      "value": "Present Today"
+    },
+    {
+      "key": "label_absent_today",
+      "value": "Absent Today"
+    },
+    {
+      "key": "button_add_bonus_allowance",
+      "value": "Add Bonus/Allowance"
+    },
+    {
+      "key": "button_add_deduction",
+      "value": "Add Deduction"
+    },
+    {
+      "key": "button_record_advance",
+      "value": "Record Advance"
+    },
+    {
+      "key": "label_salary",
+      "value": "Salary"
+    },
+    {
+      "key": "label_salary_desc",
+      "value": "Keep track of your employees's pending salary."
+    },
+    {
+      "key": "label_allowance_deductions",
+      "value": "Allowance and Deductions"
+    },
+    {
+      "key": "label_allowance_deductions_desc",
+      "value": "View history of bonus, allowance and deductions"
+    },
+    {
+      "key": "label_attendance",
+      "value": "Attendance"
+    },
+    {
+      "key": "label_attendance_desc",
+      "value": "Monitor daily attendance of your employee."
+    },
+    {
+      "key": "label_shift_details",
+      "value": "Shift Details"
+    },
+    {
+      "key": "label_shift_details_desc",
+      "value": "View shifts assigned to your employee"
+    },
+    {
+      "key": "label_work_history",
+      "value": "Work History"
+    },
+    {
+      "key": "label_work_history_desc",
+      "value": "View your employee's Work History."
+    },
+    {
+      "key": "label_review",
+      "value": "Review"
+    },
+    {
+      "key": "label_review_desc",
+      "value": "Rate & Review your employee's performance."
+    },
+    {
+      "key": "label_geofencing_locations",
+      "value": "Geofencing Locations"
+    },
+    {
+      "key": "label_geofencing_locations_desc",
+      "value": "View locations from where your staff can mark attendance"
+    },
+    {
+      "key": "label_geofencing_instruction",
+      "value": "Your staff can only mark your attendance from these locations"
+    },
+    {
+      "key": "label_payment_details",
+      "value": "Payment Details"
+    },
+    {
+      "key": "label_payment_details_desc",
+      "value": "View your past & upcoming payment details."
+    },
+    {
+      "key": "label_pending_salary",
+      "value": "Pending Salary"
+    },
+    {
+      "key": "label_pending_salary_desc",
+      "value": "Tap and select months to process salary"
+    },
+    {
+      "key": "label_initiate_exit",
+      "value": "Initiate Exit"
+    },
+    {
+      "key": "label_initiate_exit_desc",
+      "value": "View your past & upcoming payment details"
+    },
+    {
+      "key": "label_register_photo",
+      "value": "Register Photo"
+    },
+    {
+      "key": "label_register_photo_desc",
+      "value": "Selfie of an employee for punch in"
+    },
+    {
+      "key": "label_rupee_amount",
+      "value": "₹%1$d"
+    },
+    {
+      "key": "error_no_pending_salary",
+      "value": "No salary is pending to clear!"
+    },
+    {
+      "key": "label_why_permission",
+      "value": "Why we need permission?"
+    },
+    {
+      "key": "msg_call_permission_denied",
+      "value": "This permission will allow you to directly place the call from our app and not need you to go via the phone dialer. Retry to give us the permission in next dialog box."
+    },
+    {
+      "key": "msg_call_need_permission",
+      "value": "These permissions allow you to place call directly from our app and not need to go via the phone dialer. You can provide these permissions later by going to 'Settings > Application Manager > Permissions'."
+    },
+    {
+      "key": "button_permission_later",
+      "value": "You Can Change Later"
+    },
+    {
+      "key": "button_i_am_sure",
+      "value": "I/'M SURE"
+    },
+    {
+      "key": "button_retry",
+      "value": "RE-TRY"
+    },
+    {
+      "key": "label_ok",
+      "value": "OK"
+    },
+    {
+      "key": "label_staff_resigned",
+      "value": "Staff has left the Organization"
+    },
+    {
+      "key": "label_exit_requested",
+      "value": "EXIT REQUESTED"
+    },
+    {
+      "key": "label_exit_denied",
+      "value": "EXIT DENIED"
+    },
+    {
+      "key": "label_exit_initiated",
+      "value": "EXIT INITIATED"
+    },
+    {
+      "key": "label_exit_completed",
+      "value": "EXIT COMPLETED"
+    },
+    {
+      "key": "label_last_date",
+      "value": "Last working day: %1$s"
+    },
+    {
+      "key": "label_ff_date",
+      "value": "F&F Date: %1$s"
+    },
+    {
+      "key": "label_initiate_exit",
+      "value": "Initiate Exit"
+    },
+    {
+      "key": "label_initiate_exit_desc",
+      "value": "View your past & upcoming payment details"
+    },
+    {
+      "key": "label_resignation_applied",
+      "value": "%1$s applied for resignation"
+    },
+    {
+      "key": "label_resignation_applied_desc",
+      "value": "Approve / Reject resignation status to initiate or complete the exit process of your employee."
+    },
+    {
+      "key": "label_resignation_rejected_desc",
+      "value": "You have rejected their resignation request, Click on \"Initiate Exit\" button below to re-initiate."
+    },
+    {
+      "key": "label_initiate_process",
+      "value": "Initiate Process"
+    },
+    {
+      "key": "label_update_details",
+      "value": "Update Exit Details"
+    },
+    {
+      "key": "button_see_details",
+      "value": "See Details"
+    },
+    {
+      "key": "button_reject",
+      "value": "Reject"
+    },
+    {
+      "key": "button_accept",
+      "value": "Accept"
+    },
+    {
+      "key": "label_exit_reject",
+      "value": "Reject Resignation"
+    },
+    {
+      "key": "label_exit_reject_desc",
+      "value": "Are you sure? you want to reject %1$s's Resignation request!"
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No"
+    },
+    {
+      "key": "label_staff_resigned",
+      "value": "Staff has left the Organization"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_assign_manager_desc",
+      "value": "You want to assign %1$s as a manager?"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "button_confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "message_assigning_manager",
+      "value": "Assigning as manager…"
+    },
+    {
+      "key": "message_new_manager",
+      "value": "%1$s is successfully set as a manager!"
+    },
+    {
+      "key": "button_assign_manager",
+      "value": "Assign as Manager"
+    },
+    {
+      "key": "button_remove_manager",
+      "value": "Remove as Manager"
+    },
+    {
+      "key": "label_remove_manager_desc",
+      "value": "You want to remove %1$s from a manager post?"
+    },
+    {
+      "key": "message_removing_manager",
+      "value": "Removing from a manager post…"
+    },
+    {
+      "key": "message_removed_manager",
+      "value": "%1$s is successfully removed from a manager post!"
+    },
+    {
+      "key": "label_shift_colon",
+      "value": "Shift Code: %1$s"
+    },
+    {
+      "key": "label_next_shift",
+      "value": "%1$s will be activated from %2$s."
+    },
+    {
+      "key": "label_next_shift_not_found",
+      "value": "Next shift details not found."
+    },
+    {
+      "key": "label_empty_geofencing_list",
+      "value": "Currently, %1$s can mark attendance from any location as you have not assigned a geofencing location to the staff."
+    },
+    {
+      "key": "label_button_go_to_geofencing_settings",
+      "value": "GO TO GEOFENCING SETTINGS"
+    }
+  ],
+  "staff_review": [
+    {
+      "key": "title_staff_review",
+      "value": "Rate %1$s"
+    },
+    {
+      "key": "label_staff_review_desc",
+      "value": "If you are enjoying working with them, would you mind taking a moment to rate them."
+    },
+    {
+      "key": "hint_add_review",
+      "value": "Add review (optional)"
+    },
+    {
+      "key": "button_submit",
+      "value": "Submit"
+    },
+    {
+      "key": "button_update_review",
+      "value": "Update Review"
+    },
+    {
+      "key": "error_rate_review",
+      "value": "Please Rate their %1$s!"
+    },
+    {
+      "key": "message_rate_saved",
+      "value": "Thank you, review saved successfully!"
+    },
+    {
+      "key": "error_tag_review",
+      "value": "Please select at least one tag!"
+    },
+    {
+      "key": "error_rate_tag",
+      "value": "Please rate & select tag!"
+    },
+    {
+      "key": "message_reviewing",
+      "value": "reviewing…"
+    }
+  ],
+  "staff_profile": [
+    {
+      "key": "title_profile",
+      "value": "Profile"
+    },
+    {
+      "key": "label_personal_info",
+      "value": "Personal Info"
+    },
+    {
+      "key": "hint_name",
+      "value": "Name"
+    },
+    {
+      "key": "hint_mobile",
+      "value": "Mobile"
+    },
+    {
+      "key": "label_current_employment",
+      "value": "Current Employment"
+    },
+    {
+      "key": "label_active",
+      "value": "Active"
+    },
+    {
+      "key": "label_inactive",
+      "value": "Inactive"
+    },
+    {
+      "key": "hint_name_as_employment",
+      "value": "Legal Name"
+    },
+    {
+      "key": "hint_type_salary",
+      "value": "%1$s Salary"
+    },
+    {
+      "key": "hint_join_date",
+      "value": "Joining Date"
+    },
+    {
+      "key": "button_download_payslips",
+      "value": "Download Payslips"
+    },
+    {
+      "key": "label_download_payslips_desc",
+      "value": "View and download your payslips"
+    },
+    {
+      "key": "label_documents",
+      "value": "Documents"
+    },
+    {
+      "key": "label_add_documents",
+      "value": "Add Documents"
+    },
+    {
+      "key": "label_documents_desc",
+      "value": "Upload required documents like Aadhar Card, PAN Card etc."
+    },
+    {
+      "key": "label_manage_documents",
+      "value": "Manage Documents"
+    },
+    {
+      "key": "label_manage_documents_desc",
+      "value": "Mange your documents like Aadhar Card, PAN Card etc."
+    },
+    {
+      "key": "button_upload",
+      "value": "Upload"
+    },
+    {
+      "key": "button_my_profile",
+      "value": "My Profile"
+    },
+    {
+      "key": "label_my_profile_desc",
+      "value": "View or Edit your Profile Details"
+    },
+    {
+      "key": "button_language",
+      "value": "Language"
+    },
+    {
+      "key": "label_language_desc",
+      "value": "Change the language of application"
+    },
+    {
+      "key": "button_help",
+      "value": "Help"
+    },
+    {
+      "key": "label_help_desc",
+      "value": "Frequently Asked Questions, Contact Us"
+    },
+    {
+      "key": "button_logout",
+      "value": "Logout"
+    },
+    {
+      "key": "message_signout",
+      "value": "Are you sure you want to log out?"
+    },
+    {
+      "key": "label_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "label_no",
+      "value": "No"
+    },
+    {
+      "key": "message_signing_out",
+      "value": "Logging out…"
+    },
+    {
+      "key": "error_could_not_signout",
+      "value": "Could not log out!"
+    },
+    {
+      "key": "error_staff_name_detail",
+      "value": "Information not available, try again later!"
+    },
+    {
+      "key": "label_rupee_salary",
+      "value": "₹ %1$s"
+    },
+    {
+      "key": "label_exit",
+      "value": "Exit Initiated"
+    },
+    {
+      "key": "button_jobs",
+      "value": "Search Jobs"
+    },
+    {
+      "key": "label_jobs_desc",
+      "value": "Search from 1000s of jobs around you"
+    },
+    {
+      "key": "label_document_locker_title",
+      "value": "Documents Locker"
+    },
+    {
+      "key": "label_document_locker_sub_title",
+      "value": "Upload and Manage your documents securely here"
+    },
+    {
+      "key": "label_status_pending",
+      "value": "PENDING"
+    },
+    {
+      "key": "button_switch_business",
+      "value": "Switch to Business View"
+    },
+    {
+      "key": "label_switch_business_desc",
+      "value": "Hire and Manage Staff"
+    },
+    {
+      "key": "button_switch_candidate",
+      "value": "Switch to Job Seeker View"
+    },
+    {
+      "key": "label_switch_candidate_desc",
+      "value": "To find jobs"
+    },
+    {
+      "key": "button_selfie",
+      "value": "Selfie"
+    },
+    {
+      "key": "label_selfie_desc",
+      "value": "Upload and Manage your selfie here"
+    },
+    {
+      "key": "button_my_salary",
+      "value": "My Salary"
+    },
+    {
+      "key": "label_my_salary_desc",
+      "value": "Check salary history and salary structure here."
+    },
+    {
+      "key": "button_rewards",
+      "value": "Rewards"
+    },
+    {
+      "key": "label_rewards_desc",
+      "value": "View chashbacks and rewards"
+    },
+    {
+      "key": "label_settings",
+      "value": "Settings"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_switch_to_desc",
+      "value": "You will be logged out from your current account."
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No"
+    },
+    {
+      "key": "message_switching_to_candidate",
+      "value": "Switching to candidate view…"
+    },
+    {
+      "key": "button_bonus_deductions",
+      "value": "Bonus and Deductions"
+    },
+    {
+      "key": "label_bonus_deductions_desc",
+      "value": "View history of your bonus, rewards and deductions."
+    },
+    {
+      "key": "label_geofencing_locations",
+      "value": "Geofencing Locations"
+    },
+    {
+      "key": "label_geofencing_location_desc",
+      "value": "You can only mark your attendance from these locations"
+    }
+  ],
+  "staff_edit_profile": [
+    {
+      "key": "title_edit_profile",
+      "value": "Edit Profile"
+    },
+    {
+      "key": "hint_name",
+      "value": "Name"
+    },
+    {
+      "key": "hint_mobile_number",
+      "value": "Mobile Number"
+    },
+    {
+      "key": "hint_email",
+      "value": "Email"
+    },
+    {
+      "key": "hint_designation",
+      "value": "Designation"
+    },
+    {
+      "key": "hint_gender",
+      "value": "Gender"
+    },
+    {
+      "key": "button_save",
+      "value": "Save"
+    },
+    {
+      "key": "error_empty_name",
+      "value": "Please enter staff's full name!"
+    },
+    {
+      "key": "error_empty_mobile_number",
+      "value": "Please enter mobile number!!"
+    },
+    {
+      "key": "error_empty_email",
+      "value": "Please enter email!"
+    },
+    {
+      "key": "error_enter_valid_email",
+      "value": "Please enter valid email!"
+    },
+    {
+      "key": "error_empty_designation",
+      "value": "Please enter designation!"
+    },
+    {
+      "key": "error_empty_gender",
+      "value": "Please select gender!"
+    },
+    {
+      "key": "error_name_invalid2",
+      "value": "Name cannot contain numbers and special characters!"
+    },
+    {
+      "key": "error_name_invalid3",
+      "value": "Name cannot contain numbers!"
+    },
+    {
+      "key": "error_name_invalid4",
+      "value": "Name cannot contain special characters!"
+    },
+    {
+      "key": "error_name_invalid5",
+      "value": "Name cannot contain less than 3 characters!"
+    },
+    {
+      "key": "label_profile_update_title",
+      "value": "Changes saved!"
+    },
+    {
+      "key": "label_profile_update_message",
+      "value": "Your profile has been successfully updated with the latest changes."
+    },
+    {
+      "key": "label_ok",
+      "value": "OK"
+    },
+    {
+      "key": "message_updating",
+      "value": "Updating…"
+    },
+    {
+      "key": "error_non_editable",
+      "value": "Contact your manager to change %1$s!"
+    },
+    {
+      "key": "error_provide_sufficient_permission",
+      "value": "Kindly provide sufficient  permissions!"
+    },
+    {
+      "key": "label_file_upload_successful",
+      "value": "File uploaded successfully! Kindly click Save Button to set your new Profile Picture."
+    },
+    {
+      "key": "label_file_upload_loader_msg",
+      "value": "Uploading…"
+    },
+    {
+      "key": "label_file_upload_failed",
+      "value": "Profile Pic upload failed! Please try again."
+    }
+  ],
+  "staff_exist": [
+    {
+      "key": "title_already_exist",
+      "value": "Already Exist!"
+    },
+    {
+      "key": "button_close",
+      "value": "Close"
+    },
+    {
+      "key": "label_staff_exist_desc",
+      "value": "Staff details with same mobile number already exists. View the existing profile and edit its details or change the mobile number of this staff."
+    },
+    {
+      "key": "label_manager_exist_desc",
+      "value": "A business manager account already exists for the entered mobile number. Please update the mobile number if you have entered wrong mobile number"
+    },
+    {
+      "key": "button_change_number",
+      "value": "<![CDATA[<u>Change Number</u> >]]>"
+    },
+    {
+      "key": "button_view_profile",
+      "value": "View Profile"
+    },
+    {
+      "key": "label_exit_completed",
+      "value": "EXIT COMPLETED"
+    }
+  ],
+  "staff_incomplete": [
+    {
+      "key": "title_staff_incomplete",
+      "value": "Incomplete Profile!"
+    },
+    {
+      "key": "button_go_back",
+      "value": "Go Back"
+    },
+    {
+      "key": "label_staff_incomplete_both",
+      "value": "Missing attendance and payroll details for this staff. Please complete the profile to manage this staff."
+    },
+    {
+      "key": "label_staff_incomplete_attendance",
+      "value": "Missing attendance details for this staff. Please complete the profile to manage this staff."
+    },
+    {
+      "key": "label_staff_incomplete_payroll",
+      "value": "Missing payroll details for this staff. Please complete the profile to manage this staff."
+    },
+    {
+      "key": "button_delete_staff",
+      "value": "<![CDATA[<u>Skip</u> >]]>"
+    },
+    {
+      "key": "button_update_profile",
+      "value": "Update Profile"
+    }
+  ],
+  "array_staff_payroll_type": [
+    {
+      "key": "ALL",
+      "value": "All"
+    },
+    {
+      "key": "DAILY",
+      "value": "Daily"
+    },
+    {
+      "key": "WEEKLY",
+      "value": "Weekly"
+    },
+    {
+      "key": "MONTHLY",
+      "value": "Monthly"
+    },
+    {
+      "key": "HOURLY",
+      "value": "Per Hour"
+    },
+    {
+      "key": "TASK",
+      "value": "Task Based"
+    }
+  ],
+  "staff_filters": [
+    {
+      "key": "tab_sort",
+      "value": "Sort"
+    },
+    {
+      "key": "tab_emp_type",
+      "value": "Employment Type"
+    },
+    {
+      "key": "tab_emp_duration",
+      "value": "Employment Duration"
+    },
+    {
+      "key": "tab_emp_status",
+      "value": "Status"
+    }
+  ],
+  "staff_list": [
+    {
+      "key": "label_add_staff_title",
+      "value": "Add & Manage Staff"
+    },
+    {
+      "key": "text_add_staff_desc",
+      "value": "<![CDATA[&#8226; Automatic Payroll Calculation<br/>&#8226; Manage Attendance, Leaves and Overtimes<br/>&#8226; Seamless Employee Performance Tracking]]>"
+    },
+    {
+      "key": "button_add_staff",
+      "value": "Add Staff"
+    },
+    {
+      "key": "label_no_staff_found",
+      "value": "No Staff Found!"
+    },
+    {
+      "key": "label_no_payroll_data",
+      "value": "No Payroll Data Found!"
+    },
+    {
+      "key": "label_no_staff_added_yet",
+      "value": "No Staff Added Yet!"
+    },
+    {
+      "key": "label_search_for_staff",
+      "value": "Search for Staff"
+    },
+    {
+      "key": "label_unpaid_salary",
+      "value": "Total unpaid salary"
+    },
+    {
+      "key": "label_paid",
+      "value": "Paid"
+    },
+    {
+      "key": "button_mark_as_paid",
+      "value": "Mark as Paid"
+    },
+    {
+      "key": "label_total_salary",
+      "value": "Total Salary %1$s"
+    },
+    {
+      "key": "label_total_monthly_salary",
+      "value": "Total Monthly Salary %1$s"
+    },
+    {
+      "key": "label_total_weekly_salary",
+      "value": "Total Weekly Salary %1$s"
+    },
+    {
+      "key": "label_total_daily_salary",
+      "value": "Total Daily Salary %1$s"
+    },
+    {
+      "key": "label_mark_as_paid_after",
+      "value": "* You can mark the salary as paid only after %1$s as it is %2$s"
+    },
+    {
+      "key": "label_tab_attendance",
+      "value": "Attendance"
+    },
+    {
+      "key": "label_tab_payroll",
+      "value": "Payroll"
+    },
+    {
+      "key": "label_tab_all_staff",
+      "value": "All Staff"
+    },
+    {
+      "key": "label_page_name",
+      "value": "Manage Staff"
+    },
+    {
+      "key": "label_reached_limit_title",
+      "value": "You have reached the total staff limit"
+    },
+    {
+      "key": "label_reached_limit_desc",
+      "value": "To add and manage more staff, please upgrade your plan"
+    },
+    {
+      "key": "label_limit_card_count_text",
+      "value": "%1$d+ Employee's"
+    },
+    {
+      "key": "label_limit_card_desc",
+      "value": "To view more staff renew your subscription. <font color='#4884FF' size='16'><b>Renew Plan</b></font>"
+    }
+  ],
+  "staff_packages": [
+    {
+      "key": "label_plan_title",
+      "value": "FREE PLAN"
+    },
+    {
+      "key": "label_plan_sub_title",
+      "value": "Unlimited Plan"
+    },
+    {
+      "key": "label_plan_bottom_text",
+      "value": "Free plan for you"
+    },
+    {
+      "key": "label_tab_hiring_package",
+      "value": "Hiring"
+    },
+    {
+      "key": "label_tab_manage_package",
+      "value": "Manage"
+    },
+    {
+      "key": "label_service_offering",
+      "value": "Service Offering"
+    },
+    {
+      "key": "label_compliance_services",
+      "value": "Compliance Services"
+    },
+    {
+      "key": "label_compliance_services_employee_count",
+      "value": "₹50 per employee per month"
+    },
+    {
+      "key": "button_get_in_touch",
+      "value": "Get in touch"
+    },
+    {
+      "key": "button_renew",
+      "value": "RENEW"
+    },
+    {
+      "key": "button_change_plan",
+      "value": "Change Plan"
+    },
+    {
+      "key": "label_manager_purchase_restriction",
+      "value": "Manage staff related plans can be purchased by business owner. Please contact your business owner to know details about active plans."
+    },
+    {
+      "key": "label_plan_expired",
+      "value": "Your plan is expired"
+    },
+    {
+      "key": "label_plan_expires_in",
+      "value": "Your plan expires in %1$d Days"
+    },
+    {
+      "key": "label_current_plan",
+      "value": "Current Plan"
+    },
+    {
+      "key": "label_faq",
+      "value": "Frequently Asked Questions"
+    },
+    {
+      "key": "error_no_packages_found",
+      "value": "No Packages Found"
+    }
+  ],
+  "array_staff_package_features": [
+    {
+      "key": "ATTENDANCE",
+      "value": "Let your staff mark their own attendance",
+      "desc": "Let your staff mark their own attendance"
+    },
+    {
+      "key": "SALARY_CONTROL",
+      "value": "Attendance and salary controls with you",
+      "desc": "Attendance and salary controls with you"
+    },
+    {
+      "key": "PERFORMANCE_ANALYSIS",
+      "value": "Performance analytics with reviews & ratings",
+      "desc": "Performance analytics with reviews & ratings"
+    }
+  ],
+  "compliance_services_features": [
+    {
+      "key": "pointer_0",
+      "value": "PF challan generation and payment"
+    },
+    {
+      "key": "pointer_1",
+      "value": "ESIC Challan generation and payment"
+    },
+    {
+      "key": "pointer_2",
+      "value": "PT & LWF Filings"
+    }
+  ]
+}

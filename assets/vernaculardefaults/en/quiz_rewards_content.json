@@ -1,0 +1,829 @@
+{
+  "common_data": [
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "Please check the internet connectivity!"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "Loading, please wait…"
+    }
+  ],
+  "hiring_rewards": [
+    {
+      "key": "label_my_rewards",
+      "value": "You Hire. You Earn!"
+    },
+    {
+      "key": "label_hi_user",
+      "value": "Earned"
+    },
+    {
+      "key": "label_rewards_count",
+      "value": "%1$d Credits"
+    },
+    {
+      "key": "label_rewards_sub_title",
+      "value": "so far!"
+    },
+    {
+      "key": "label_how_rewards_works",
+      "value": "How Rewards Works"
+    },
+    {
+      "key": "video_how_rewards_works",
+      "value": "https://www.youtube.com/watch?v=D7jpuKV3n78",
+      "type": "VIDEO",
+      "ui_meta": {
+        "image_url": "https://storage.googleapis.com/nakula/hiring-rewards/thumb_how_rewards_work.png",
+        "video_url": "https://www.youtube.com/watch?v=D7jpuKV3n78"
+      }
+    },
+    {
+      "key": "label_rewards_rules_title",
+      "value": "Every hire you make gets YOU 250 Credits!"
+    },
+    {
+      "key": "label_rewards_rules_sub_title",
+      "value": "Here’s how it works:"
+    },
+    {
+      "key": "button_invite_friends",
+      "value": "Invite Friends"
+    },
+    {
+      "key": "invite_friends_share",
+      "value": "%1$s has invited you to hire through Workex app and earn Rs. 250 credits. Click here to claim your reward now - https://z2y3u.app.goo.gl/SyDZ"
+    },
+    {
+      "key": "button_claim_rewards",
+      "value": "Claim your 250!"
+    },
+    {
+      "key": "button_claim_more_rewards",
+      "value": "Claim More Rewards"
+    },
+    {
+      "key": "label_step_1",
+      "value": "Click on ‘Claim Hiring’ and select the job you want to claim your reward for."
+    },
+    {
+      "key": "label_step_2",
+      "value": "Mark your hiring from the candidate list for your selected job post."
+    },
+    {
+      "key": "label_step_3",
+      "value": "You’ll have to upload a proof of hiring (optional)."
+    },
+    {
+      "key": "label_step_4",
+      "value": "And bingo! You’re all set to claim your reward!"
+    },
+    {
+      "key": "title_what_are_rewards",
+      "value": "What are hiring rewards?"
+    },
+    {
+      "key": "text_rewards_rules",
+      "value": "- Workex rewards are the credits of your Workex wallet earned by any reward program being run by us. <>- These credits can be used only against unlocking more candidates but can not be used to take more jobs live on the platform.<>- Credits earned as a part of this program are valid only for a month from issue date. <>- This reward can be claimed only on jobs that were posted after 29th Feb 2020. <>- Uploading of a document proof for every marked hire is preferred and will help expedite the claim verification. <>- This reward program is valid till 31st July 2020. Mark your hires now!"
+    },
+    {
+      "key": "button_got_it",
+      "value": "Ok, Got It"
+    },
+    {
+      "key": "label_select_candidate",
+      "value": "Select Candidate"
+    },
+    {
+      "key": "hint_search_candidate",
+      "value": "Search Candidates"
+    },
+    {
+      "key": "button_upload_documents",
+      "value": "Upload Documents"
+    },
+    {
+      "key": "label_no_candidates",
+      "value": "No Candidates Found!"
+    },
+    {
+      "key": "title_upload_document",
+      "value": "Upload Documents"
+    },
+    {
+      "key": "label_submit",
+      "value": "Submit"
+    },
+    {
+      "key": "label_final_steps",
+      "value": "One Final step and those 250 Credits are yours!"
+    },
+    {
+      "key": "sub_label_final_steps",
+      "value": "Please upload a copy of the offer letter extended or any proof of hiring document to complete this process."
+    },
+    {
+      "key": "label_claim_rewards",
+      "value": "Claim Rewards"
+    },
+    {
+      "key": "label_job_selection_title",
+      "value": "Hiring done? Now Earn!"
+    },
+    {
+      "key": "label_job_selection_sub_title",
+      "value": "Stick tight and keep going to earn 250 Credits with each hire!"
+    },
+    {
+      "key": "label_choose_job",
+      "value": "Please select the Job Post for which you want to claim your reward:"
+    },
+    {
+      "key": "warning_rewards_not_avaiale_for_job",
+      "value": "This job does not come under rewards program!"
+    },
+    {
+      "key": "label_claim_rewards_success",
+      "value": "Your rewards claim has been submitted!"
+    },
+    {
+      "key": "label_claim_rewards_info",
+      "value": "Thank you for claiming your reward. As promised, your %1$d credits will slide right into your account after we verify your claim!"
+    },
+    {
+      "key": "label_claim_rewards_failed",
+      "value": "Claim rewards failed! Please contatc support team"
+    },
+    {
+      "key": "label_credit_claimed",
+      "value": "CREDIT CLAIMED"
+    },
+    {
+      "key": "label_upload_document",
+      "value": "Upload Document"
+    },
+    {
+      "key": "label_upload_document",
+      "value": "View Document"
+    },
+    {
+      "key": "label_upload_document",
+      "value": "Delete Document"
+    }
+  ],
+  "candidate_learn": [
+    {
+      "key": "label_view_all",
+      "value": "<![CDATA[View All >]]>"
+    },
+    {
+      "key": "message_best_job_hunting",
+      "value": "Best Job hunting, Recruitment and Personality Tips"
+    },
+    {
+      "key": "title_learn",
+      "value": "Learn"
+    },
+    {
+      "key": "title_career_tv",
+      "value": "Career TV"
+    },
+    {
+      "key": "label_hi_name",
+      "value": "Hi, %1$s!"
+    },
+    {
+      "key": "label_learn_question",
+      "value": "What would you like to learn today?"
+    },
+    {
+      "key": "label_challenge_of_the_week",
+      "value": "Challenge of The Week"
+    },
+    {
+      "key": "label_see_all",
+      "value": "See All"
+    },
+    {
+      "key": "error_no_topic_found",
+      "value": "Unable to load Topics!"
+    },
+    {
+      "key": "label_course_count",
+      "value": "%1$d Courses"
+    },
+    {
+      "key": "label_view_count",
+      "value": "%1$d Views"
+    },
+    {
+      "key": "label_like_count",
+      "value": "%1$d Likes"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "Please wait while we share your favorite topic…"
+    },
+    {
+      "key": "label_new",
+      "value": "New"
+    }
+  ],
+  "topic_detail": [
+    {
+      "key": "label_likes",
+      "value": "Likes"
+    },
+    {
+      "key": "label_views",
+      "value": "Views"
+    },
+    {
+      "key": "label_shares",
+      "value": "Shares"
+    },
+    {
+      "key": "label_video_blog_count",
+      "value": "%1$d Videos & Blogs"
+    },
+    {
+      "key": "label_new",
+      "value": "New"
+    },
+    {
+      "key": "error_no_blog_found",
+      "value": "Unable to load Blogs!"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "Please wait while we share your favorite topic…"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "Please wait while we share your favorite blog…"
+    }
+  ],
+  "video_blog_detail": [
+    {
+      "key": "label_like",
+      "value": "Like"
+    },
+    {
+      "key": "label_unlike",
+      "value": "%1$d Likes"
+    },
+    {
+      "key": "label_share",
+      "value": "Share"
+    },
+    {
+      "key": "label_related_course",
+      "value": "Related Course"
+    },
+    {
+      "key": "error_youtube_player",
+      "value": "There was an error initializing the YouTubePlayer (%1$s)"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "Please wait while we share your favorite blog…"
+    },
+    {
+      "key": "label_by_author_channel",
+      "value": "By %1$s"
+    }
+  ],
+  "quiz_detail": [
+    {
+      "key": "label_count_question",
+      "value": "%1$d Question"
+    },
+    {
+      "key": "label_quiz_duration",
+      "value": "%1$d Minute"
+    },
+    {
+      "key": "message_sharing_quiz",
+      "value": "Please wait while we share your favorite quiz…"
+    }
+  ],
+  "quiz_detail_play": [
+    {
+      "key": "label_quiz_taken_count",
+      "value": "%1$d TOOK THIS QUIZ SO FAR"
+    },
+    {
+      "key": "label_quiz_question_completed",
+      "value": "Question Completed"
+    },
+    {
+      "key": "button_quiz_play",
+      "value": "Start Quiz"
+    }
+  ],
+  "quiz_detail_play_again": [
+    {
+      "key": "label_your_last_score",
+      "value": "Your Last Score"
+    },
+    {
+      "key": "label_score_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "label_quiz_message_positive_percentile",
+      "value": "You performed %1$d better than Workex Quiz players."
+    },
+    {
+      "key": "label_quiz_message_negative_percentile",
+      "value": "You performed %1$d better than Workex Quiz players."
+    },
+    {
+      "key": "button_quiz_share",
+      "value": "Share Result"
+    },
+    {
+      "key": "button_quiz_play_next",
+      "value": "Play Next Quiz"
+    },
+    {
+      "key": "message_sharing_quiz",
+      "value": "Please wait while we share your favorite quiz…"
+    }
+  ],
+  "quiz_detail_play_wait": [
+    {
+      "key": "label_your_last_score",
+      "value": "Your Last Score"
+    },
+    {
+      "key": "label_score_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "label_quiz_message_negative_percentile",
+      "value": "You performed %1$d better than Workex Quiz players."
+    },
+    {
+      "key": "label_day",
+      "value": "Day"
+    },
+    {
+      "key": "button_quiz_wait",
+      "value": "Play Again in %1$s"
+    },
+    {
+      "key": "button_quiz_again",
+      "value": "Play Again"
+    }
+  ],
+  "quiz_play": [
+    {
+      "key": "label_quiz_timer",
+      "value": "%1$s:%2$s"
+    },
+    {
+      "key": "button_back",
+      "value": "Back"
+    },
+    {
+      "key": "button_next",
+      "value": "Next"
+    },
+    {
+      "key": "button_verify",
+      "value": "Verify"
+    },
+    {
+      "key": "button_submit",
+      "value": "Submit"
+    },
+    {
+      "key": "error_no_question_found",
+      "value": "Sorry, we couldn't find any questions for you!"
+    },
+    {
+      "key": "error_question_not_load",
+      "value": "Could not load the question!"
+    },
+    {
+      "key": "message_fetching_question_list",
+      "value": "Fetching Questions…"
+    },
+    {
+      "key": "message_publishing_result",
+      "value": "Generating Result…"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "message_quiz_quit",
+      "value": "All your progress will be lost if you exit now, do you still want to quit?"
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No, keep playing"
+    },
+    {
+      "key": "label_times_up",
+      "value": "Time's Up!"
+    },
+    {
+      "key": "message_times_up",
+      "value": "Uh oh! You could not answer all questions in the allotted time. Don't worry, play next quiz now to improve your speed."
+    },
+    {
+      "key": "button_play_next_quiz",
+      "value": "Play Next Quiz"
+    },
+    {
+      "key": "label_next_quiz_detail",
+      "value": "%1$d Question    ·    %2$d Minute"
+    },
+    {
+      "key": "label_next_quiz",
+      "value": "Next Quiz"
+    }
+  ],
+  "quiz_play_question_text": [
+    {
+      "key": "label_select_multiple",
+      "value": "You can select multiple answers"
+    }
+  ],
+  "quiz_play_question_image": [
+    {
+      "key": "label_select_multiple",
+      "value": "You can select multiple answers"
+    }
+  ],
+  "quiz_result": [
+    {
+      "key": "label_congratulations",
+      "value": "Congrats %1$s!"
+    },
+    {
+      "key": "label_failure",
+      "value": "Uh-Oh! %1$s!"
+    },
+    {
+      "key": "label_your_score",
+      "value": "Your Score"
+    },
+    {
+      "key": "label_score_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "label_answer_correct",
+      "value": "answers are correct"
+    },
+    {
+      "key": "label_performed_better",
+      "value": "%1$s better performed than Workex Quiz players."
+    },
+    {
+      "key": "label_not_satisfied",
+      "value": "Not satisfied with your performance?"
+    },
+    {
+      "key": "label_share_quiz",
+      "value": "Share Quiz"
+    },
+    {
+      "key": "label_play_next_quiz",
+      "value": "Play Next Quiz"
+    },
+    {
+      "key": "label_play_again",
+      "value": "Play Again"
+    },
+    {
+      "key": "message_sharing_quiz",
+      "value": "Please wait while we share your favorite quiz…"
+    }
+  ],
+  "quiz_list": [
+    {
+      "key": "title_all_quiz",
+      "value": "All Quiz"
+    },
+    {
+      "key": "label_quiz_count",
+      "value": "%1$d Quizzes"
+    },
+    {
+      "key": "error_no_quiz_found",
+      "value": "Unable to load Quizzes!"
+    },
+    {
+      "key": "label_played",
+      "value": "%1$d Played"
+    }
+  ],
+  "billing_detail": [
+    {
+      "key": "label_add_gst_details",
+      "value": "Add GST Details"
+    },
+    {
+      "key": "hint_gst_number",
+      "value": "GST Number"
+    },
+    {
+      "key": "label_not_gst_registered",
+      "value": "I am not GST registered"
+    },
+    {
+      "key": "hint_state",
+      "value": "State"
+    },
+    {
+      "key": "hint_address",
+      "value": "Address"
+    },
+    {
+      "key": "hint_gst_email",
+      "value": "Email"
+    },
+    {
+      "key": "button_gst_save",
+      "value": "Save"
+    },
+    {
+      "key": "label_tax_detail",
+      "value": "Tax Details"
+    },
+    {
+      "key": "label_save",
+      "value": "Save"
+    },
+    {
+      "key": "label_update",
+      "value": "Update"
+    },
+    {
+      "key": "message_gst_saved_successfully",
+      "value": "GST Details saved successfully."
+    },
+    {
+      "key": "error_enter_gst",
+      "value": "Please enter GST number!"
+    },
+    {
+      "key": "error_select_state",
+      "value": "Please select state!"
+    },
+    {
+      "key": "error_enter_address",
+      "value": "Please enter address!"
+    },
+    {
+      "key": "error_enter_your_email",
+      "value": "Please enter email!"
+    },
+    {
+      "key": "error_enter_valid_gst",
+      "value": "Please enter valid GST number!"
+    },
+    {
+      "key": "error_select_valid_state",
+      "value": "Please enter valid State name!"
+    },
+    {
+      "key": "error_enter_valid_address",
+      "value": "Please write more detailed address, too short!"
+    },
+    {
+      "key": "error_enter_valid_email",
+      "value": "Please enter valid email!"
+    },
+    {
+      "key": "message_add_tax_detail",
+      "value": "Please update your GST details to get an updated tax invoice."
+    }
+  ],
+  "language_selection": [
+    {
+      "key": "button_next",
+      "value": "Next"
+    },
+    {
+      "key": "error_select_language",
+      "value": "Please select a language!"
+    }
+  ],
+  "role_selection": [
+    {
+      "key": "label_change_language",
+      "value": "<![CDATA[Change Language: <font color=\"#F25F79\">%1$s</font>]]>"
+    },
+    {
+      "key": "message_recruiter",
+      "value": "Post jobs, call applicants, shortlist and hire them"
+    },
+    {
+      "key": "button_recruiter",
+      "value": "Hire"
+    },
+    {
+      "key": "message_candidate",
+      "value": "Jobs for your work experience, skills and interests"
+    },
+    {
+      "key": "button_candidate",
+      "value": "Find jobs"
+    }
+  ],
+  "change_language": [
+    {
+      "key": "label_change_language_default",
+      "value": "Change Language"
+    },
+    {
+      "key": "button_set_language",
+      "value": "Set Language"
+    },
+    {
+      "key": "title_choose_language",
+      "value": "Choose your preferred language"
+    },
+    {
+      "key": "label_available_in",
+      "value": "Now workex is available on 10 different languages"
+    }
+  ],
+  "refer_earn": [
+    {
+      "key": "label_refer_earn",
+      "value": "Refer and Earn"
+    },
+    {
+      "key": "label_edit",
+      "value": "Edit"
+    },
+    {
+      "key": "label_share_now",
+      "value": "Share Now"
+    },
+    {
+      "key": "label_upi_details",
+      "value": "UPI Details"
+    },
+    {
+      "key": "label_total_rewards",
+      "value": "Total Rewards"
+    },
+    {
+      "key": "label_rupee_symbol",
+      "value": "\u20B9%1$s"
+    },
+    {
+      "key": "label_plus_sign",
+      "value": "+"
+    },
+    {
+      "key": "label_message_refer",
+      "value": "Tap on the Share Now button to share the app with your contacts & earn up to ₹300 Cashback & ₹150 worth Workex Credits!"
+    },
+    {
+      "key": "label_refer_code",
+      "value": "Your Referral Code"
+    },
+    {
+      "key": "label_watch_video",
+      "value": "Watch a video to know more!"
+    },
+    {
+      "key": "message_watch_video",
+      "value": "Learn how Anil - a smart Workex recruiter made his hiring a lot cheaper than before."
+    },
+    {
+      "key": "label_how_works",
+      "value": "How it works"
+    },
+    {
+      "key": "label_referrals",
+      "value": "Referrals"
+    },
+    {
+      "key": "label_reward",
+      "value": "Reward"
+    },
+    {
+      "key": "error_youtube_player",
+      "value": "There was an error initializing the YouTubePlayer (%1$s)"
+    },
+    {
+      "key": "label_add_upi",
+      "value": "+Add UPI Details"
+    },
+    {
+      "key": "label_cashback",
+      "value": "Cashback"
+    },
+    {
+      "key": "label_credit",
+      "value": "Credit"
+    },
+    {
+      "key": "button_add_upi",
+      "value": "Add UPI"
+    },
+    {
+      "key": "button_remind_recruiter",
+      "value": "Remind Recruiter"
+    },
+    {
+      "key": "label_rs_amount",
+      "value": "Rs. %1$s"
+    },
+    {
+      "key": "label_upto_rs_amount",
+      "value": "Upto Rs. %1$s"
+    },
+    {
+      "key": "label_referred_by",
+      "value": "Referred By"
+    }
+  ],
+  "add_upi": [
+    {
+      "key": "title",
+      "value": "Add UPI"
+    },
+    {
+      "key": "desc",
+      "value": "Add your UPI ID (eg: anilk@okicici) from any of your UPI apps."
+    },
+    {
+      "key": "desc_condition",
+      "value": "UPI ID can not be edited later. Please enter carefully."
+    },
+    {
+      "key": "hint",
+      "value": "Enter UPI"
+    },
+    {
+      "key": "success_upi",
+      "value": "UPI detail of %1$s"
+    },
+    {
+      "key": "button_verify",
+      "value": "Verify"
+    },
+    {
+      "key": "button_save",
+      "value": "Save"
+    },
+    {
+      "key": "error",
+      "value": "UPI cannot be empty!"
+    },
+    {
+      "key": "invalid",
+      "value": "Please enter valid upi id!"
+    }
+  ],
+  "add_referral_code": [
+    {
+      "key": "title",
+      "value": "Enter Referral Code"
+    },
+    {
+      "key": "desc",
+      "value": "This is the code shared by your contact while referring to Workex"
+    },
+    {
+      "key": "hint",
+      "value": "Referral Code"
+    },
+    {
+      "key": "button_verify",
+      "value": "Verify"
+    },
+    {
+      "key": "button_save",
+      "value": "Save"
+    },
+    {
+      "key": "error",
+      "value": "Referral Code cannot be empty!"
+    },
+    {
+      "key": "invalid",
+      "value": "Please enter valid referral code!"
+    }
+  ]
+}

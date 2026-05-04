@@ -1,0 +1,568 @@
+{
+  "common_data": [
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "Please check the internet connectivity!"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "Loading, please wait…"
+    }
+  ],
+  "array_leave_slot": [
+    {
+      "key": "FULLDAY",
+      "value": "Full Day"
+    },
+    {
+      "key": "HALFDAY",
+      "value": "Half Day"
+    }
+  ],
+  "array_leave_reject_reason": [
+    {
+      "key": "WRONG_DETAIL",
+      "value": "Wrong details"
+    },
+    {
+      "key": "NOT_ELIGIBLE_FOR_LEAVE",
+      "value": "Not eligible for leave"
+    },
+    {
+      "key": "URGENT_WORK",
+      "value": "Urgent work"
+    },
+    {
+      "key": "SHORT_NOTICE",
+      "value": "Short amount of notice given"
+    },
+    {
+      "key": "OTHER",
+      "value": "Other"
+    }
+  ],
+  "array_leave_apply_note": [
+    {
+      "key": "ILLNESS",
+      "value": "Illness"
+    },
+    {
+      "key": "TRAVEL",
+      "value": "Travel"
+    },
+    {
+      "key": "APPOINTMENT",
+      "value": "Appointment"
+    },
+    {
+      "key": "FAMILY_EMERGENCY",
+      "value": "Family emergency"
+    },
+    {
+      "key": "PERSONAL_REASON",
+      "value": "Personal reason"
+    },
+    {
+      "key": "OTHER",
+      "value": "Other"
+    }
+  ],
+  "my_leave": [
+    {
+      "key": "title_my_leave",
+      "value": "My Leave"
+    },
+    {
+      "key": "message_loading_leaves",
+      "value": "Hold on, we are fetching your leave history…"
+    },
+    {
+      "key": "label_no_leave",
+      "value": "No leave applications yet"
+    },
+    {
+      "key": "error_no_leave",
+      "value": "Click below to apply leave"
+    },
+    {
+      "key": "label_leave_pending",
+      "value": "Pending"
+    },
+    {
+      "key": "label_leave_cancel",
+      "value": "Cancelled"
+    },
+    {
+      "key": "label_leave_approved",
+      "value": "Approved"
+    },
+    {
+      "key": "label_leave_rejected",
+      "value": "Rejected"
+    },
+    {
+      "key": "label_leave_duration",
+      "value": "Leave Duration"
+    },
+    {
+      "key": "label_leave_type",
+      "value": "Leave Type"
+    },
+    {
+      "key": "label_applied_on",
+      "value": "Applied On"
+    },
+    {
+      "key": "button_cancel_leave",
+      "value": "Cancel Leave"
+    },
+    {
+      "key": "button_apply_leave",
+      "value": "Apply Leave"
+    },
+    {
+      "key": "label_cancel_leave_desc_staff",
+      "value": "You want to cancel leave request for %1$s?"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "button_confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "message_cancelling_leave",
+      "value": "Cancelling your leave, please wait…"
+    },
+    {
+      "key": "message_cancel_leave_success",
+      "value": "Leave request successfully cancelled!"
+    },
+    {
+      "key": "error_cancel_leave_failure",
+      "value": "Leave cancellation failed, try again…"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    }
+  ],
+  "apply_leave": [
+    {
+      "key": "title_apply_leave",
+      "value": "Apply Leave"
+    },
+    {
+      "key": "hint_start_date",
+      "value": "Start Date"
+    },
+    {
+      "key": "hint_end_date",
+      "value": "End Date"
+    },
+    {
+      "key": "title_leave_date_range",
+      "value": "Select Leave Date(s)"
+    },
+    {
+      "key": "label_weekly_off",
+      "value": "*The selected dates consists of %1$s weekly holiday."
+    },
+    {
+      "key": "label_leave_duration",
+      "value": "Leave Duration"
+    },
+    {
+      "key": "label_leave_type",
+      "value": "Leave Type"
+    },
+    {
+      "key": "hint_note_optional",
+      "value": "Reason for leave"
+    },
+    {
+      "key": "error_empty_reason",
+      "value": "Please enter reason for leave!"
+    },
+    {
+      "key": "label_leave_request_note",
+      "value": "*Please Note- you won't be able to edit your leave request once applied."
+    },
+    {
+      "key": "label_leave_applied_successfully",
+      "value": "Leave application for %1$s has been applied successfully."
+    },
+    {
+      "key": "button_apply_leave",
+      "value": "Apply Leave"
+    },
+    {
+      "key": "error_select_start_date",
+      "value": "Please select start date!"
+    },
+    {
+      "key": "error_select_end_date",
+      "value": "Please select end date!"
+    },
+    {
+      "key": "error_select_duration",
+      "value": "Please select leave duration!"
+    },
+    {
+      "key": "error_select_type",
+      "value": "Please select leave type!"
+    },
+    {
+      "key": "message_applying_leave",
+      "value": "Applying leave…"
+    },
+    {
+      "key": "hint_note_apply_leave",
+      "value": "Type Note (optional)…"
+    }
+  ],
+  "pending_request": [
+    {
+      "key": "title_pending_requests",
+      "value": "Pending Requests"
+    },
+    {
+      "key": "label_leave_request",
+      "value": "Leave Request"
+    },
+    {
+      "key": "label_leave_request_desc",
+      "value": "See all leave requests"
+    },
+    {
+      "key": "label_resignation_request",
+      "value": "Resignation Request"
+    },
+    {
+      "key": "label_resignation_request_desc",
+      "value": "See all exit requests"
+    },
+    {
+      "key": "label_adjustment_request",
+      "value": "Attendance Adjustment"
+    },
+    {
+      "key": "label_adjustment_request_desc",
+      "value": "See all clock in/out adjustment requests"
+    },
+    {
+      "key": "label_verification_request",
+      "value": "Attendance Verification"
+    },
+    {
+      "key": "label_verification_request_desc",
+      "value": "See all attendance verification(face & location) requests"
+    },
+    {
+      "key": "label_pending_count",
+      "value": "%1$s Pending"
+    },
+    {
+      "key": "label_entry_exit_notifications",
+      "value": "Entry / Exit Notifications"
+    },
+    {
+      "key": "label_entry_exit_notifications_desc",
+      "value": "See all late-entry, overtime notifications"
+    }
+  ],
+  "leave_request": [
+    {
+      "key": "title_leave_request",
+      "value": "Leave Request"
+    },
+    {
+      "key": "title_leave_history",
+      "value": "Leave History"
+    },
+    {
+      "key": "label_leave_applied",
+      "value": "%1$s has applied for Leave"
+    },
+    {
+      "key": "button_accept",
+      "value": "Accept"
+    },
+    {
+      "key": "button_reject",
+      "value": "Reject"
+    },
+    {
+      "key": "label_all_request_clear",
+      "value": "No Request Left"
+    },
+    {
+      "key": "label_all_request_clear_desc",
+      "value": "You have taken actions on all leave requests, Thank you!"
+    },
+    {
+      "key": "button_ok",
+      "value": "Okay"
+    },
+    {
+      "key": "label_approve_leave_desc",
+      "value": "You want to approve %1$s's leave request for %2$s?"
+    },
+    {
+      "key": "label_reject_leave_desc",
+      "value": "You want to reject %1$s's leave request for %2$s?"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "button_confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "message_leave_approved",
+      "value": "Leave application for %1$s has been approved."
+    },
+    {
+      "key": "message_leave_rejected",
+      "value": "Leave application for %1$s has been rejected."
+    },
+    {
+      "key": "message_approving_leave",
+      "value": "Approving leave request, please wait…"
+    },
+    {
+      "key": "message_rejecting_leave",
+      "value": "Rejecting leave request, please wait…"
+    },
+    {
+      "key": "label_leave_duration",
+      "value": "Leave Duration"
+    },
+    {
+      "key": "label_leave_type",
+      "value": "Leave Type"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_no_leave_history",
+      "value": "No leave history found!"
+    },
+    {
+      "key": "label_leave_pending",
+      "value": "Pending"
+    },
+    {
+      "key": "label_leave_cancel",
+      "value": "Cancelled"
+    },
+    {
+      "key": "label_leave_approved",
+      "value": "Approved"
+    },
+    {
+      "key": "label_leave_rejected",
+      "value": "Rejected"
+    },
+    {
+      "key": "hint_reason_reject_leave",
+      "value": "Type reason(optional)…"
+    },
+    {
+      "key": "label_updating_leave_request",
+      "value": "Updating Leave Request..."
+    },
+    {
+      "key": "label_leave_request_updated",
+      "value": "Leave Request Updated Successfully!"
+    },
+    {
+      "key": "label_edit_leave_type",
+      "value": "Edit Leave Type <font color=#597E8D>for %1$s</font>"
+    },
+    {
+      "key": "title_upcoming_leaves",
+      "value": "Leaves"
+    },
+    {
+      "key": "label_pending_requests",
+      "value": "%1$d Pending Requests"
+    },
+    {
+      "key": "label_go_to_leave_requests",
+      "value": "<![CDATA[<u> Go to Leave Requests ></u>]]>"
+    },
+    {
+      "key": "label_no_one_is_on_leave",
+      "value": "No one is on leave"
+    },
+    {
+      "key": "label_employee_is_on_leave",
+      "value": "%1$s will be on leave"
+    },
+    {
+      "key": "label_more_is_on_leave",
+      "value": "%1$d + Employees were on Leave"
+    }
+  ],
+  "leave_detail": [
+    {
+      "key": "title_leave_detail",
+      "value": "Leave Detail"
+    },
+    {
+      "key": "label_employee_name",
+      "value": "Employee Name"
+    },
+    {
+      "key": "label_emp_details",
+      "value": "Employment Details"
+    },
+    {
+      "key": "label_leave_duration",
+      "value": "Leave Duration"
+    },
+    {
+      "key": "label_leave_type",
+      "value": "Leave Type"
+    },
+    {
+      "key": "label_leave_note",
+      "value": "Note/Reason for Leave"
+    },
+    {
+      "key": "label_applied_on",
+      "value": "Applied On"
+    },
+    {
+      "key": "label_rejection_reason",
+      "value": "Rejection Reason"
+    },
+    {
+      "key": "label_approved_by",
+      "value": "Approved by"
+    },
+    {
+      "key": "label_rejected_by",
+      "value": "Rejected by"
+    },
+    {
+      "key": "label_approved_on",
+      "value": "Approved On"
+    },
+    {
+      "key": "label_rejected_on",
+      "value": "Rejected On"
+    },
+    {
+      "key": "button_approve_leave",
+      "value": "Approve Leave"
+    },
+    {
+      "key": "button_reject_leave",
+      "value": "Reject Leave"
+    },
+    {
+      "key": "button_cancel_leave",
+      "value": "Cancel Leave"
+    },
+    {
+      "key": "label_leave_pending",
+      "value": "Pending"
+    },
+    {
+      "key": "label_leave_cancel",
+      "value": "Cancelled"
+    },
+    {
+      "key": "label_leave_approved",
+      "value": "Approved"
+    },
+    {
+      "key": "label_leave_rejected",
+      "value": "Rejected"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_approve_leave_desc",
+      "value": "You want to approve %1$s's leave request for %2$s?"
+    },
+    {
+      "key": "label_reject_leave_desc",
+      "value": "You want to reject %1$s's leave request for %2$s?"
+    },
+    {
+      "key": "label_cancel_leave_desc",
+      "value": "You want to cancel %1$s's leave request for %2$s?"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "button_confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "message_leave_approved",
+      "value": "Leave application for %1$s has been approved."
+    },
+    {
+      "key": "message_leave_rejected",
+      "value": "Leave application for %1$s has been rejected."
+    },
+    {
+      "key": "message_leave_cancelled",
+      "value": "Leave application for %1$s has been cancelled."
+    },
+    {
+      "key": "message_approving_leave",
+      "value": "Approving leave request, please wait…"
+    },
+    {
+      "key": "message_rejecting_leave",
+      "value": "Rejecting leave request, please wait…"
+    },
+    {
+      "key": "message_cancelling_leave",
+      "value": "Cancelling your leave, please wait…"
+    },
+    {
+      "key": "error_cancel_leave_failure",
+      "value": "Leave cancellation failed, try again…"
+    },
+    {
+      "key": "label_cancel_leave_desc_staff",
+      "value": "You want to cancel leave request for %1$s?"
+    },
+    {
+      "key": "hint_reason_reject_leave",
+      "value": "Type reason(optional)…"
+    },
+    {
+      "key": "label_updating_leave_request",
+      "value": "Updating Leave Request..."
+    },
+    {
+      "key": "label_leave_request_updated",
+      "value": "Leave Request Updated Successfully!"
+    },
+    {
+      "key": "label_edit_leave_type",
+      "value": "Edit Leave Type <font color=#597E8D>for %1$s</font>"
+    }
+  ]
+}

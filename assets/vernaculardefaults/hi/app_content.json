@@ -1,0 +1,5268 @@
+{
+  "candidate_detail": [
+    {
+      "key": "label_candidate_profile",
+      "value": "Candidate Profile"
+    },
+    {
+      "key": "label_last_seen",
+      "value": "Last seen %1$s"
+    },
+    {
+      "key": "label_see_more",
+      "value": "See more"
+    },
+    {
+      "key": "label_see_less",
+      "value": "See less"
+    },
+    {
+      "key": "label_highted_text",
+      "value": "* Relevant candidate details are highlighted in green"
+    },
+    {
+      "key": "label_matched",
+      "value": "MATCH"
+    },
+    {
+      "key": "label_verified",
+      "value": "VERIFIED"
+    },
+    {
+      "key": "label_salary_details",
+      "value": "Salary Details"
+    },
+    {
+      "key": "label_current_salary",
+      "value": "Current Salary"
+    }
+  ],
+  "common_data": [
+    {
+      "key": "label_contact_again",
+      "value": "दोबारा संपर्क करें"
+    },
+    {
+      "key": "label_loading_pref",
+      "value": "आपकी नौकरी की प्रेफरेंस लोड हो रही है"
+    },
+    {
+      "key": "label_pref",
+      "value": "नौकरी की प्रेफरेंस"
+    },
+    {
+      "key": "label_pref_added_successfully",
+      "value": "नौकरी की प्रेफरेंस सफलतापूर्वक डाल दी गयी"
+    },
+    {
+      "key": "label_failed_loading_pref_retry",
+      "value": "आपकी नौकरी की प्रेफरेंस लोड करने में विफल। फिर से कोशिश करने के लिये स्क्रीन को टैप करें।"
+    },
+    {
+      "key": "label_highest_education",
+      "value": "उच्चतम शिक्षा"
+    },
+    {
+      "key": "label_edu_updated",
+      "value": "शिक्षा सफलतापूर्वक अपडेट हुई"
+    },
+    {
+      "key": "label_select_highest_qualification",
+      "value": "कृपया अपनी उच्चतम योग्यता चुनें"
+    },
+    {
+      "key": "label_now",
+      "value": "अभी"
+    },
+    {
+      "key": "label_exp_added_successfully",
+      "value": "अनुभव सफलतापूर्वक डाल दिया गया"
+    },
+    {
+      "key": "label_field_mandatory",
+      "value": "यह फील्ड अनिवार्य है"
+    },
+    {
+      "key": "label_current_job",
+      "value": "मैं वर्तमान में यहाँ काम करता हूं"
+    },
+    {
+      "key": "label_joining_date",
+      "value": "कार्यग्रहण तिथि"
+    },
+    {
+      "key": "label_company_name",
+      "value": "कंपनी का नाम"
+    },
+    {
+      "key": "label_skills_loading_failed_retry",
+      "value": "हुनर लोड नहीं हो पाए। दोबारा कोशिश के लिए टैप करें"
+    },
+    {
+      "key": "label_skills_select_role_first",
+      "value": "पद चुनने के बाद हुनर दिखेंगे"
+    },
+    {
+      "key": "label_your_skills",
+      "value": "आपके हुनर"
+    },
+    {
+      "key": "label_role",
+      "value": "पद"
+    },
+    {
+      "key": "label_details_added_successfully",
+      "value": "विवरण सफलतापूर्वक डाल दिया गया"
+    },
+    {
+      "key": "label_add_highest_edu",
+      "value": "उच्चतम शिक्षा डालें"
+    },
+    {
+      "key": "label_add_experience",
+      "value": "अनुभव डालें"
+    },
+    {
+      "key": "label_step_counter",
+      "value": "%2$s में से %1$s स्टेप"
+    },
+    {
+      "key": "label_add_to_preference",
+      "value": "प्रेफरेंस में डालें"
+    },
+    {
+      "key": "label_skip",
+      "value": "छोड़ें"
+    },
+    {
+      "key": "label_file_upload_successful",
+      "value": "फाईल सफलता पूर्वक अपलोड हो गयी! अपने नए प्रोफ़ाइल चित्र को सेट करने के लिए कृपया सेव बटन पर क्लिक करें।"
+    },
+    {
+      "key": "label_file_upload_loader_msg",
+      "value": "फ़ाइल अपलोड हो रही है..कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "label_file_upload_failed",
+      "value": "File upload failed! Please try again."
+    },
+    {
+      "key": "error_name_invalid1",
+      "value": "नाम खाली नहीं रह सकता!"
+    },
+    {
+      "key": "error_name_invalid2",
+      "value": "नाम में नंबर और विशेष अक्षर नहीं हो सकते!"
+    },
+    {
+      "key": "error_name_invalid3",
+      "value": "नाम में नंबर नहीं हो सकते!"
+    },
+    {
+      "key": "error_name_invalid4",
+      "value": "नाम में विशेष अक्षर नहीं हो सकते!"
+    },
+    {
+      "key": "error_name_invalid5",
+      "value": "नाम में 3 से कम अक्षर नहीं हो सकते हैं!"
+    },
+    {
+      "key": "error_unable_to_open_camera",
+      "value": "कैमरा नहीं खुल पाया!"
+    },
+    {
+      "key": "error_provide_sufficient_permission",
+      "value": "कृपया पर्याप्त अनुमति प्रदान करें!"
+    },
+    {
+      "key": "label_save",
+      "value": "सेव करें"
+    },
+    {
+      "key": "label_loader_updating_profile",
+      "value": "आपकी प्रोफाइल अपडेट हो रही है"
+    },
+    {
+      "key": "label_profile_update_title",
+      "value": "बदलाव सेव हो गए!"
+    },
+    {
+      "key": "label_profile_update_message",
+      "value": "आपकी प्रोफ़ाइल को नए बदलावों के साथ सफलतापूर्वक अपडेट कर दिया गया है।"
+    },
+    {
+      "key": "label_ok",
+      "value": "ठीक है"
+    },
+    {
+      "key": "label_select_options",
+      "value": "विकल्प चुनें"
+    },
+    {
+      "key": "label_tell_us_why",
+      "value": "हमें कारण बताएं"
+    },
+    {
+      "key": "button_done",
+      "value": "हो गया"
+    },
+    {
+      "key": "label_add_benefits",
+      "value": "+ लाभ डालें"
+    },
+    {
+      "key": "label_help",
+      "value": "हेल्प"
+    },
+    {
+      "key": "button_clear_all",
+      "value": "क्लियर करें"
+    },
+    {
+      "key": "label_sort_colon",
+      "value": "सॉर्ट करें:"
+    },
+    {
+      "key": "label_best_match",
+      "value": "सर्वश्रेष्ठ मैच"
+    },
+    {
+      "key": "label_chat",
+      "value": "चैट"
+    },
+    {
+      "key": "label_view_less",
+      "value": "कम देखें"
+    },
+    {
+      "key": "label_view_more",
+      "value": "और देखें"
+    },
+    {
+      "key": "label_updating_review_helpful",
+      "value": "रिव्यु सहायक की तरह अपडेट हो रहा है!"
+    },
+    {
+      "key": "label_updating_review_not_helpful",
+      "value": "रिव्यु असहायक की तरह अपडेट हो रहा है!"
+    },
+    {
+      "key": "label_updating_ur_helpful_status",
+      "value": "आपका सहायक स्टेटस अपडेट कर रहे हैं!"
+    },
+    {
+      "key": "error_unable_to_sort_reviews",
+      "value": "रिव्यु सॉर्ट नहीं हो पाए!"
+    },
+    {
+      "key": "label_sorting_reviews",
+      "value": "रिव्यु सॉर्ट हो रहे हैं"
+    },
+    {
+      "key": "label_review_sort1",
+      "value": "सहायकता"
+    },
+    {
+      "key": "label_review_sort3",
+      "value": "सबसे हाल का"
+    },
+    {
+      "key": "label_clear",
+      "value": "क्लियर करें"
+    },
+    {
+      "key": "label_all_reviews",
+      "value": "सारे रिव्यु"
+    },
+    {
+      "key": "label_all_jobs",
+      "value": "सारी नौकरियां"
+    },
+    {
+      "key": "label_all_recruiters",
+      "value": "सारे नियोक्ता"
+    },
+    {
+      "key": "label_unable_to_get_jobs",
+      "value": "नौकरियां लोड नहीं हो पायीं!"
+    },
+    {
+      "key": "label_reviews",
+      "value": "रिव्यु"
+    },
+    {
+      "key": "label_loader_fetching_jobs",
+      "value": "नौकरियां लोड हो रही हैं ... कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "label_loader_fetching_reviews",
+      "value": "रिव्यु लोड हो रहे हैं ... कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "label_loader_fetching_recruiters",
+      "value": "नियोक्ता की सूची लोड हो रही है ... कृपया प्रतीक्षा करें"
+    },
+    {
+      "key": "label_start_date",
+      "value": "प्रारंभ तिथि"
+    },
+    {
+      "key": "error_enter_start_date",
+      "value": "प्रारंभ तिथि दर्ज करें"
+    },
+    {
+      "key": "label_end_date",
+      "value": "अंतिम तिथि"
+    },
+    {
+      "key": "error_enter_end_date",
+      "value": "अंतिम तिथि दर्ज करें"
+    },
+    {
+      "key": "error_enter_start_date_first",
+      "value": "कृपया पहले प्रारंभ तिथि दर्ज करें"
+    },
+    {
+      "key": "error_enter_start_date_exceeded",
+      "value": "प्रारंभ तिथि अंतिम तिथि से अधिक नहीं हो सकती"
+    },
+    {
+      "key": "error_unlock_failed_try",
+      "value": "अनलॉक नहीं किया जा सका, कृपया पुनः प्रयास करें"
+    },
+    {
+      "key": "error_low_no_credit",
+      "value": "क्रेडिट कम या बिलकुल नहीं हैं 😐"
+    },
+    {
+      "key": "message_low_no_credit",
+      "value": "इस उम्मीदवार से संपर्क करने के लिए आपके वॉलेट में पर्याप्त क्रेडिट नहीं हैं। कृपया नया प्लान खरीदें या अपडेट करें"
+    },
+    {
+      "key": "label_explore_plans",
+      "value": "और प्लान देखें"
+    },
+    {
+      "key": "error_pending_review",
+      "value": "कृपया थोड़ा और समय दें"
+    },
+    {
+      "key": "message_pending_review",
+      "value": "आपकी नौकरी लाइव होने पर ही आप इस उम्मीदवार से संपर्क कर सकते हैं। कृपया प्रतीक्षा करें जब तक हम आपको इसके लिए सूचित न करें।"
+    },
+    {
+      "key": "label_view_job",
+      "value": "नौकरी देखें"
+    },
+    {
+      "key": "message_action_incomplete",
+      "value": "अनलॉक नहीं हो पाया! कृपया सुनिश्चित करें कि आपकी नौकरी लाइव है और आपके अकाउंट में पर्याप्त क्रेडिट है"
+    },
+    {
+      "key": "message_loading",
+      "value": "लोड हो रहा है"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "लोड हो रहा है, कृपया प्रतीक्षा करें…"
+    },
+    {
+      "key": "button_apply",
+      "value": "अप्लाई करें"
+    },
+    {
+      "key": "label_resume",
+      "value": "बायोडाटा"
+    },
+    {
+      "key": "error_failed_try_again",
+      "value": "विफल, कृपया पुनः प्रयास करें"
+    },
+    {
+      "key": "generic_error_message",
+      "value": "कोई गड़बड़ है। कृपया पुन: प्रयास करें।"
+    },
+    {
+      "key": "error_storage_permission_denied",
+      "value": "स्टोरेज अनुमति से वंचित"
+    },
+    {
+      "key": "label_candidate",
+      "value": "उम्मीदवार"
+    },
+    {
+      "key": "label_recruiter",
+      "value": "नियोक्ता"
+    },
+    {
+      "key": "label_filter",
+      "value": "फ़िल्टर"
+    },
+    {
+      "key": "label_select_language",
+      "value": "भाषाओं का चयन करें"
+    },
+    {
+      "key": "label_choose_language",
+      "value": "अपनी भाषा चुनें"
+    },
+    {
+      "key": "label_change_language_default",
+      "value": "Change Language"
+    },
+    {
+      "key": "label_change_language",
+      "value": "<![CDATA[भाषा बदलें<br /><small><font color='#646464'>(Change Language)</font></small>]]>"
+    },
+    {
+      "key": "label_language_local",
+      "value": "<![CDATA[Language<br />(%1$s)]]>"
+    },
+    {
+      "key": "label_under_line_language",
+      "value": "<![CDATA[<u>%1$s ></u>]]>"
+    },
+    {
+      "key": "label_select_benefits_title",
+      "value": "प्रस्तावित लाभों का चयन करें"
+    },
+    {
+      "key": "label_currently_working",
+      "value": "मैं अभी इस पद पे काम करता हूँ"
+    },
+    {
+      "key": "label_unable_to_do_action",
+      "value": "एक्शन नहीं हो पाया!"
+    },
+    {
+      "key": "label_yes",
+      "value": "हाँ"
+    },
+    {
+      "key": "label_no",
+      "value": "नहीं"
+    },
+    {
+      "key": "label_report_company",
+      "value": "कंपनी को रिपोर्ट करें"
+    },
+    {
+      "key": "label_submit",
+      "value": "सबमिट करें"
+    },
+    {
+      "key": "label_describe_issue",
+      "value": "अपने इशू को विस्तार में बताएं"
+    },
+    {
+      "key": "label_company_report_success",
+      "value": "सफल!"
+    },
+    {
+      "key": "label_company_report_success_info",
+      "value": "कंपनी को सफलतापूर्वक रिपोर्ट किया गया है!"
+    },
+    {
+      "key": "label_loader_reporting_company",
+      "value": "कंपनी को रिपोर्ट कर रहे हैं!"
+    },
+    {
+      "key": "label_select_reason",
+      "value": "कारण चुनें"
+    },
+    {
+      "key": "label_pls_select_reason",
+      "value": "कंपनी को रिपोर्ट कर रहे हैं"
+    },
+    {
+      "key": "label_select_issue",
+      "value": "इनमें से कोई इशू चुनें"
+    },
+    {
+      "key": "label_not_available",
+      "value": "-NA-"
+    },
+    {
+      "key": "label_location",
+      "value": "लोकेशन"
+    },
+    {
+      "key": "label_experience",
+      "value": "अनुभव"
+    },
+    {
+      "key": "label_qualification",
+      "value": "योग्यता"
+    },
+    {
+      "key": "label_expected_salary",
+      "value": "अपेक्षित वेतन"
+    },
+    {
+      "key": "label_about",
+      "value": "के बारे में"
+    },
+    {
+      "key": "keyskills",
+      "value": "प्रमुख हुनर"
+    },
+    {
+      "key": "label_work_experience",
+      "value": "कार्य अनुभव"
+    },
+    {
+      "key": "label_education",
+      "value": "शिक्षा"
+    },
+    {
+      "key": "label_achievements",
+      "value": "उपलब्धियां"
+    },
+    {
+      "key": "label_certificate",
+      "value": "प्रमाण पत्र"
+    },
+    {
+      "key": "label_job_preference",
+      "value": "नौकरी की प्रैफरेंसेज"
+    },
+    {
+      "key": "label_languages",
+      "value": "भाषाएं"
+    },
+    {
+      "key": "label_personal_info",
+      "value": "व्यक्तिगत जानकारी"
+    },
+    {
+      "key": "button_unlock_chat",
+      "value": "चैट करने के लिए अनलॉक करें"
+    },
+    {
+      "key": "button_contact_now",
+      "value": "संपर्क करें"
+    },
+    {
+      "key": "label_gender",
+      "value": "लिंग"
+    },
+    {
+      "key": "label_hyphen_hyphen",
+      "value": "--"
+    },
+    {
+      "key": "label_dob",
+      "value": "जन्म की तारीख"
+    },
+    {
+      "key": "error_unlock_failed",
+      "value": "विफल हुआ!"
+    },
+    {
+      "key": "label_first_post_job",
+      "value": "लेकिन सबसे पहले, नौकरी पोस्ट करें 😇"
+    },
+    {
+      "key": "info_first_post_job_message",
+      "value": "इस उम्मीदवार की प्रोफ़ाइल देखने के लिए आपको पहले एक नौकरी पोस्ट करने की आवश्यकता है। अब एक नौकरी पोस्ट करें और उनसे संपर्क करने के लिए वापस चेक करें"
+    },
+    {
+      "key": "button_post_job_now",
+      "value": "नौकरी पोस्ट करें"
+    },
+    {
+      "key": "message_sharing",
+      "value": "शेयर हो रहा है…"
+    },
+    {
+      "key": "message_please_wait",
+      "value": "कृपया प्रतीक्षा कीजिये…"
+    },
+    {
+      "key": "message_unlocking",
+      "value": "अनलॉक हो रहा है…"
+    },
+    {
+      "key": "label_call_could_not_initiated",
+      "value": "कॉल शुरू नहीं हो पायी"
+    },
+    {
+      "key": "error_invalid_application_time",
+      "value": "आप इस समय नियोक्ता से कनेक्ट नहीं हो सकते हैं। कृपया उन्हें सुबह 9 बजे - शाम 9 बजे के बीच कॉल करने का प्रयास करें।"
+    },
+    {
+      "key": "error_call_failed",
+      "value": "कॉल नहीं हो पायी! कृपया पुन: प्रयास करें"
+    },
+    {
+      "key": "message_unlocking_wait",
+      "value": "हो रहा है! कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "share_other_profile_base_text",
+      "value": "Workex ऐप - भारत का पसंदीदा जॉब-सर्च और रिक्रूटमेंट प्लेटफॉर्म - पर इस प्रोफाइल को देखें ! आप अपनी प्रोफाइल मिनटों में बना सकते हैं और इसे दूसरों के साथ शेयर भी कर सकते हैं। एप्लिकेशन डाउनलोड करें और शुरू करें -%2$s"
+    },
+    {
+      "key": "message_fetching_jobs",
+      "value": "नौकरियां लोड हो रही हैं, कृपया प्रतीक्षा करें…"
+    },
+    {
+      "key": "job_salary",
+      "value": "%1$s - %2$s"
+    },
+    {
+      "key": "error_some_occurred",
+      "value": "कोई गड़बड़ है। कृपया पुन: प्रयास करें।"
+    },
+    {
+      "key": "label_other",
+      "value": "अन्य"
+    },
+    {
+      "key": "label_sort",
+      "value": "सॉर्ट करें:"
+    },
+    {
+      "key": "error_enter_company_name",
+      "value": "कंपनी का नाम दर्ज करें"
+    },
+    {
+      "key": "label_filter_sort",
+      "value": "सॉर्ट / फ़िल्टर"
+    },
+    {
+      "key": "error_enter_location",
+      "value": "कृपया अपना पता दर्ज करें"
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "कृपया इंटरनेट कनेक्टिविटी की जाँच करें!"
+    },
+    {
+      "key": "message_success_unlocked",
+      "value": "अब यह उम्मीदवार आपसे और आप इससे कभी भी संपर्क कर सकते हैं! जारी रखें!!"
+    },
+    {
+      "key": "label_rating",
+      "value": "रेटिंग"
+    },
+    {
+      "key": "label_edit",
+      "value": "एडिट करें"
+    },
+    {
+      "key": "label_next",
+      "value": "आगे बढ़ें"
+    },
+    {
+      "key": "label_monthly_salary",
+      "value": "मासिक वेतन"
+    },
+    {
+      "key": "title_add_job_details",
+      "value": "हमें बताएं आप किसे भर्ती करना चाहते हैं?"
+    },
+    {
+      "key": "label_job_location",
+      "value": "नौकरी की लोकेशन"
+    },
+    {
+      "key": "error_enter_job_location",
+      "value": "नौकरी की लोकेशन दर्ज करें"
+    },
+    {
+      "key": "label_additional_header",
+      "value": "सबसे अच्छे उम्मीदवार आकर्षित करने के लिए थोड़ा और"
+    },
+    {
+      "key": "label_okay_got_it",
+      "value": "ठीक है, समझ आ गया"
+    },
+    {
+      "key": "error_no_recommended_candidate",
+      "value": "कोई रेकमेंडेड उम्मीदवार नहीं मिला"
+    },
+    {
+      "key": "message_pending_application",
+      "value": "जब नियोक्ता आपकी एप्लीकेशन को शॉर्टलिस्ट कर लेगा तब आप उनसे संपर्क कर सकते हैं। या उनके खुद आपसे संपर्क करने तक कृपया प्रतीक्षा करें।"
+    },
+    {
+      "key": "hint_search_by_industry",
+      "value": "उद्योग, स्थान, पद या हुनर द्वारा नौकरियां खोजें"
+    },
+    {
+      "key": "error_could_not_apply_job",
+      "value": "नौकरी के लिए अप्लाई नहीं कर पाए!"
+    },
+    {
+      "key": "error_could_not_make_call",
+      "value": "कॉल नहीं हो पायी!"
+    },
+    {
+      "key": "label_perks_benefits",
+      "value": "भत्ते और लाभ"
+    },
+    {
+      "key": "label_application_sent",
+      "value": "एप्लीकेशन भेज दिया गया 👍"
+    },
+    {
+      "key": "error_no_jobs_found",
+      "value": "​​कोई नौकरी नहीं मिली"
+    },
+    {
+      "key": "label_dismiss",
+      "value": "डिसमिस करें"
+    },
+    {
+      "key": "share_job_base_text",
+      "value": "Workex ऐप - भारत का पसंदीदा जॉब और करियर प्लेटफार्म - पर इस नौकरी को देखें! अपनी लोकेशन पे किसी नौकरी पर अप्लाई करें! एप्लिकेशन डाउनलोड करें और शुरू करें - %2$s"
+    },
+    {
+      "key": "label_continue_applying",
+      "value": "अप्लाई करना जारी रखें"
+    },
+    {
+      "key": "label_call_failed",
+      "value": "कॉल विफल हुई"
+    },
+    {
+      "key": "message_invalid_call_time",
+      "value": "केवल सुबह 8 से रात 9 बजे तक कॉल करने की अनुमति है"
+    },
+    {
+      "key": "message_recruiter_call_off",
+      "value": "नियोक्ता ने कालिंग को बंद कर रखा है! कृपया मैसेज भेजें।"
+    },
+    {
+      "key": "label_my_jobs",
+      "value": "मेरी नौकरियां"
+    },
+    {
+      "key": "label_changes_unsaved_title",
+      "value": "बदलाव सेव नहीं हुए!"
+    },
+    {
+      "key": "label_changes_unsaved_info",
+      "value": "यदि आप जारी रखते हैं तो आपके सभी परिवर्तन खो जाएंगे। पक्का आप कैंसिल करना चाहते हैं?"
+    },
+    {
+      "key": "label_add_more_skills",
+      "value": "और हुनर डालें"
+    },
+    {
+      "key": "label_see_all_skills",
+      "value": "सारे हुनर देखें"
+    },
+    {
+      "key": "label_hide_skills",
+      "value": "छिपाएं"
+    },
+    {
+      "key": "label_skills",
+      "value": "हुनर"
+    },
+    {
+      "key": "label_skills_required",
+      "value": "आवश्यक योग्यता"
+    },
+    {
+      "key": "label_edit_job",
+      "value": "नौकरी एडिट करें"
+    },
+    {
+      "key": "label_changes_saved",
+      "value": "बदलाव सेव हो गया!"
+    },
+    {
+      "key": "label_job_updated_info",
+      "value": "आपकी नौकरी को नवीनतम बदलावों के साथ सफलतापूर्वक अपडेट कर दिया गया है।"
+    },
+    {
+      "key": "error_enter_industry",
+      "value": "नौकरी उद्योग दर्ज करें"
+    },
+    {
+      "key": "label_currently_hiring_for",
+      "value": "किसके लिए भर्ती है"
+    },
+    {
+      "key": "label_check_back",
+      "value": "कुछ दिनों के बाद वापस चेक करें!"
+    },
+    {
+      "key": "label_no_posted_jobs",
+      "value": "इस नियोक्ता ने अभी तक कोई नौकरी नहीं डाली है!"
+    },
+    {
+      "key": "label_signout",
+      "value": "लॉगआउट करें"
+    },
+    {
+      "key": "message_signout",
+      "value": "क्या आप लॉग आउट करना चाहते हैं?"
+    },
+    {
+      "key": "hint_email",
+      "value": "ईमेल"
+    },
+    {
+      "key": "hint_text_total_work_experience",
+      "value": "कुल कार्य अनुभव"
+    },
+    {
+      "key": "label_male",
+      "value": "पुरुष"
+    },
+    {
+      "key": "label_female",
+      "value": "महिला"
+    },
+    {
+      "key": "label_fresher",
+      "value": "फ्रेशर"
+    },
+    {
+      "key": "label_experienced",
+      "value": "अनुभवी"
+    },
+    {
+      "key": "label_status",
+      "value": "स्टेटस"
+    },
+    {
+      "key": "title_expected_salary_in_rs",
+      "value": "अपेक्षित वेतन का चयन करें (रु में)"
+    },
+    {
+      "key": "title_current_salary_in_rs",
+      "value": "वर्तमान वेतन का चयन करें (रु में)"
+    },
+    {
+      "key": "title_experience_in_years",
+      "value": "वर्षों में अनुभव का चयन करें"
+    },
+    {
+      "key": "label_comma_separator",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "key": "label_describe_issue",
+      "value": "अपनी समस्या को विस्तार में बताएं"
+    },
+    {
+      "key": "loader_reporting_job",
+      "value": "नौकरी रिपोर्ट हो रही है ..."
+    },
+    {
+      "key": "label_report_sent",
+      "value": "रिपोर्ट हो गयी!"
+    },
+    {
+      "key": "label_report_job_failed",
+      "value": "नौकरी रिपोर्ट नहीं हो पायी!"
+    },
+    {
+      "key": "label_profile_act_30_days",
+      "value": "पिछले 30 दिनों में नियोक्ता ने आपकी प्रोफाइल देखी है।"
+    },
+    {
+      "key": "label_profile_act_90_days",
+      "value": "पिछले 90 दिनों में नियोक्ता ने आपकी प्रोफाइल में दिलचस्पी दिखाई है।"
+    },
+    {
+      "key": "label_profile_views",
+      "value": "प्रोफ़ाइल पे व्यूज"
+    },
+    {
+      "key": "label_no_users_found",
+      "value": "कोई यूजर नहीं मिला"
+    },
+    {
+      "key": "label_okay_got_it",
+      "value": "ठीक है, समझ आ गया"
+    },
+    {
+      "key": "label_complete",
+      "value": "पूरा करें"
+    },
+    {
+      "key": "label_updated_profile_text",
+      "value": "नियोक्ता की अपडेटेड प्रोफाइल को संपर्क करने की सम्भावना ज्यादा है"
+    },
+    {
+      "key": "label_profile_details_missing",
+      "value": "%1$d प्रोफाइल का विवरण नहीं है >"
+    },
+    {
+      "key": "label_profile_detail_missing",
+      "value": "%1$d प्रोफाइल का विवरण नहीं है >"
+    },
+    {
+      "key": "label_report_job",
+      "value": "नौकरी को रिपोर्ट करें"
+    },
+    {
+      "key": "label_see_all_benefits",
+      "value": "सारे लाभ देखें"
+    },
+    {
+      "key": "label_hide_benefits",
+      "value": "छिपाएँ"
+    },
+    {
+      "key": "label_click_save_to_update",
+      "value": "अपने बदलावों को अपडेट करने के लिए कृपया सेव बटन पर क्लिक करें"
+    },
+    {
+      "key": "label_live_jobs",
+      "value": "लाइव नौकरियां"
+    },
+    {
+      "key": "label_my_posted_jobs",
+      "value": "मेरी डाली गयी नौकरियां"
+    },
+    {
+      "key": "label_recommended_candidates",
+      "value": "रेकमेंडेड उम्मीदवार"
+    },
+    {
+      "key": "message_signing_out",
+      "value": "लॉगआउट हो रहा है…"
+    },
+    {
+      "key": "error_could_not_signout",
+      "value": "लॉगआउट नहीं हो सका!"
+    },
+    {
+      "key": "label_search_result",
+      "value": "%1$d परिणाम"
+    },
+    {
+      "key": "label_my_account",
+      "value": "मेरा अकाउंट"
+    },
+    {
+      "key": "label_select_job_type",
+      "value": "रोज़गार का प्रकार चुनें"
+    },
+    {
+      "key": "label_delete_experience",
+      "value": "अनुभव को हटाएँ"
+    },
+    {
+      "key": "label_delete_exp_info",
+      "value": "क्या आप वाकई इस अनुभव को हटाना चाहते हैं?"
+    },
+    {
+      "key": "error_no_jobs_matching",
+      "value": "इस क्राइटेरिया के लिए नौकरी नहीं है"
+    },
+    {
+      "key": "label_oops",
+      "value": "ऊप्स! 😐"
+    },
+    {
+      "key": "info_unable_to_take_job_live",
+      "value": "आपके ख़रीदे हुए प्लान से इस नौकरी को लाइव नहीं ले जा सकते। कृपया अपनी पुरानी 'एक्टिव' नौकरियों में से किसी को हाईड या बंद कर दीजिये या फिर एक नया प्लान खरीद लीजिये।"
+    },
+    {
+      "key": "label_buy_a_new_plan",
+      "value": "नया प्लान खरीदें"
+    },
+    {
+      "key": "message_relevant_candidates",
+      "value": "इस नौकरी के लिए उचित उम्मीदवार दिखाए जा रहे हैं"
+    },
+    {
+      "key": "message_job_under_review",
+      "value": "यह नौकरी रिव्यु में है"
+    },
+    {
+      "key": "error_no_unlocked_candidates",
+      "value": "कोई अनलॉक किया हुआ उम्मीदवार नहीं है"
+    },
+    {
+      "key": "message_sharing_job",
+      "value": "नौकरी शेयर हो रही है…"
+    },
+    {
+      "key": "message_call_again",
+      "value": "हम आपको पुनः 9AM पर कॉल करने के लिए याद दिलाएंगे "
+    },
+    {
+      "key": "message_hire",
+      "value": "उम्मीदवार की नियुक्ति सम्पूर्ण"
+    },
+    {
+      "key": "message_reject",
+      "value": "आवेदन खारिज"
+    },
+    {
+      "key": "message_request_interview",
+      "value": "इंटरव्यू का अनुरोध किया गया "
+    },
+    {
+      "key": "message_reject_offer",
+      "value": "नौकरी का ऑफर ख़ारिज "
+    },
+    {
+      "key": "message_shortlist",
+      "value": "उम्मीदवार शॉर्टलिस्ट हो गए"
+    },
+    {
+      "key": "dialog_title_reject",
+      "value": "क्या आप निश्चित हैं?"
+    },
+    {
+      "key": "dialog_message_reject",
+      "value": "अगर आपने इस उम्मीदवार को रिजेक्ट किया तो आपकी और इनकी आगे बात नहीं हो पाएगी। हलाकि, आप दुबारा इनसे संपर्क कर सकते है 'Reopen Application' पे क्लिक कर केl क्या आपका अब भी यही विचार है?"
+    },
+    {
+      "key": "dialog_title_reject_offer",
+      "value": "क्या आप निश्चित हैं?"
+    },
+    {
+      "key": "dialog_message_reject_offer",
+      "value": "आपकी इस नियोक्ता से आगे कोई बात नहीं हो पाएगी अगर आप ऑफर रिजेक्ट करते हैं तो। हलाकि, आप दुबारा इनसे संपर्क कर सकते है 'Reopen Application' पे क्लिक कर केl क्या आपका अब  भी  यही विचार है?"
+    },
+    {
+      "key": "dialog_title_shortlist",
+      "value": "बहुत अच्छे, चलिए अब आगे बढ़ते हैं।  "
+    },
+    {
+      "key": "dialog_message_shortlist",
+      "value": "हमने उम्मीदवार को सूचित कर दिया है की आपने उन्हें इस नौकरी के लिए शॉर्टलिस्ट कर लिया है। अब आप उन्हें इंटरव्यू के समय, तिथि और स्थान की जानकारी प्रदान कर दें।  "
+    },
+    {
+      "key": "hint_start_typing",
+      "value": "टाइप करना शुरू करें…"
+    },
+    {
+      "key": "label_all_jobs_button",
+      "value": "सारी नौकरियां"
+    },
+    {
+      "key": "label_whats_app_not_initiated",
+      "value": "व्हाट्सएप शुरू नहीं कर सका"
+    },
+    {
+      "key": "label_whatsapp_hr",
+      "value": "WHATSAPP HR"
+    },
+    {
+      "key": "button_whatsapp_now",
+      "value": "WHATSAPP NOW"
+    },
+    {
+      "key": "label_no_internet_title",
+      "value": "OOPS!"
+    },
+    {
+      "key": "label_no_internet_desc",
+      "value": "No internet connection found, Please check your connection."
+    },
+    {
+      "key": "label_server_maintenance_title",
+      "value": "Server is down!"
+    },
+    {
+      "key": "label_server_maintenance_message",
+      "value": "This app is currently down and will back up in a few minutes. Grab a tea / coffee and check back in few minutes."
+    }
+  ],
+  "array_gender": [
+    {
+      "key": "Male",
+      "value": "पुरुष"
+    },
+    {
+      "key": "Female",
+      "value": "महिला"
+    },
+    {
+      "key": "Other",
+      "value": "अन्य"
+    }
+  ],
+  "array_job_gender": [
+    {
+      "key": "Any",
+      "value": "कोई भी"
+    },
+    {
+      "key": "Male",
+      "value": "पुरुष"
+    },
+    {
+      "key": "Female",
+      "value": "महिला"
+    }
+  ],
+  "array_qualification": [
+    {
+      "key": "Phd",
+      "value": "पीएचडी"
+    },
+    {
+      "key": "Masters",
+      "value": "पोस्ट ग्रेजुएट"
+    },
+    {
+      "key": "Graduate",
+      "value": "ग्रेजुएट"
+    },
+    {
+      "key": "Diploma",
+      "value": "डिप्लोमा"
+    },
+    {
+      "key": "10+2 Pass",
+      "value": "12वीं पास"
+    },
+    {
+      "key": "10th Pass",
+      "value": "10वीं पास"
+    },
+    {
+      "key": "Below 10th",
+      "value": "10वीं से कम"
+    },
+    {
+      "key": "Other than mentioned",
+      "value": "उपरोक्त के अलावा"
+    }
+  ],
+  "array_experience": [
+    {
+      "key": "Fresher",
+      "value": "फ्रेशर"
+    },
+    {
+      "key": "1 Year",
+      "value": "1 साल"
+    },
+    {
+      "key": "2 Years",
+      "value": "2 साल"
+    },
+    {
+      "key": "3 Years",
+      "value": "3 साल"
+    },
+    {
+      "key": "4 Years",
+      "value": "4 साल"
+    },
+    {
+      "key": "5 Years",
+      "value": "5 साल"
+    },
+    {
+      "key": "6 Years",
+      "value": "6 साल"
+    },
+    {
+      "key": "7 Years",
+      "value": "7 साल"
+    },
+    {
+      "key": "7+ Years",
+      "value": "7+ साल"
+    }
+  ],
+  "array_join": [
+    {
+      "key": "Immediately",
+      "value": "तुरंत"
+    },
+    {
+      "key": "15 Days",
+      "value": "15 दिन"
+    },
+    {
+      "key": "60 Days",
+      "value": "60 दिन"
+    }
+  ],
+  "array_recruiter_home_sort": [
+    {
+      "key": "DEFAULT",
+      "value": "सर्वश्रेष्ठ मैच"
+    },
+    {
+      "key": "DISTANCE",
+      "value": "निकटता (दूरी)"
+    },
+    {
+      "key": "DATE",
+      "value": "नए उम्मीदवार"
+    }
+  ],
+  "array_candidate_home_sort": [
+    {
+      "key": "DEFAULT",
+      "value": "सर्वश्रेष्ठ मैच"
+    },
+    {
+      "key": "DATE",
+      "value": "नयी नौकरियां"
+    },
+    {
+      "key": "DISTANCE",
+      "value": "निकटता (दूरी)"
+    }
+  ],
+  "array_feedback_success_message": [
+    {
+      "key": "rate_1",
+      "value": "हमें बेहद निराशा हुई ये जान के कि हम आपकी उम्मीदों पे खरे नहीं उतरे। हम इन मुद्दों को सुधारने के लिए काम करेंगे।"
+    },
+    {
+      "key": "rate_2",
+      "value": "हमें बेहद निराशा हुई ये जान के कि हम आपकी उम्मीदों पे खरे नहीं उतरे। हम अगली बार और कठिन प्रयास करेंगे।"
+    },
+    {
+      "key": "rate_3",
+      "value": "हमें बताने के लिए आपका धन्यवाद। हम आगे सुधार करने के लिए अपनी पूरी कोशिश करेंगे।"
+    }
+  ],
+  "array_feedback_playstore_title": [
+    {
+      "key": "title_1",
+      "value": "हमें आपसे यह जान के ख़ुशी हुई।"
+    },
+    {
+      "key": "title_2",
+      "value": "Wohoo! हमें यह जानकार काफी ख़ुशी हुई!"
+    }
+  ],
+  "array_feedback_playstore_text": [
+    {
+      "key": "message_1",
+      "value": "क्या आप हमारी मदद Playstore पे भी करना चाहेंगे?"
+    },
+    {
+      "key": "message_2",
+      "value": "चलिए फिर प्लेस्टोर पे रेटिंग देते हैं!"
+    }
+  ],
+  "onboarding": [
+    {
+      "key" : "label_login",
+      "value" : "लॉगिन"
+    },
+    {
+      "key" : "hint_mobile_number",
+      "value" : "मोबाइल नंबर दर्ज करें"
+    },
+    {
+      "key" : "label_login_title",
+      "value" : "कार्यबल और व्यवसायों को एक साथ लाएं।"
+    },
+    {
+      "key": "label_select_language",
+      "value": "भाषाओं का चयन करें"
+    },
+    {
+      "key": "label_choose_language",
+      "value": "अपनी भाषा चुनें"
+    },
+    {
+      "key": "label_change_language_default",
+      "value": "भाषा बदलें"
+    },
+    {
+      "key": "label_change_language",
+      "value": "<![CDATA[भाषा बदलें<br /><small><font color='#646464'>(भाषा बदलें)</font></small>]]>"
+    },
+    {
+      "key": "label_language_local",
+      "value": "<![CDATA[Language<br />(%1$s)]]>"
+    },
+    {
+      "key": "label_under_line_language",
+      "value": "<![CDATA[<u>%1$s ></u>]]>"
+    },
+    {
+      "key": "label_find_jobs_find_candidates",
+      "value": "<![CDATA[नौकरी <b>खोजें.</b> उम्मीदवार <br/><b>खोजें.</b>]]>"
+    },
+    {
+      "key": "label_fulfil_your_job_search",
+      "value": "<![CDATA[Workex के साथ अपनी <b>नौकरी की खोज</b> और <b>नियुक्ति की ज़रूरतों</b> को पूरा करें।]]>"
+    },
+    {
+      "key": "label_logged_in_as",
+      "value": "%1$s लॉगिन करें"
+    },
+    {
+      "key": "label_let_get_started",
+      "value": "चलिए शुरू करें।"
+    },
+    {
+      "key": "label_tell_us_number",
+      "value": "अपना मोबाइल नंबर दर्ज करें"
+    },
+    {
+      "key": "label_plus_91",
+      "value": "+91"
+    },
+    {
+      "key": "label_terms",
+      "value": "अपना नंबर प्रदान करके, आप व्हाट्सएप और एसएमएस के माध्यम से नौकरी की सभी सूचनाएं और अपडेट प्राप्त करने के लिए सहमत हैं और हमारी गोपनीयता नीति की शर्तों से भी सहमत हैं।",
+      "type": "CTA",
+      "style": {
+        "cta_start_index": 127,
+        "cta_end_index": 140,
+        "cta_color": "#2269ff"
+      }
+    },
+    {
+      "key": "label_privacy_policy",
+      "value": "गोपनीयता नीति"
+    },
+    {
+      "key": "label_enter_code",
+      "value": "ओटीपी दर्ज करें"
+    },
+    {
+      "key": "label_sent_to",
+      "value": "%1$s पर भेजा गया        ·        "
+    },
+    {
+      "key": "label_timer",
+      "value": "00:%1$s"
+    },
+    {
+      "key": "label_did_not_get_code",
+      "value": "ओटीपी नहीं मिला?"
+    },
+    {
+      "key": "label_candidate_info_title",
+      "value": "हमें आपके बारे में जानना अच्छा लगेगा"
+    },
+    {
+      "key": "label_candidate_info_subtext",
+      "value": "नौकरी ढूंढने के लिए प्रोफाइल बनाएं।"
+    },
+    {
+      "key": "label_add_photo",
+      "value": "फोटो डालें"
+    },
+    {
+      "key": "label_by_registering",
+      "value": "रजिस्टर करके, आप सहमत हैं हमारे"
+    },
+    {
+      "key": "label_hi_name",
+      "value": "नमस्ते, %1$s।"
+    },
+    {
+      "key": "label_choose_work_status",
+      "value": "अपनी कार्य स्थिति चुनें"
+    },
+    {
+      "key": "label_your_highest_qualification",
+      "value": "आपकी सर्वोच्च योग्यता"
+    },
+    {
+      "key": "label_select_experience",
+      "value": "अनुभव का चयन करें (सालों में)"
+    },
+    {
+      "key": "label_what_kind_job",
+      "value": "आप किस तरह की नौकरियों ढूंढ रहे हैं?"
+    },
+    {
+      "key": "label_salary_expectations",
+      "value": "वेतन अपेक्षाएं"
+    },
+    {
+      "key": "label_tell_us_work_exp",
+      "value": "हमें अपने नवीनतम कार्य अनुभव के बारे में बताएं"
+    },
+    {
+      "key": "label_current_job_onboarding",
+      "value": "यह मेरी मौजूदा नौकरी है"
+    },
+    {
+      "key": "label_monthly",
+      "value": "(प्रति माह)"
+    },
+    {
+      "key": "label_when_join",
+      "value": "नियुक्त होने पर आप कितनी जल्दी कार्यग्रहण कर सकते हैं?"
+    },
+    {
+      "key": "label_select_salary",
+      "value": "वेतन चुनें"
+    },
+    {
+      "key": "label_cant_find_company",
+      "value": "आपकी %1$s नहीं मिली? चिंता मत करिये।"
+    },
+    {
+      "key": "label_add_your_company",
+      "value": "+अपनी %1$s डालें"
+    },
+    {
+      "key": "label_degree",
+      "value": "डिग्री"
+    },
+    {
+      "key": "label_company",
+      "value": "कंपनी"
+    },
+    {
+      "key": "label_industry",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "label_role",
+      "value": "पद"
+    },
+    {
+      "key": "label_designation",
+      "value": "पद"
+    },
+    {
+      "key": "label_institute",
+      "value": "संस्थान"
+    },
+    {
+      "key": "label_select_job_industry",
+      "value": "नौकरी श्रेणी का चयन करें"
+    },
+    {
+      "key": "label_select_up_to_3",
+      "value": "आप 3 तक का चयन कर सकते हैं"
+    },
+    {
+      "key": "label_select_area_of_interest",
+      "value": "कृपया अपनी रुचि का क्षेत्र चुनें"
+    },
+    {
+      "key": "label_good_to_go",
+      "value": "आगे जाने के लिए तैयार।"
+    },
+    {
+      "key": "label_out_of_three",
+      "value": "%1$d/3"
+    },
+    {
+      "key": "label_known_for",
+      "value": "आप किस लिए जाने जाते हैं?"
+    },
+    {
+      "key": "label_state_top_skills",
+      "value": "अपने हुनर का चयन करें। बेहतर हुनर, बेहतर रोजगार के अवसर।"
+    },
+    {
+      "key": "label_tell_us_about_yourself",
+      "value": "अपने बारे में बताएं"
+    },
+    {
+      "key": "label_creating_profile",
+      "value": "अपनी प्रोफाइल बनाने से शुरुआत करें"
+    },
+    {
+      "key": "label_have_referral",
+      "value": "<![CDATA[<u>मेरे पास एक रेफरल कोड है</u>]]>"
+    },
+    {
+      "key": "label_referral_applied_success",
+      "value": "रेफरल कोड सफलतापूर्वक लग गया"
+    },
+    {
+      "key": "title_category_change",
+      "value": "विभिन्न श्रेणी का पता चला"
+    },
+    {
+      "key": "message_category_change",
+      "value": "आपके द्वारा चुनी गई भूमिका विभिन्न श्रेणी की है, क्या आप नई श्रेणी के साथ आगे बढ़ना चाहेंगे?"
+    },
+    {
+      "key": "hint_name",
+      "value": "नाम"
+    },
+    {
+      "key": "hint_preferred_job_location",
+      "value": "लोकेशन जिसपे नौकरी ढूंढ रहे"
+    },
+    {
+      "key": "hint_preferred_job_industry",
+      "value": "उद्योग जिसमें नौकरी ढूंढ रहे"
+    },
+    {
+      "key": "hint_latest_company_name",
+      "value": "नवीनतम कंपनी का नाम"
+    },
+    {
+      "key": "hint_latest_role",
+      "value": "नवीनतम भूमिका"
+    },
+    {
+      "key": "hint_designation",
+      "value": "नवीनतम नौकरी का पद"
+    },
+    {
+      "key": "hint_from",
+      "value": "कब से"
+    },
+    {
+      "key": "hint_to",
+      "value": "कब तक"
+    },
+    {
+      "key": "hint_autocomplete",
+      "value": "हुनर उदा:(स्नातक)"
+    },
+    {
+      "key": "hint_skill",
+      "value": "हुनर (उदा: प्रबंधक, जावा, विश्लेषक)"
+    },
+    {
+      "key": "hint_degree",
+      "value": "डिग्री (उदा: इंजीनियरी स्नातक)"
+    },
+    {
+      "key": "hint_company",
+      "value": "कंपनी (उदा: टाटा)"
+    },
+    {
+      "key": "hint_industry",
+      "value": "नौकरी श्रेणी (उदा: स्वास्थय सेवा)"
+    },
+    {
+      "key": "hint_role",
+      "value": "पद (उदा: प्रबंधक)"
+    },
+    {
+      "key": "hint_designation_ex",
+      "value": "पद (उदा: प्रबंधक)"
+    },
+    {
+      "key": "hint_institute",
+      "value": "कॉलेज (उदा: बेंगलुरु विश्वविद्यालय)"
+    },
+    {
+      "key": "hint_your_location",
+      "value": "आपकी लोकेशन"
+    },
+    {
+      "key": "hint_search_location",
+      "value": "इलाका या शहर टाइप करें"
+    },
+    {
+      "key": "hint_your_full_name",
+      "value": "आपका पूरा नाम"
+    },
+    {
+      "key": "hint_your_work_email",
+      "value": "आपकी वर्क ईमेल"
+    },
+    {
+      "key": "hint_company_location",
+      "value": "कंपनी की लोकेशन*"
+    },
+    {
+      "key": "hint_your_company_name",
+      "value": "आपकी कंपनी का नाम*"
+    },
+    {
+      "key": "hint_your_designation_in_company",
+      "value": "कंपनी में आपका पद*"
+    },
+    {
+      "key": "button_search_jobs",
+      "value": "नौकरी तलाशें"
+    },
+    {
+      "key": "button_hire_candidates",
+      "value": "उम्मीदवार भर्ती करें"
+    },
+    {
+      "key": "button_verify",
+      "value": "वेरीफाई करें"
+    },
+    {
+      "key": "button_register",
+      "value": "रजिस्टर करें"
+    },
+    {
+      "key": "button_terms_and_conditions",
+      "value": "नियम और शर्तें।"
+    },
+    {
+      "key": "button_add_more_experience",
+      "value": "और अनुभव डालें"
+    },
+    {
+      "key": "button_create_profile",
+      "value": "मेरी प्रोफाइल बनाएं"
+    },
+    {
+      "key": "button_skip",
+      "value": "छोड़ दें"
+    },
+    {
+      "key": "message_requesting_otp",
+      "value": "ओटीपी अनुरोधित कर रहे…"
+    },
+    {
+      "key": "message_auth_verification",
+      "value": "ओटीपी वेरीफाई कर रहे…"
+    },
+    {
+      "key": "message_please_wait",
+      "value": "कृपया प्रतीक्षा कीजिये…"
+    },
+    {
+      "key": "user_blocked_title",
+      "value": "उपभोक्ता को ब्लॉक किया गया है।"
+    },
+    {
+      "key": "user_blocked_message",
+      "value": "आपको हमारे नियमों और शर्तों का उल्लंघन करने के लिए Workex Application से ब्लॉक किया गया है। अधिक जानकारी के लिए सपोर्ट टीम से संपर्क करें।"
+    },
+    {
+      "key": "error_could_not_login",
+      "value": "ठीक से लॉगिन नहीं हो पाया। कृपया लॉगिन के बाद लिंक को फिर से खोलें।"
+    },
+    {
+      "key": "error_enter_valid_mobile",
+      "value": "वैध मोबाइल नंबर दर्ज करें"
+    },
+    {
+      "key": "error_enter_your_name",
+      "value": "अपना नाम दर्ज करें"
+    },
+    {
+      "key": "error_enter_email",
+      "value": "अपना ईमेल दर्ज करें"
+    },
+    {
+      "key": "error_gender_not_selected",
+      "value": "कृपया अपना लिंग चुनें"
+    },
+    {
+      "key": "error_whatsapp_not_installed",
+      "value": "WhatsApp इंस्टॉल नहीं किया गया है"
+    },
+    {
+      "key": "error_could_not_open_link",
+      "value": "लिंक नहीं खुला।"
+    },
+    {
+      "key": "error_select_highest_qualification",
+      "value": "कृपया अपनी उच्चतम शिक्षा योग्यता चुनें"
+    },
+    {
+      "key": "error_select_job_location",
+      "value": "कृपया अपनी लोकेशन चुनें"
+    },
+    {
+      "key": "error_select_total_experience",
+      "value": "कृपया अपना कुल अनुभव चुनें"
+    },
+    {
+      "key": "error_select_job",
+      "value": "कृपया अपनी पसंदीदा नौकरी चुनें"
+    },
+    {
+      "key": "error_select_location",
+      "value": "कृपया अपनी पसंदीदा लोकेशन चुनें"
+    },
+    {
+      "key": "error_select_start_date",
+      "value": "पहले प्रारंभ तिथि चुनें"
+    },
+    {
+      "key": "error_enter_job_industry",
+      "value": "कृपया अपनी नौकरी श्रेणी दर्ज करें"
+    },
+    {
+      "key": "error_enter_designation",
+      "value": "कृपया अपना पद दर्ज करें"
+    },
+    {
+      "key": "error_enter_job_start_date",
+      "value": "कृपया अपनी नौकरी की प्रारंभ तिथि दर्ज करें"
+    },
+    {
+      "key": "error_enter_job_end_date",
+      "value": "कृपया अपनी नौकरी की अंतिम तिथि दर्ज करें"
+    },
+    {
+      "key": "error_select_salary",
+      "value": "कृपया अपना वेतन चुनें"
+    },
+    {
+      "key": "error_select_job_industry",
+      "value": "कृपया अपनी नौकरी श्रेणी चुनें"
+    },
+    {
+      "key": "error_empty_search_cannot_save",
+      "value": "खाली सर्च को सेव नहीं कर सकते"
+    },
+    {
+      "key": "error_no_skill_selected",
+      "value": "कोई हुनर चयनित नहीं है।"
+    },
+    {
+      "key": "error_could_not_get_address",
+      "value": "आपका पता नहीं मिला"
+    },
+    {
+      "key": "error_could_not_get_city",
+      "value": "आपका शहर नहीं मिला"
+    },
+    {
+      "key": "error_could_not_get_coordinates",
+      "value": "आपके निर्देशांक नहीं मिले"
+    },
+    {
+      "key": "error_could_not_load_location",
+      "value": "लोकेशन लोड नहीं किया जा सका"
+    },
+    {
+      "key": "error_update_play_service",
+      "value": "कृपया Play Services को अपडेट करें।"
+    },
+    {
+      "key": "error_invalid_lat_long",
+      "value": "अमान्य अक्षांश या देशांतर."
+    },
+    {
+      "key": "error_no_address_found",
+      "value": "इस लोकेशन के लिए कोई पता नहीं मिला"
+    },
+    {
+      "key": "error_fetch_location",
+      "value": "क्षमा करें, आपकी लोकेशन नहीं मिली। कृपया पुन: प्रयास करें।"
+    },
+    {
+      "key": "error_select_at_least_one",
+      "value": "कृपया कम से कम 1 का चयन करें"
+    },
+    {
+      "key": "error_max_three_allowed",
+      "value": "अधिकतम 3 श्रेणियों की अनुमति."
+    },
+    {
+      "key": "error_poor_connection",
+      "value": "लोड नहीं हुआ, खराब इंटरनेट कनेक्शन।"
+    },
+    {
+      "key": "error_select_three_skills",
+      "value": "कृपया कम से कम 3 हुनर का चयन करें"
+    },
+    {
+      "key": "error_failed_to_get_experience",
+      "value": "आपका अनुभव प्राप्त करने में विफल"
+    },
+    {
+      "key": "hint_name",
+      "value": "Name *"
+    },
+    {
+      "key": "hint_email",
+      "value": "Email *"
+    },
+    {
+      "key": "label_gender",
+      "value": "Gender *"
+    },
+    {
+      "key": "hint_dob",
+      "value": "Date of Birth*"
+    },
+    {
+      "key": "error_min_age",
+      "value": "Age should not be under 16 years"
+    },
+    {
+      "key": "error_invalid_name",
+      "value": "Name must be at least 5 characters, Name must contain only letters and spaces."
+    },
+    {
+      "key": "label_set_dob",
+      "value": "Please set your DOB.!"
+    },
+    {
+      "key": "error_invalid_age",
+      "value": "Age should not be under 16 years"
+    },
+    {
+      "key": "message_email_verified",
+      "value": "Email verified successfully."
+    },
+    {
+      "key": "label_tell_us_about_education",
+      "value": "Tell us about your Education"
+    },
+    {
+      "key": "label_add_highest_education",
+      "value": "Add Your Highest Education"
+    },
+    {
+      "key": "error_set_education",
+      "value": "Set your education details."
+    }
+  ],
+  "recruiter_home": [
+    {
+      "key": "menu_home",
+      "value": "होम"
+    },
+    {
+      "key": "menu_candidates",
+      "value": "उम्मीदवार"
+    },
+    {
+      "key": "menu_post_job",
+      "value": "नौकरी पोस्ट करें"
+    },
+    {
+      "key": "menu_account",
+      "value": "अकाउंट"
+    },
+    {
+      "key": "menu_plans",
+      "value": "प्लान"
+    },
+    {
+      "key": "label_credits_remaining",
+      "value": "शेष क्रेडिट"
+    },
+    {
+      "key": "label_add_location",
+      "value": "अपने पास की जॉब्स देखने के लिए अपनी लोकेशन डालें"
+    },
+    {
+      "key": "label_buy_a_new_plan",
+      "value": "नया प्लान खरीदें"
+    },
+    {
+      "key": "label_recommended_candidate_for_you",
+      "value": "आपके लिए रेकमेंडेड उम्मीदवार"
+    },
+    {
+      "key": "label_first_post_job",
+      "value": "लेकिन सबसे पहले, नौकरी पोस्ट करें 😇"
+    },
+    {
+      "key": "label_oops",
+      "value": "ऊप्स! 😐"
+    },
+    {
+      "key": "label_your_jobs",
+      "value": "आपकी नौकरियाँ"
+    },
+    {
+      "key": "label_live_jobs_count",
+      "value": "लाइव नौकरियां : %1$d/%2$d"
+    },
+    {
+      "key": "label_sort",
+      "value": "सॉर्ट करें:"
+    },
+    {
+      "key": "button_recharge",
+      "value": "रिचार्ज करें"
+    },
+    {
+      "key": "button_post_job_now",
+      "value": "नौकरी पोस्ट करें"
+    },
+    {
+      "key": "button_filter_jobs",
+      "value": "नौकरियां फ़िल्टर करें"
+    },
+    {
+      "key": "button_job_a_job",
+      "value": "नौकरी पोस्ट करें"
+    },
+    {
+      "key": "message_relevant_candidates",
+      "value": "इस नौकरी के लिए उचित उम्मीदवार दिखाए जा रहे हैं"
+    },
+    {
+      "key": "message_job_under_review",
+      "value": "इस नौकरी की समीक्षा हो रही है"
+    },
+    {
+      "key": "message_could_not_open_whatsapp",
+      "value": "WhatsApp नहीं खुल पाया!"
+    },
+    {
+      "key": "info_unable_to_take_job_live",
+      "value": "आपके ख़रीदे हुए प्लान से इस नौकरी को लाइव नहीं ले जा सकते। कृपया अपनी पुरानी 'एक्टिव' नौकरियों में से किसी को हाईड या बंद कर दीजिये या फिर एक नया प्लान खरीद लीजिये।"
+    },
+    {
+      "key": "info_first_post_job_message",
+      "value": "इस उम्मीदवार की प्रोफ़ाइल देखने के लिए आपको पहले एक नौकरी पोस्ट करने की आवश्यकता है। अब एक नौकरी पोस्ट करें और उनसे संपर्क करने के लिए वापस चेक करें"
+    },
+    {
+      "key": "error_enable_gps",
+      "value": "कृपया GPS चालू करें या लोकेशन की अनुमति दें"
+    },
+    {
+      "key": "error_add_location",
+      "value": "अपने पास के उम्मीदवार देखने के लिए अपनी लोकेशन डालें"
+    },
+    {
+      "key": "error_no_job_posted",
+      "value": "अभी तक कोई नौकरी पोस्ट नहीं हुई है!"
+    },
+    {
+      "key": "error_no_recommended_jobs",
+      "value": "कोई रेकमेंडेड नौकरी नहीं मिलीं"
+    },
+    {
+      "key": "label_select_languages_required",
+      "value": "आवश्यक भाषाओं का चयन करें"
+    },
+    {
+      "key": "message_switching_to_business",
+      "value": "Switching to business view…"
+    },
+    {
+      "key": "message_switching_to_manager",
+      "value": "Switching to manager view…"
+    },
+    {
+      "key": "message_switching_to_candidate",
+      "value": "Switching to candidate view…"
+    },
+    {
+      "key": "message_switching_to_staff",
+      "value": "Switching to staff view…"
+    },
+    {
+      "key": "label_business_owner",
+      "value": "Business Account"
+    },
+    {
+      "key": "label_business_manager",
+      "value": "Manager Account"
+    },
+    {
+      "key": "label_business_staff",
+      "value": "Staff Account"
+    },
+    {
+      "key": "label_candidate_account",
+      "value": "Candidate Account"
+    }
+  ],
+  "recruiter_candidates": [
+    {
+      "key": "label_my_candidates",
+      "value": "मेरे उम्मीदवार"
+    },
+    {
+      "key": "label_search_more_candidates",
+      "value": "और उम्मीदवार खोजें"
+    },
+    {
+      "key": "label_please_post_a_job",
+      "value": "कृपया नौकरी पोस्ट करें"
+    },
+    {
+      "key": "label_category",
+      "value": "श्रेणी"
+    },
+    {
+      "key": "tab_suggestions",
+      "value": "प्रस्तावित"
+    },
+    {
+      "key": "tab_contacted",
+      "value": "कोन्टक्टेड"
+    },
+    {
+      "key": "tooltip_job_selector",
+      "value": "नौकरी चुनें"
+    }
+  ],
+  "recommended_candidates": [
+    {
+      "key": "label_space_suggestions",
+      "value": "प्रस्तावित"
+    },
+    {
+      "key": "label_candidate_moved_to_contacted",
+      "value": "%1$s कोन्टक्टेड में ले जाया गया।"
+    },
+    {
+      "key": "error_unable_to_call",
+      "value": "अभी कॉल करने में असमर्थ"
+    },
+    {
+      "key": "message_call_unsuccessful",
+      "value": "कॉल असफल!"
+    },
+    {
+      "key": "label_distance",
+      "value": "दूरी"
+    },
+    {
+      "key": "label_distance_km",
+      "value": "%1$skm"
+    },
+    {
+      "key": "label_search_more_candidates",
+      "value": "और उम्मीदवार खोजें"
+    },
+    {
+      "key": "label_see_candidates",
+      "value": "See candidates"
+    }
+  ],
+  "contacted_candidates": [
+    {
+      "key": "label_conversations",
+      "value": "बातचीत"
+    },
+    {
+      "key": "label_empty",
+      "value": "खाली"
+    },
+    {
+      "key": "error_no_data_found",
+      "value": "कोई डेटा नहीं मिला"
+    },
+    {
+      "key": "message_loading_chats",
+      "value": "चैट लोड हो रहे हैं…"
+    },
+    {
+      "key": "error_no_active_chats",
+      "value": "आपके पास इस नौकरी के लिए कोई सक्रिय चैट नहीं है"
+    }
+  ],
+  "recruiter_account": [
+    {
+      "key": "label_my_transactions",
+      "value": "मेरे ट्रांसक्शन"
+    },
+    {
+      "key": "label_my_company_profile",
+      "value": "मेरी कंपनी की प्रोफाइल"
+    },
+    {
+      "key": "label_contact_us",
+      "value": "हमसे संपर्क करें"
+    },
+    {
+      "key": "label_tax_detail",
+      "value": "कर विवरण"
+    },
+    {
+      "key": "label_feedback",
+      "value": "फीडबैक"
+    },
+    {
+      "key": "label_refer_earn",
+      "value": "रेफरल करा आणि कमवा"
+    },
+    {
+      "key": "label_my_account",
+      "value": "My Account"
+    },
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "label_refer_earn_rewards",
+      "value": "Refer and Earn Rewards"
+    },
+    {
+      "key": "label_your_referral_code",
+      "value": "(Your Referral Code)"
+    }
+  ],
+  "recruiter_edit": [
+    {
+      "key": "label_your_name",
+      "value": "आपका नाम"
+    },
+    {
+      "key": "label_your_designation",
+      "value": "आपका पदनाम"
+    },
+    {
+      "key": "label_edit_profile",
+      "value": "प्रोफ़ाइल एडिट करें"
+    },
+    {
+      "key": "label_your_location",
+      "value": "आपकी लोकेशन "
+    },
+    {
+      "key": "label_your_email",
+      "value": "आपकी ईमेल"
+    },
+    {
+      "key": "label_your_company",
+      "value": "आपकी कंपनी"
+    },
+    {
+      "key": "error_designation_invalid1",
+      "value": "पद खली नहीं रह सकता"
+    },
+    {
+      "key": "error_designation_invalid2",
+      "value": "पद में 3 से कम अक्षर नहीं हो सकते हैं!"
+    },
+    {
+      "key": "label_edit_profile",
+      "value": "प्रोफ़ाइल एडिट करें"
+    },
+    {
+      "key": "message_requesting_otp",
+      "value": "ओटीपी अनुरोधित कर रहे…"
+    },
+    {
+      "key": "label_your_mobile_number",
+      "value": "Your Mobile"
+    },
+    {
+      "key": "label_your_gender",
+      "value": "Your Gender"
+    },
+    {
+      "key": "error_empty_number",
+      "value": "Please enter your mobile number!"
+    },
+    {
+      "key": "error_empty_gender",
+      "value": "Please select your gender!"
+    },
+    {
+      "key": "error_not_editable",
+      "value": "Contact support to change %1$s"
+    },
+    {
+      "key": "error_company_not_editable",
+      "value": "अपनी कंपनी बदलने के लिए सपोर्ट से संपर्क करें"
+    },
+    {
+      "key": "error_email_not_editable",
+      "value": "अपना ईमेल बदलने के लिए सपोर्ट से संपर्क करें"
+    },
+    {
+      "key": "button_verify",
+      "value": "वेरीफाई करें"
+    },
+    {
+      "key": "label_verified",
+      "value": "सत्यापित"
+    }
+  ],
+  "recruiter_plans": [
+    {
+      "key": "title_activity_plans",
+      "value": "भर्ती के लिए प्लान"
+    },
+    {
+      "key": "label_plans",
+      "value": "प्लान"
+    },
+    {
+      "key": "label_available_credits",
+      "value": "उपलब्ध क्रेडिट"
+    },
+    {
+      "key": "label_rupee_symbol",
+      "value": "₹"
+    },
+    {
+      "key": "label_loading_packages",
+      "value": "पैकेज लोड हो रहे हैं"
+    },
+    {
+      "key": "label_no_subscription",
+      "value": "कोई पैकेज नहीं मिला"
+    },
+    {
+      "key": "message_could_not_open_whatsapp",
+      "value": "WhatsApp नहीं खुल पाया!"
+    },
+    {
+      "key": "label_requested_callback",
+      "value": "कॉलबैक सफलतापूर्वक अनुरोधित हुई"
+    },
+    {
+      "key": "info_team_contact_within_24",
+      "value": "हमारी टीम आपको 24 घंटे के भीतर उत्तर देगी"
+    },
+    {
+      "key": "label_price_per_key",
+      "value": "₹ %1$d"
+    },
+    {
+      "key": "message_requesting_callback",
+      "value": "कॉलबैक का अनुरोध कर रहे…"
+    },
+    {
+      "key": "msg_loading_generate_order",
+      "value": "कृपया प्रतीक्षा करें, पेमेंट आर्डर बन रहा है"
+    },
+    {
+      "key": "company_name",
+      "value": "Workex Solutions"
+    },
+    {
+      "key": "label_payment_desc",
+      "value": "%1$d क्रेडिट खरीदें"
+    },
+    {
+      "key": "error_payment_gateway_failed",
+      "value": "पेमेंट गेटवे लोड करने में विफल, कृपया पुनः प्रयास करें!"
+    },
+    {
+      "key": "error_please_contact_support",
+      "value": "कोई गड़बड़ हो गई! कृपया सपोर्ट टीम से संपर्क करें"
+    },
+    {
+      "key": "error_could_not_initiate_payment",
+      "value": "पेमेंट आर्डर चालू नहीं हो पाया"
+    },
+    {
+      "key": "msg_loading_capturing_payment",
+      "value": "कृपया प्रतीक्षा करें, पेमेंट हो रही है"
+    },
+    {
+      "key": "error_could_not_process_payment",
+      "value": "आपका पेमेंट प्रोसेस नहीं हो पाया"
+    },
+    {
+      "key": "message_payment_successful",
+      "value": "पेमेंट सफल हुआ! अपनी परचेस हिस्ट्री देखें"
+    },
+    {
+      "key": "label_payment_failure",
+      "value": "भुगतान असफल हुआ! अपनी परचेस हिस्ट्री देखें"
+    },
+    {
+      "key": "plans_info_title",
+      "value": "Workex हायरिंग प्लान्स का क्या मतलब है?"
+    },
+    {
+      "key": "plans_info_subtitle",
+      "value": "Workex हायरिंग प्लान खरीदने से आपको हमारे एप्प में क्रेडिट मिलते हैं, जिनसे आपकी नौकरी 3 गुना ज्यादा उम्मीदवारों को दिखती हैं और आप इनसे आपके आसपास के सबसे उचित उम्मीदवारों से संपर्क कर सकते हैं और उनकी प्रोफाइल अनलॉक कर के उनसे चाट और कॉल पे बात कर सकते हैं।"
+    },
+    {
+      "key": "plans_info_content",
+      "value": "Workex हायरिंग प्लान के साथ आप ये सब भी कर पाएंगे - \n\n1. एक से अधिक जॉब को प्लेटफार्म पर लाइव रखना। \n2. आपके जॉब पर तीन गुना तक ज्यादा एप्लीकेशन आना। \n3. हज़ारों उम्मीदवारों के प्रोफाइल को देखने की अनुमति, और हमारी तरफ से विशेषकर सुझाये गए उम्मीदवार।\n"
+    },
+    {
+      "key": "plans_info_button",
+      "value": "समझ गया"
+    },
+    {
+      "key": "plans_info_button",
+      "value": "समझ गया"
+    },
+    {
+      "key": "label_available_balance",
+      "value": "उपलब्ध बैलेंस : %1$d"
+    },
+    {
+      "key": "label_see_all_details",
+      "value": "सारी डिटेल देखें"
+    },
+    {
+      "key": "label_see_less_details",
+      "value": "काम डिटेल देखें"
+    },
+    {
+      "key": "label_total_users_bought",
+      "value": "%1$d ने ये प्लान ख़रीदा"
+    },
+    {
+      "key": "label_payment_description",
+      "value": "Paying Rs.%1$d + GST Rs.%2$d"
+    },
+    {
+      "key": "label_adapter_gst",
+      "value": "Inc. GST"
+    },
+    {
+      "key": "label_adapter_off",
+      "value": "%1$d % OFF"
+    },
+    {
+      "key": "label_adapter_buy_now",
+      "value": "अभी खरीदें"
+    },
+    {
+      "key": "label_adapter_post_job",
+      "value": "नौकरी पोस्ट करें"
+    },
+    {
+      "key": "label_adapter_get_in_touch",
+      "value": "संपर्क करें"
+    },
+    {
+      "key": "label_custom_plan_title",
+      "value": "कस्टमाइज्ड प्लान खोज रहे हैं?"
+    },
+    {
+      "key": "label_custom_plan_sub_title",
+      "value": "हम जानते हैं कि हर दिन Workex पे आने वाले नए नियोक्ताओं को अलग प्लान्स की जरुरत हो सकती है। आप अपनी रिक्वेस्ट दे दीजिये और हम आपको संपर्क करेंगे।"
+    },
+    {
+      "key": "button_submit_request",
+      "value": "रिक्वेस्ट सबमिट करें"
+    },
+    {
+      "key": "label_no_of_openings",
+      "value": "भर्ती की संख्या"
+    },
+    {
+      "key": "label_your_budget",
+      "value": "आपका बजट"
+    },
+    {
+      "key": "label_call_us_title",
+      "value": "नहीं तय कर पा रहे कौन सा प्लान उचित है? हमें कॉल करें।"
+    },
+    {
+      "key": "label_faq_title",
+      "value": "अक्सर पूछे जाने वाले सवाल"
+    },
+    {
+      "key": "text_custom_request_sent_title",
+      "value": "रिक्वेस्ट सफलतापूर्वक सबमिट हो गयी।"
+    },
+    {
+      "key": "text_custom_request_sent_body",
+      "value": "आपकी रिक्वेस्ट हमारी टीम को दे दी गयी है। हमारे प्रतिनिधि आपको आपको जल्द ही कॉल करेंगे।"
+    },
+    {
+      "key": "text_payment_receipt",
+      "value": "%1$d क्रेडिट खरीद रहा है"
+    },
+    {
+      "key": "text_payment_notes",
+      "value": "Credit Order"
+    },
+    {
+      "key": "label_recommended_packages",
+      "value": "Best hiring plan for you"
+    }
+  ],
+  "plans_history": [
+    {
+      "key": "title_activity_keys_history",
+      "value": "क्रेडिट हिस्ट्री"
+    },
+    {
+      "key": "label_unlocked",
+      "value": "खर्चों की हिस्ट्री"
+    },
+    {
+      "key": "label_purchased",
+      "value": "परचेस हिस्ट्री"
+    },
+    {
+      "key": "error_no_purchase_history",
+      "value": "परचेस हिस्ट्री नहीं मिली…"
+    },
+    {
+      "key": "error_no_spend_history",
+      "value": "खर्चों की हिस्ट्री नहीं मिली…"
+    },
+    {
+      "key": "button_download_invoice",
+      "value": "इनवाइस को डाउनलोड करें"
+    },
+    {
+      "key": "label_email_sent",
+      "value": "ईमेल देखें"
+    },
+    {
+      "key": "message_email_sent",
+      "value": "हमने आपकी जानकारी ले ली है और शीघ्र ही आपकी इनवॉइस को शीघ्र ही ईमेल पर भेज देंगे। \nकृपया एक घंटे के बाद अपना ईमेल देखें।"
+    },
+    {
+      "key": "title_open_pdf",
+      "value": "के साथ फाइल(पीडीएफ) खोलें…"
+    },
+    {
+      "key": "error_no_pdf_app",
+      "value": "कोई ऐप नहीं मिला जो पीडीएफ फाइल दिखा सके!"
+    },
+    {
+      "key": "title_add_tax_detail",
+      "value": "जीएसटी विवरण डालें"
+    },
+    {
+      "key": "message_add_tax_detail",
+      "value": "अपडेटेड टैक्स इनवॉइस प्राप्त करने के लिए कृपया अपने GST(जीऐसटी) विवरण को अपडेट करें।"
+    }
+  ],
+  "job_posting": [
+    {
+      "key": "sub_title_job_post_basic_info",
+      "value": "अपनी नौकरी पोस्ट करने के लिए इन विवरणों को डालें!"
+    },
+    {
+      "key": "title_skills_required",
+      "value": "आप अपने कर्मचारी में क्या हुनर देखना चाहते हैं?"
+    },
+    {
+      "key": "sub_title_job_post_skills",
+      "value": "शीर्ष 5 कौशल का चयन करें। जितने अधिक विशिष्ट कौशल आप चुनते हैं, उतने बेहतर उम्मीदवार सुझाव मिलते हैं।"
+    },
+    {
+      "key": "text_industry",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "hint_job_title",
+      "value": "नौकरी का नाम"
+    },
+    {
+      "key": "hint_position_type",
+      "value": "रोजगार के प्रकार"
+    },
+    {
+      "key": "is_self_job_post",
+      "value": "क्या आप इस नौकरी को अपनी कंपनी के लिए पोस्ट कर रहे हैं?"
+    },
+    {
+      "key": "error_job_title",
+      "value": "नौकरी का शीर्षक दर्ज करें"
+    },
+    {
+      "key": "error_job_category",
+      "value": "नौकरी श्रेणी दर्ज करें"
+    },
+    {
+      "key": "error_type_of_position",
+      "value": "पद का प्रकार दर्ज करें"
+    },
+    {
+      "key": "hint_enter_company_name",
+      "value": "भर्ती करने वाली कंपनी का नाम दर्ज करें"
+    },
+    {
+      "key": "hint_enter_job_industry",
+      "value": "नौकरी उद्योग दर्ज करें"
+    },
+    {
+      "key": "error_company_name_mandatory",
+      "value": "कंपनी का नाम अनिवार्य है यदि आप अपनी कंपनी के लिए नौकरी पोस्ट नहीं कर रहे"
+    },
+    {
+      "key": "error_title_only_spaces",
+      "value": "शीर्षक में केवल स्पेस नहीं हो सकता"
+    },
+    {
+      "key": "error_title_min_5_chars",
+      "value": "शीर्षक में कम से कम 5 अक्षर होने चाहिए"
+    },
+    {
+      "key": "hint_no_of_openings",
+      "value": "भर्ती की संख्या"
+    },
+    {
+      "key": "label_min_education",
+      "value": "न्यूनतम शिक्षा योग्यता आवश्यक है"
+    },
+    {
+      "key": "label_work_exp_required",
+      "value": "कार्य अनुभव आवश्यक है"
+    },
+    {
+      "key": "label_looking_for_freshers",
+      "value": "मैं फ्रेशर्स की तलाश में हूं"
+    },
+    {
+      "key": "hint_salary",
+      "value": "वेतन"
+    },
+    {
+      "key": "label_salary_offered",
+      "value": "कितने वेतन का प्रस्ताव है"
+    },
+    {
+      "key": "hint_max_salary",
+      "value": "अधिकतम वेतन"
+    },
+    {
+      "key": "hint_salary_type",
+      "value": "वेतन प्रकार"
+    },
+    {
+      "key": "hint_min_salary",
+      "value": "न्यूनतम वेतन"
+    },
+    {
+      "key": "label_add_range",
+      "value": "रेंज डालें"
+    },
+    {
+      "key": "error_no_of_vacancies",
+      "value": "रिक्त पदों की संख्या दर्ज करें"
+    },
+    {
+      "key": "error_min_education",
+      "value": "न्यूनतम शिक्षा का चयन करें"
+    },
+    {
+      "key": "error_enter_salary",
+      "value": "वेतन दर्ज करें"
+    },
+    {
+      "key": "error_min_salary",
+      "value": "न्यूनतम वेतन दर्ज करें"
+    },
+    {
+      "key": "error_enter_max_salary",
+      "value": "अधिकतम वेतन दर्ज करें"
+    },
+    {
+      "key": "error_enter_salary_type",
+      "value": "वेतन प्रकार दर्ज करें"
+    },
+    {
+      "key": "error_enter_min_salary_first",
+      "value": "अधिकतम वेतन का चयन करने से पहले न्यूनतम वेतन का चयन करें!"
+    },
+    {
+      "key": "error_address_not_proper",
+      "value": "पता ठीक से नहीं आया। कृपया फिर से प्रयास करें!"
+    },
+    {
+      "key": "error_min_salary_cant_exceed",
+      "value": "न्यूनतम वेतन अधिकतम वेतन से अधिक नहीं हो सकता है!"
+    },
+    {
+      "key": "error_select_5_skills",
+      "value": "कृपया आगे बढ़ने के लिए कम से कम 5 हुनर का चयन करें!"
+    },
+    {
+      "key": "label_description_header",
+      "value": "अच्छी नियुक्ति करने के लिए अपने हिसाब से लिखें!"
+    },
+    {
+      "key": "label_description_subheader",
+      "value": "अपनी नियुक्ति की जरूरतों को विस्तार में स्पष्ट करने के लिए नौकरी का विवरण डालें।"
+    },
+    {
+      "key": "label_additional_subheader",
+      "value": "अच्छे उम्मीदवार के आने की सम्भावना बढ़ने के लिए ये अतिरिक्त विवरण डालें।"
+    },
+    {
+      "key": "hint_job_description",
+      "value": "अपनी नौकरी का विवरण यहाँ लिखें"
+    },
+    {
+      "key": "error_enter_valid_job_description",
+      "value": "कृपया मान्य विवरण दर्ज करें"
+    },
+    {
+      "key": "error_job_description_spaces",
+      "value": "विवरण में केवल स्पेस नहीं हो सकता"
+    },
+    {
+      "key": "error_enter_job_description",
+      "value": "नौकरी का विवरण दर्ज करें"
+    },
+    {
+      "key": "label_preview_job_post",
+      "value": "नौकरी का पूर्व दर्शन करें"
+    },
+    {
+      "key": "hint_required_languages",
+      "value": "आवश्यक भाषाएं"
+    },
+    {
+      "key": "hint_working_days",
+      "value": "काम करने के दिन"
+    },
+    {
+      "key": "hint_working_shifts",
+      "value": "काम करने का समय"
+    },
+    {
+      "key": "hint_add_perks",
+      "value": "भत्ते और लाभ डालें"
+    },
+    {
+      "key": "label_description_subheader",
+      "value": "अपनी भर्ती की जरूरतों को विस्तार में स्पष्ट करने के लिए नौकरी का विवरण डालें।"
+    },
+    {
+      "key": "label_yearly_salary",
+      "value": "वार्षिक वेतन"
+    },
+    {
+      "key": "label_employment",
+      "value": "रोज़गार"
+    },
+    {
+      "key": "label_min_qualification",
+      "value": "न्यूनतम योग्यता"
+    },
+    {
+      "key": "label_job_description",
+      "value": "नौकरी का विवरण"
+    },
+    {
+      "key": "label_no_of_openings",
+      "value": "भर्ती की संख्या"
+    },
+    {
+      "key": "label_job_posted_by",
+      "value": "नौकरी पोस्ट करने वाला/वाली"
+    },
+    {
+      "key": "label_company",
+      "value": "कंपनी"
+    },
+    {
+      "key": "label_publish_job",
+      "value": "नौकरी पोस्ट करें"
+    },
+    {
+      "key": "label_job_published",
+      "value": "नौकरी पोस्ट हो गयी"
+    },
+    {
+      "key": "error_failed_to_post_job",
+      "value": "नौकरी पोस्ट नहीं हो पायी! कृपया पुन: प्रयास करें।"
+    },
+    {
+      "key": "label_job_post_preview",
+      "value": "नौकरी पोस्ट का पूर्व दर्शन"
+    },
+    {
+      "key": "label_create_company_first",
+      "value": "पहले कंपनी बनाएं!"
+    },
+    {
+      "key": "label_create_company_first_label",
+      "value": "कृपया नौकरी पोस्ट करने के लिए कंपनी बनाएं!"
+    },
+    {
+      "key": "label_see_more",
+      "value": "और देखें"
+    },
+    {
+      "key": "label_see_less",
+      "value": "कम देखें"
+    },
+    {
+      "key": "label_cancel_msg",
+      "value": "दर्ज किए गए सभी विवरण खो जाएंगे। क्या आप वाकई रद्द करना चाहते हैं?"
+    },
+    {
+      "key": "label_cancel_title",
+      "value": "रद्द करना है?"
+    },
+    {
+      "key": "error_select_job_industry_first",
+      "value": "कृपया नौकरी शीर्षक का चयन करने के लिए पहले नौकरी उद्योग का चयन करें"
+    },
+    {
+      "key": "label_job_posting_rules",
+      "value": "नौकरी पोस्ट करने के नियम"
+    },
+    {
+      "key": "label_job_posting_rules_subheader",
+      "value": "आपकी नौकरी को वैध नहीं माना जाएगा यदि निम्न में से कुछ भी मौजूद है -"
+    },
+    {
+      "key": "content_rules",
+      "value": "<![CDATA[<br>1. यदि नौकरी विवरण में भ्रामक या गलत जानकारी है और यह जानकारी वेतन, लोकेशन, काम के घंटे और अन्य आवश्यकताओं के संदर्भ में नौकरी के शीर्षक से मेल नहीं खाती है। <br><br>2. ऐसी नौकरियां या नियोक्ता जो उम्मीदवार से भर्ती के समय या पहले पैसे मांग रहे हों या फिर उनसे अन्य उम्मीदवार का रिफरेन्स मांग रहे हों। <br><br>3. आयु, लिंग, उपस्थिति आदि के आधार पर अनुचित या भेदभावपूर्ण विवरण वाली नौकरियां। <br><br>4. अपमानजनक या सेक्सुअल विवरण वाली नौकरियां या सेक्सुअल नेचर के काम से सम्बंधित नौकरियां। <br><br>5. ऐसी नौकरियां जो कर्मचारियों को मासिक या साप्ताहिक वेतन देने से इंकार करती हैं। <br><br>6. ऐसी नौकरियां जो अपने विवरण में प्रोडक्ट्स या सर्विसेज का विज्ञापन करने का प्रयास कर रही हों। <br><br>7. नौकरी शीर्षक / विवरण में मोबाइल नंबर / ईमेल आईडी वाली नौकरियां। <br><br><br><b> नोटिस: </b> <i> यदि आपकी नौकरी पोस्ट उपरोक्त में से किसी के अधीन है और कई उम्मीदवार द्वारा रिपोर्ट की जाती है, तो इसे तुरंत हटा दिया जाएगा और सभी संबंधित अकाउंट को ब्लॉक कर दिया जाएगा। । </i>]]>"
+    },
+    {
+      "key": "freemium_title",
+      "value": "<![CDATA[<font style=\"text-size: 16px; font-weight: bold\">आपकी नौकरी नि: शुल्क पोस्ट की गई है🥳 \uD83E\uDD73</font>]]>"
+    },
+    {
+      "key": "freemium_sub_title",
+      "value": "<![CDATA[<font style=\"text-size: 14px; font-weight: bold\">इस सौदे से आप यह सब लाभ उठा सकते हैं</font>]]>"
+    },
+    {
+      "key": "freemium_body",
+      "value": "<![CDATA[<br>- अपने भर्ती के लिए 200 मुफ्त क्रेडिट का आनंद लें!<br/>- 5 निःशुल्क एप्लिकेशन प्राप्त करें या 5 उम्मीदवार प्रोफाइल अनलॉक करें।<br>- 30 दिन की वैधता <br>- प्रति अनलॉक 40 क्रेडिट]]>"
+    },
+    {
+      "key": "freemium_action",
+      "value": "उम्मीदवार देखें"
+    },
+    {
+      "key": "label_select_working_shifts",
+      "value": "वर्किंग शिफ्ट्स चुनें"
+    },
+    {
+      "key": "label_select_working_days",
+      "value": "कार्य दिवसों का चयन करें"
+    },
+    {
+      "key": "label_select_salary_type",
+      "value": "वेतन प्रकार का चयन करें"
+    },
+    {
+      "key": "label_select_min_salary",
+      "value": "न्यूनतम वेतन (रु में) का चयन करें"
+    },
+    {
+      "key": "label_select_max_salary",
+      "value": "अधिकतम वेतन (रु। में) का चयन करें"
+    },
+    {
+      "key": "label_select_no_of_openings",
+      "value": "उद्घाटन की संख्या का चयन करें"
+    },
+    {
+      "key": "label_job_requirements",
+      "value": "नौकरी की आवश्यकताएं"
+    },
+    {
+      "key": "label_job_category",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "text_view_hint_hiring_budget",
+      "value": "नियुक्ति का बजट"
+    },
+    {
+      "key": "label_see_more",
+      "value": "…और देखें"
+    },
+    {
+      "key": "label_space_in_space",
+      "value": "%2$s में %1$s"
+    },
+    {
+      "key": "tab_highlights",
+      "value": "हाइलाइट"
+    },
+    {
+      "key": "tab_job_details",
+      "value": "नौकरी विवरण"
+    },
+    {
+      "key": "label_salary_type",
+      "value": "Rs. %1$s"
+    },
+    {
+      "key": "label_job_type",
+      "value": "    \u00b7    %1$s"
+    },
+    {
+      "key": "label_languages_required",
+      "value": "आवश्यक भाषाएं"
+    },
+    {
+      "key": "label_job_summary",
+      "value": "नौकरी का सारांश"
+    },
+    {
+      "key": "label_recruiter_info",
+      "value": "नियुक्ता की जानकारी"
+    },
+    {
+      "key": "label_company_info",
+      "value": "कंपनी की जानकारी"
+    },
+    {
+      "key": "label_basic_info",
+      "value": "मुख्य जानकारी"
+    },
+    {
+      "key": "label_job_requirements",
+      "value": "नौकरी की आवश्यकताएं"
+    },
+    {
+      "key": "label_perks_benefits",
+      "value": "भत्ते और लाभ"
+    },
+    {
+      "key": "label_job_close",
+      "value": "Job Closed Successfully!"
+    },
+    {
+      "key": "message_job_close",
+      "value": "Now you will no more receive any interaction on this job post."
+    }
+  ],
+  "recruiter_help": [
+    {
+      "key": "faq",
+      "value": "अक्सर पूछे जाने वाले सवाल"
+    },
+    {
+      "key": "tAndC",
+      "value": "कानूनी नियम और शर्तें"
+    },
+    {
+      "key": "label_help",
+      "value": "Help & Support"
+    },
+    {
+      "key": "label_have_queries_reach_us",
+      "value": "Have Queries? Reach out to us and we would be happy to help you out"
+    },
+    {
+      "key": "label_chat_now",
+      "value": "Chat Now"
+    },
+    {
+      "key": "label_call_now",
+      "value": "Call Now"
+    },
+    {
+      "key": "label_email_us",
+      "value": "Email Us"
+    },
+    {
+      "key": "label_drop_on_whatsapp",
+      "value": "Drop us a message on WhatsApp. [Average response time 7-8 minutes]"
+    },
+    {
+      "key": "label_call_support_sub_title",
+      "value": "For a smoother experience, call us from your Registered Number"
+    },
+    {
+      "key": "label_drop_us_email",
+      "value": "Drop us a message. [Average response time 7-8 minutes]"
+    },
+    {
+      "key": "label_email_us_sub_title",
+      "value": "You can also email us at <b>help@workex.xyz</b>"
+    },
+    {
+      "key": "label_will_get_back_to_you",
+      "value": "We will get back to you in 24 hours."
+    },
+    {
+      "key": "label_see_how_workex_works",
+      "value": "See how Workex works"
+    },
+    {
+      "key": "label_help_video_subtitle_employer",
+      "value": "Know everything you'll need for sourcing, hiring &amp; managing your staff."
+    },
+    {
+      "key": "label_help_video_subtitle_staff",
+      "value": "Know everything you'll need for attendance and payroll"
+    },
+    {
+      "key": "label_help",
+      "value": "Help & Support"
+    },
+    {
+      "key": "label_have_queries_reach_us",
+      "value": "Have Queries? Reach out to us and we would be happy to help you out"
+    },
+    {
+      "key": "label_chat_now",
+      "value": "Chat Now"
+    },
+    {
+      "key": "label_call_now",
+      "value": "Call Now"
+    },
+    {
+      "key": "label_email_us",
+      "value": "Email Us"
+    },
+    {
+      "key": "label_drop_on_whatsapp",
+      "value": "Drop us a message on WhatsApp. [Average response time 7-8 minutes]"
+    },
+    {
+      "key": "label_call_support_sub_title",
+      "value": "For a smoother experience, call us from your Registered Number"
+    },
+    {
+      "key": "label_drop_us_email",
+      "value": "Drop us a message. [Average response time 7-8 minutes]"
+    },
+    {
+      "key": "label_email_us_sub_title",
+      "value": "You can also email us at <b>help@workex.xyz</b>"
+    },
+    {
+      "key": "label_will_get_back_to_you",
+      "value": "We will get back to you in 24 hours."
+    },
+    {
+      "key": "label_see_how_workex_works",
+      "value": "See how Workex works"
+    },
+    {
+      "key": "label_help_video_subtitle_employer",
+      "value": "Know everything you'll need for sourcing, hiring &amp; managing your staff."
+    },
+    {
+      "key": "label_help_video_subtitle_staff",
+      "value": "Know everything you'll need for attendance and payroll"
+    }
+  ],
+  "recruiter_contact_us": [
+    {
+      "key": "label_have_queries",
+      "value": "क्या आपके पास प्रश्न हैं? कृपया संपर्क करें और हम आपकी मदद ख़ुशी से करेंगे"
+    },
+    {
+      "key": "label_chat_with_us",
+      "value": "हमारे साथ चैट करें"
+    },
+    {
+      "key": "label_chat_info",
+      "value": "औसत प्रतिक्रिया समय 7–8 Min"
+    },
+    {
+      "key": "label_call_now",
+      "value": "कॉल करें"
+    },
+    {
+      "key": "label_call_now_info",
+      "value": "बेहतर अनुभव के लिए अपने रजिस्टर्ड मोबाइल नंबर से कॉल करें"
+    },
+    {
+      "key": "label_contact_extra_info_1",
+      "value": "<![CDATA[आप हमें ईमेल भी कर सकते हैं @ <font color='black'><b>support@workex.xyz</b></font>]]>"
+    },
+    {
+      "key": "label_contact_extra_info_2",
+      "value": "हम आपको 24 घंटे के भीतर उत्तर दे देंगे।"
+    },
+    {
+      "key": "label_contact_us",
+      "value": "हमसे संपर्क करें"
+    },
+    {
+      "key": "message_could_not_open_whatsapp",
+      "value": "WhatsApp नहीं खुल पाया!"
+    },
+    {
+      "key": "error_could_not_open_dialer",
+      "value": "फ़ोन डायलर नहीं खुल पाया"
+    },
+    {
+      "key": "error_no_gmail_app",
+      "value": "Gmail एप्लिकेशन लॉन्च करने में असमर्थ! मैन्युअल रूप से आज़माएं!"
+    },
+    {
+      "key": "error_no_email_app",
+      "value": "ईमेल ऐप नहीं खुल पाया"
+    }
+  ],
+  "job_category": [
+    {
+      "key": "label_select_job_category",
+      "value": "नौकरी श्रेणी का चयन करें"
+    },
+    {
+      "key": "error_failed_please_restart",
+      "value": "लोड करने में विफल, कृपया पुनः आरंभ करें।"
+    }
+  ],
+  "free_search": [
+    {
+      "key": "hint_search_for_area_street_locality",
+      "value": "क्षेत्र, मार्ग का नाम या इलाका खोजें"
+    },
+    {
+      "key": "hint_search_by_specialization",
+      "value": "विशेषज्ञता, पद या हुनर द्वारा खोजें"
+    },
+    {
+      "key": "label_top_category",
+      "value": "शीर्ष श्रेणियां"
+    },
+    {
+      "key": "error_please_select_location",
+      "value": "कृपया पहले अपनी लोकेशन चुनें"
+    },
+    {
+      "key": "tab_label_jobs",
+      "value": "नौकरियां"
+    },
+    {
+      "key": "tab_label_company",
+      "value": "कंपनी"
+    },
+    {
+      "key": "error_no_companies_found",
+      "value": "कोई कंपनी नहीं मिली"
+    },
+    {
+      "key": "error_no_results_found",
+      "value": "कोई रिजल्ट नहीं मिला"
+    },
+    {
+      "key": "text_search_candidates",
+      "value": "उद्योग, भूमिका या कौशल द्वारा उम्मीदवार खोजें"
+    },
+    {
+      "key": "text_search_job",
+      "value": "उद्योग, भूमिका या कौशल द्वारा नौकरियां खोजें"
+    },
+    {
+      "key": "error_unable_load",
+      "value": "लोड नहीं किया जा सकता"
+    },
+    {
+      "key": "label_find_jobs",
+      "value": "Search Jobs"
+    }
+  ],
+  "company_review": [
+    {
+      "key": "label_submit",
+      "value": "सबमिट करें"
+    },
+    {
+      "key": "review_info_title",
+      "value": "यदि आपके रिव्यु में निम्न प्रकार के विवरण पाए गए या वह किसी दिशानिर्देश का उल्लंघन करता है तो हम उस रिव्यु को पोस्ट न करने का अधिकार रखते हैं:"
+    },
+    {
+      "key": "review_info_text",
+      "value": " <![CDATA[<br> 1. अश्लीलता, भेदभावपूर्ण भाषा, या अन्य भाषाएँ जो सार्वजनिक फोरम के लिए उपयुक्त नहीं हैं।          <br> 2. विज्ञापन, \"स्पैम\" विवरण, या अन्य कंपनियों, ऑफ़र, या वेबसाइटों के संदर्भ।          <br> 3. ईमेल, यूआरएल, फोन नंबर, भौतिक पते या संपर्क करने की अन्य जानकारियां।          <br> 4. पेज पे पोस्ट किये गए अन्य रिव्यु या उनके लेखकों पर आलोचनात्मक या द्वेषपूर्ण टिप्पणियां।          <br> 5. यह सुनिश्चित करें की आपके रिव्यु में शामिल कोई भी तथ्य सटीक और सही हो। हम अपने प्लेटफार्म पर मानहानिकारक विवरण को प्रोत्साहित नहीं करते हैं।]]>"
+    },
+    {
+      "key": "label_hint_review_title",
+      "value": "रिव्यु का शीर्षक"
+    },
+    {
+      "key": "label_add_review_anonymously",
+      "value": "गुमनाम रूप से रिव्यू डालें"
+    },
+    {
+      "key": "label_hint_start_writing_review",
+      "value": "रिव्यु लिखना शुरू करें"
+    },
+    {
+      "key": "error_review_title",
+      "value": "रिव्यु का शीर्षक दर्ज करें"
+    },
+    {
+      "key": "error_start_writing_review",
+      "value": "रिव्यु का विवरण दर्ज करें"
+    },
+    {
+      "key": "label_work_life_balance",
+      "value": "वर्क लाइफ बैलेंस"
+    },
+    {
+      "key": "label_pay_and_benefits",
+      "value": "वेतन और लाभ"
+    },
+    {
+      "key": "label_job_security",
+      "value": "जॉब सिक्योरिटी और कैरियर की प्रगति"
+    },
+    {
+      "key": "label_culture_management",
+      "value": "कल्चर और मैनेजमेंट"
+    },
+    {
+      "key": "label_job_interview",
+      "value": "इंटरव्यू"
+    },
+    {
+      "key": "label_your_role",
+      "value": "आपका पद"
+    },
+    {
+      "key": "error_enter_job_role",
+      "value": "नौकरी का पद दर्ज करें"
+    },
+    {
+      "key": "label_job_type",
+      "value": "नौकरी का प्रकार"
+    },
+    {
+      "key": "error_enter_job_type",
+      "value": "नौकरी का प्रकार दर्ज करें"
+    },
+    {
+      "key": "label_loader_review_post",
+      "value": "आपका रिव्यु पोस्ट कर रहे हैं...कृपया प्रतीक्षा करें"
+    },
+    {
+      "key": "label_review_posted_success_info",
+      "value": "हमारी टीम इसकी जांच करेगी और 24 घंटों में आपका पोस्ट दिखने लगेगा।"
+    },
+    {
+      "key": "label_review_updated_success_info",
+      "value": "आपके रिव्यु में बदलाव सफलतापूर्वक अपडेट हो गए हैं! हमारी टीम इसकी जांच करेगी और 24 घंटों में आपका पोस्ट दिखने लगेगा।"
+    },
+    {
+      "key": "label_review_posted_success_title",
+      "value": "रिव्यु सफलतापूर्वक पोस्ट हो गया"
+    },
+    {
+      "key": "label_review_updated_success_title",
+      "value": "रिव्यु सफलतापूर्वक अपडेट हो गया"
+    }
+  ],
+  "company_page": [
+    {
+      "key": "label_company",
+      "value": "कंपनी"
+    },
+    {
+      "key": "label_industry",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "label_company_size",
+      "value": "कंपनी में कर्मचारियों की संख्या"
+    },
+    {
+      "key": "label_founded",
+      "value": "स्थापित"
+    },
+    {
+      "key": "label_overview",
+      "value": "ओवरव्यू"
+    },
+    {
+      "key": "label_review",
+      "value": "रिव्यु"
+    },
+    {
+      "key": "label_reviews",
+      "value": "रिव्यु"
+    },
+    {
+      "key": "label_hiring_for",
+      "value": "किसके लिए नियुक्ति है"
+    },
+    {
+      "key": "label_rating_and_reviews",
+      "value": "रेटिंग और रिव्यु"
+    },
+    {
+      "key": "label_add_your_review",
+      "value": "अपना रिव्यु डालें"
+    },
+    {
+      "key": "label_work_life_balance",
+      "value": "वर्क लाइफ बैलेंस"
+    },
+    {
+      "key": "label_pay_and_benefits",
+      "value": "वेतन और लाभ"
+    },
+    {
+      "key": "label_job_security",
+      "value": "जॉब सिक्योरिटी और कैरियर की प्रगति"
+    },
+    {
+      "key": "label_culture_management",
+      "value": "कल्चर और मैनेजमेंट"
+    },
+    {
+      "key": "label_job_interview",
+      "value": "इंटरव्यू"
+    },
+    {
+      "key": "label_see_all_recruiters",
+      "value": "सारे नियोक्ता  देखें"
+    },
+    {
+      "key": "label_read_all_reviews",
+      "value": "सारे रिव्यु पढ़ें"
+    },
+    {
+      "key": "label_add_image",
+      "value": "चित्र डालें"
+    },
+    {
+      "key": "label_social_profiles",
+      "value": "सोशल प्रोफाइल"
+    },
+    {
+      "key": "label_facebook",
+      "value": "फेसबुक"
+    },
+    {
+      "key": "label_linkedin",
+      "value": "लिंक्डइन"
+    },
+    {
+      "key": "label_instagram",
+      "value": "इंस्टाग्राम"
+    },
+    {
+      "key": "label_twitter",
+      "value": "ट्विटर"
+    },
+    {
+      "key": "label_add_upto_5_images",
+      "value": "चित्र (आप अधिकतम 5 चित्र डाल सकते हैं)"
+    },
+    {
+      "key": "label_website",
+      "value": "वेबसाइट"
+    },
+    {
+      "key": "label_report_company",
+      "value": "कंपनी को रिपोर्ट करें"
+    },
+    {
+      "key": "error_enter_company_name_invalid",
+      "value": "कंपनी के नाम में कम से कम 4 अक्षर होने चाहिए!"
+    },
+    {
+      "key": "error_select_industry",
+      "value": "उद्योग चुनें"
+    },
+    {
+      "key": "error_enter_valid_fb",
+      "value": "मान्य फेसबुक लिंक दर्ज करें"
+    },
+    {
+      "key": "error_enter_valid_linkedin",
+      "value": "मान्य लिंक्डइन लिंक दर्ज करें"
+    },
+    {
+      "key": "error_enter_valid_insta",
+      "value": "मान्य इंस्टाग्राम लिंक दर्ज करें"
+    },
+    {
+      "key": "error_enter_valid_twitter",
+      "value": "मान्य ट्विटर लिंक दर्ज करें"
+    },
+    {
+      "key": "error_enter_valid_website",
+      "value": "मान्य वेबसाइट लिंक दर्ज करें"
+    },
+    {
+      "key": "error_images_restriction",
+      "value": "आप 5 से अधिक चित्र नहीं डाल सकते हैं!"
+    },
+    {
+      "key": "label_company_updated_info",
+      "value": "आपकी कंपनी की जानकारी नए बदलावों के साथ सफलतापूर्वक अपडेट हो गयी है।"
+    },
+    {
+      "key": "label_company_updated_title",
+      "value": "बदलाव सेव हो गया"
+    },
+    {
+      "key": "label_company_updated_loader",
+      "value": "कंपनी प्रोफाइल अपडेट हो रही है। कृपया प्रतीक्षा करें"
+    },
+    {
+      "key": "label_company_updated_error",
+      "value": "अपडेट विफल हुआ, कृपया पुनः प्रयास करें"
+    },
+    {
+      "key": "label_select_company_size",
+      "value": "कंपनी के कर्मचारियों की संख्या चुनें"
+    },
+    {
+      "key": "label_edit_company",
+      "value": "कंपनी एडिट करें"
+    },
+    {
+      "key": "label_edit_company_pic_uploaded",
+      "value": "फाईल सफलतापूर्वक अपलोड हुई! कृपया “सेव करें” बटन पर क्लिक कर के अपनी कंपनी प्रोफाइल अपडेट करें।"
+    }
+  ],
+  "chat_messaging": [
+    {
+      "key": "last_getting_last_seen",
+      "value": "लास्ट सीन ला रहे हैं, कृपया प्रतीक्षा करें"
+    },
+    {
+      "key": "label_plus_sign",
+      "value": "+"
+    },
+    {
+      "key": "label_request_callback",
+      "value": "कॉलबैक का अनुरोध करें"
+    },
+    {
+      "key": "label_unlock_candidate",
+      "value": "उम्मीदवार को अनलॉक करें"
+    },
+    {
+      "key": "label_chat_blocked",
+      "value": "इस चैट को ब्लॉक कर दिया गया है।"
+    },
+    {
+      "key": "label_chat_room_send_disabled",
+      "value": "You can only receive messages here"
+    },
+    {
+      "key": "label_document",
+      "value": "डॉक्यूमेंट"
+    },
+    {
+      "key": "label_gallery",
+      "value": "गेलरी"
+    },
+    {
+      "key": "label_location",
+      "value": "लोकेशन"
+    },
+    {
+      "key": "label_schedule_interview",
+      "value": "इंटरव्यू निर्धारित करें"
+    },
+    {
+      "key": "label_reject",
+      "value": "रिजेक्ट"
+    },
+    {
+      "key": "label_shortlist",
+      "value": "शॉर्टलिस्ट"
+    },
+    {
+      "key": "label_camera",
+      "value": "कैमरा"
+    },
+    {
+      "key": "label_request_interview",
+      "value": "इंटरव्यू का अनुरोध करें"
+    },
+    {
+      "key": "error_choose_future_date_time",
+      "value": "कृपया भविष्य की तारीख और समय चुनें"
+    },
+    {
+      "key": "label_select_reason_for_blocking",
+      "value": "कृपया इस व्यक्ति को ब्लॉक करने का कारण चुनें"
+    },
+    {
+      "key": "error_unable_to_block",
+      "value": "अभी ब्लॉक करने में असमर्थ, कृपया बाद में पुनः प्रयास करें"
+    },
+    {
+      "key": "error_select_at_least_one_reason",
+      "value": "कृपया ब्लॉक करने के लिए कम से कम एक कारण चुनें"
+    },
+    {
+      "key": "title_success_unlock",
+      "value": "Yayy! सफलतापूर्वक अनलॉक हुआ!"
+    },
+    {
+      "key": "message_request_callback_sent",
+      "value": "कॉलबैक का अनुरोध भेज दिया गया!"
+    },
+    {
+      "key": "message_blocked_successfully",
+      "value": "सफलतापूर्वक ब्लॉक हुआ"
+    },
+    {
+      "key": "label_last_seen",
+      "value": "लास्ट सीन %1$s"
+    },
+    {
+      "key": "error_last_seen_not_available",
+      "value": "लास्ट सीन उपलब्ध नहीं है"
+    },
+    {
+      "key": "error_cannot_move_to_state",
+      "value": "इस स्टेट में नहीं ले जा सकते"
+    },
+    {
+      "key": "label_call_space",
+      "value": "कॉल"
+    },
+    {
+      "key": "message_unlocking",
+      "value": "अनलॉक हो रहा है…"
+    },
+    {
+      "key": "message_interview_cancelled",
+      "value": "इंटरव्यू कैंसिल हो गया"
+    },
+    {
+      "key": "hint_candidate_chat_message",
+      "value": "नाम या कंपनी द्वारा भर्ती खोजें"
+    },
+    {
+      "key": "label_conversations",
+      "value": "बातचीत"
+    },
+    {
+      "key": "label_filter",
+      "value": "फ़िल्टर"
+    },
+    {
+      "key": "label_empty",
+      "value": "खाली"
+    },
+    {
+      "key": "error_no_active_chats",
+      "value": "आपके पास इस नौकरी के लिए कोई सक्रिय चैट नहीं है"
+    },
+    {
+      "key": "error_no_data_found",
+      "value": "कोई डेटा नहीं मिला"
+    },
+    {
+      "key": "error_connect_internet",
+      "value": "इंटरनेट से कनेक्ट करने में असमर्थ"
+    },
+    {
+      "key": "label_call_could_not_initiated",
+      "value": "कॉल शुरू नहीं हो पायी"
+    },
+    {
+      "key": "hint_type_message",
+      "value": "Type your message here...."
+    }
+  ],
+  "candidate_home": [
+    {
+      "key": "label_education_certificate_required",
+      "value": "EDUCATION CERTIFICATE REQUIRED"
+    },
+    {
+      "key": "label_education_certificate_required_desc",
+      "value": "Please upload your highest education certificate to validate your profile."
+    },
+    {
+      "key": "label_upload_certificates",
+      "value": "Upload your educational certificates"
+    },
+    {
+      "key": "label_recommended_jobs",
+      "value": "रेकमेंडेड नौकरियां"
+    },
+    {
+      "key": "label_sort_colon",
+      "value": "सॉर्ट करें:"
+    },
+    {
+      "key": "label_best_match",
+      "value": "सर्वश्रेष्ठ मैच"
+    },
+    {
+      "key": "error_no_recommended_jobs",
+      "value": "कोई रेकमेंडेड नौकरी नहीं मिलीं"
+    },
+    {
+      "key": "label_add_location",
+      "value": "अपने पास की जॉब्स देखने के लिए अपनी लोकेशन डालें"
+    },
+    {
+      "key": "label_jobs_near_you_count",
+      "value": "आपके पास %1$d नौकरियां"
+    },
+    {
+      "key": "label_jobs_near_you",
+      "value": "पास की नौकरियां"
+    },
+    {
+      "key": "error_load_job_details",
+      "value": "नौकरी का विवरण लोड नहीं हो पाया!"
+    },
+    {
+      "key": "error_max_page",
+      "value": "अधिकतम पृष्ठ पर पहुंच गए"
+    },
+    {
+      "key": "label_apply",
+      "value": "Apply Now"
+    },
+    {
+      "key": "message_switching_to_business",
+      "value": "Switching to business view…"
+    },
+    {
+      "key": "message_switching_to_manager",
+      "value": "Switching to manager view…"
+    },
+    {
+      "key": "message_switching_to_candidate",
+      "value": "Switching to candidate view…"
+    },
+    {
+      "key": "message_switching_to_staff",
+      "value": "Switching to staff view…"
+    },
+    {
+      "key": "label_business_owner",
+      "value": "Business Account"
+    },
+    {
+      "key": "label_business_manager",
+      "value": "Manager Account"
+    },
+    {
+      "key": "label_business_staff",
+      "value": "Staff Account"
+    },
+    {
+      "key": "label_candidate_account",
+      "value": "Candidate Account"
+    }
+  ],
+  "candidate_ats": [
+    {
+      "key": "label_99_plus",
+      "value": "99+"
+    },
+    {
+      "key": "tab_applied",
+      "value": "अप्लाई किये हुए"
+    },
+    {
+      "key": "tab_shortlisted",
+      "value": "शॉर्टलिस्ट किये हुए"
+    },
+    {
+      "key": "tab_interview",
+      "value": "इंटरव्यू"
+    },
+    {
+      "key": "tab_rejected",
+      "value": "रिजेक्ट किये हुए"
+    },
+    {
+      "key": "tab_saved",
+      "value": "सेव कए हुए"
+    }
+  ],
+  "job_details": [
+    {
+      "key": "label_monthly_salary",
+      "value": "मासिक वेतन"
+    },
+    {
+      "key": "label_yearly_salary",
+      "value": "वार्षिक वेतन"
+    },
+    {
+      "key": "label_employment",
+      "value": "रोज़गार"
+    },
+    {
+      "key": "label_min_qualification",
+      "value": "न्यूनतम योग्यता"
+    },
+    {
+      "key": "label_job_description",
+      "value": "नौकरी का विवरण"
+    },
+    {
+      "key": "label_no_of_openings",
+      "value": "भर्ती की संख्या"
+    },
+    {
+      "key": "label_job_posted_by",
+      "value": "नौकरी पोस्ट करने वाला/वाली"
+    },
+    {
+      "key": "label_company",
+      "value": "कंपनी"
+    },
+    {
+      "key": "label_pls_wait",
+      "value": "कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "label_recruiter_not_found",
+      "value": "रिक्रूटर नहीं मिला!"
+    },
+    {
+      "key": "label_comp_not_found",
+      "value": "कंपनी नहीं मिली !!"
+    },
+    {
+      "key": "label_no_chat_flow_match",
+      "value": "चैट फ्लो के लिए कुछ भी नहीं मिला"
+    },
+    {
+      "key": "label_call_now",
+      "value": "कॉल करें"
+    },
+    {
+      "key": "label_no_similar_jobs",
+      "value": "कोई समान नौकरी नहीं मिली!"
+    },
+    {
+      "key": "label_remove_bookmark",
+      "value": "बुकमार्क हटाएँ"
+    },
+    {
+      "key": "label_bookmark",
+      "value": "बुकमार्क"
+    },
+    {
+      "key": "label_job_bookmarked",
+      "value": "नौकरी बुकमार्क हो गयी है"
+    },
+    {
+      "key": "label_bookmark_removed",
+      "value": "बुकमार्क सफलतापूर्वक हटा दिया गया।"
+    },
+    {
+      "key": "label_bookmark_failed",
+      "value": "बुकमार्क विफल!"
+    },
+    {
+      "key": "label_job_not_loaded",
+      "value": "नौकरी का विवरण लोड नहीं हो पाया। कृपया पुन: प्रयास करें!"
+    },
+    {
+      "key": "label_be_early_applicant",
+      "value": "प्रारंभिक आवेदक बनें"
+    },
+    {
+      "key": "label_applicants",
+      "value": "आवेदक"
+    },
+    {
+      "key": "label_see_all_similar_jobs",
+      "value": "सभी समान नौकरियां देखें >>"
+    },
+    {
+      "key": "label_similar_jobs",
+      "value": "समान नौकरियां"
+    },
+    {
+      "key": "hint_working_days",
+      "value": "काम करने के दिन"
+    },
+    {
+      "key": "hint_working_shifts",
+      "value": "काम करने का समय"
+    },
+    {
+      "key": "label_continue_applying",
+      "value": "आवेदन करना जारी रखें"
+    },
+    {
+      "key": "label_report_job",
+      "value": "नौकरी को रिपोर्ट करें"
+    }
+  ],
+  "common_list_page": [
+    {
+      "key": "loader_fetching_recruiters",
+      "value": "नियोक्ताओं की सूची ला रहे हैं ... कृपया प्रतीक्षा करें"
+    },
+    {
+      "key": "label_no_action_performed",
+      "value": "एक्शन नहीं हो पाया!"
+    },
+    {
+      "key": "label_updating_ur_helpful_status",
+      "value": "आपका सहायक स्टेटस अपडेट कर रहे हैं!"
+    },
+    {
+      "key": "label_clear",
+      "value": "क्लियर करें"
+    },
+    {
+      "key": "label_review_sort1",
+      "value": "सहायकता"
+    },
+    {
+      "key": "label_review_sort3",
+      "value": "सबसे हाल का"
+    },
+    {
+      "key": "label_review_sort2",
+      "value": "रेटिंग"
+    },
+    {
+      "key": "label_sort",
+      "value": "सॉर्ट करें:"
+    },
+    {
+      "key": "label_loader_fetching_jobs",
+      "value": "नौकरियां लोड हो रही हैं ... कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "label_no_jobs",
+      "value": "नौकरियां लोड नहीं हो पायी!"
+    },
+    {
+      "key": "label_loader_fetching_reviews",
+      "value": "रिव्यु लोड हो रही हैं ... कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "label_reviews",
+      "value": "रिव्यु"
+    },
+    {
+      "key": "loader_fetching_recruiters",
+      "value": "नियोक्ताओं की सूची ला रहे हैं..."
+    },
+    {
+      "key": "label_all_jobs",
+      "value": "सारी नौकरियां"
+    },
+    {
+      "key": "label_all_recruiters",
+      "value": "सारे नियोक्ता"
+    }
+  ],
+  "candidate_account": [
+    {
+      "key": "label_my_account",
+      "value": "मेरा अकाउंट"
+    },
+    {
+      "key": "label_my_resume",
+      "value": "मेरा बायोडाटा >>"
+    },
+    {
+      "key": "label_applied",
+      "value": "अप्लाई किये हुए"
+    },
+    {
+      "key": "label_shortlisted",
+      "value": "शॉर्टलिस्ट किये हुए"
+    },
+    {
+      "key": "label_interviews",
+      "value": "इंटरव्यू"
+    },
+    {
+      "key": "label_rejected",
+      "value": "रिजेक्ट किये हुए"
+    },
+    {
+      "key": "label_profile_activity",
+      "value": "आपकी प्रोफाइल एक्टिविटी"
+    },
+    {
+      "key": "label_profile_act_30_days",
+      "value": "पिछले 30 दिनों में नियोक्ता ने आपकी प्रोफाइल देखी है।"
+    },
+    {
+      "key": "label_profile_act_90_days",
+      "value": "पिछले 90 दिनों में नियोक्ता ने आपकी प्रोफाइल में दिलचस्पी दिखाई है।"
+    },
+    {
+      "key": "label_saved",
+      "value": "सेव किये हुए"
+    },
+    {
+      "key": "label_covid_status",
+      "value": "Update covid vaccination status"
+    },
+    {
+      "key": "label_help",
+      "value": "हेल्प"
+    },
+    {
+      "key": "label_feedback",
+      "value": "फीडबैक"
+    },
+    {
+      "key": "label_employment_history",
+      "value": "Employment History"
+    },
+    {
+      "key": "button_switch_business",
+      "value": "Switch to Business View"
+    },
+    {
+      "key": "label_switch_business_desc",
+      "value": "Hire and Manage Staff"
+    },
+    {
+      "key": "label_settings",
+      "value": "Settings"
+    }
+  ],
+  "feedback": [
+    {
+      "key": "label_feedback",
+      "value": "फीडबैक"
+    },
+    {
+      "key": "label_love_to_hear",
+      "value": "हमें आपका फीडबैक जानकार ख़ुशी होगी!"
+    },
+    {
+      "key": "label_what_you_loved",
+      "value": "हमें बताएं की आपको हमारे बारे में क्या अच्छा लगा या आप क्या बदलाव देखना चाहेंगे।"
+    },
+    {
+      "key": "message_give_rating",
+      "value": "कृपया अपनी रेटिंग दें!"
+    },
+    {
+      "key": "message_sending_feedback",
+      "value": "फीडबैक भेज रहे हैं ..."
+    },
+    {
+      "key": "error_cound_not_send_feedback",
+      "value": "फीडबैक नहीं जा पाया! बाद में पुन: प्रयास करें।"
+    },
+    {
+      "key": "error_small_feedback",
+      "value": "फीडबैक में 10 अक्षर से कम नहीं हो सकते"
+    },
+    {
+      "key": "title_positive_feedback",
+      "value": "Wohoo! हमें यह जानकार काफी ख़ुशी हुई!"
+    },
+    {
+      "key": "message_positive_feedback",
+      "value": "चलिए फिर प्लेस्टोर पे रेटिंग देते हैं!"
+    },
+    {
+      "key": "title_feedback_submitted",
+      "value": "फीडबैक सबमिट हो गया!"
+    },
+    {
+      "key": "label_may_be_later",
+      "value": "बाद में करते हैं"
+    },
+    {
+      "key": "label_yes_do_it",
+      "value": "चलिए करते हैं"
+    }
+  ],
+  "achievement": [
+    {
+      "key": "label_achievement",
+      "value": "उपलब्धि"
+    },
+    {
+      "key": "label_issuing_authority",
+      "value": "जारी करने वाली अथॉरिटी"
+    },
+    {
+      "key": "label_year",
+      "value": "साल"
+    },
+    {
+      "key": "label_delete_achievement",
+      "value": "उपलब्धि डिलीट करें"
+    },
+    {
+      "key": "label_add_achievement",
+      "value": "उपलब्धि डालें"
+    },
+    {
+      "key": "label_edit_achievement",
+      "value": "उपलब्धि एडिट करें"
+    },
+    {
+      "key": "label_ach_added",
+      "value": "उपलब्धि सफलतापूर्वक डाल दी गयी"
+    },
+    {
+      "key": "label_ach_updated",
+      "value": "उपलब्धि सफलतापूर्वक अपडेट की गई।"
+    },
+    {
+      "key": "label_ach_removed",
+      "value": "उपलब्धि सफलतापूर्वक निकाल दी गई।"
+    },
+    {
+      "key": "label_ach_exists",
+      "value": "उपलब्धि पहले से मौजूद है।"
+    },
+    {
+      "key": "label_delete_ach_info",
+      "value": "क्या आप वाकई इस उपलब्धि को हटाना चाहते हैं?"
+    },
+    {
+      "key": "label_adding_ach",
+      "value": "उपलब्धि डालें"
+    },
+    {
+      "key": "label_updating_ach",
+      "value": "उपलब्धि अपडेट करें"
+    },
+    {
+      "key": "label_deleting_ach",
+      "value": "उपलब्धि डिलीट करें"
+    },
+    {
+      "key": "label_ach_updated",
+      "value": "उपलब्धि सफलतापूर्वक अपडेट की गई।"
+    },
+    {
+      "key": "error_add_ach",
+      "value": "उपलब्धि डालें"
+    },
+    {
+      "key": "error_add_authority",
+      "value": "अथॉरिटी डालें"
+    },
+    {
+      "key": "error_add_year",
+      "value": "साल डालें"
+    }
+  ],
+  "certificate": [
+    {
+      "key": "label_certificate_name",
+      "value": "प्रमाण - पत्र का नाम"
+    },
+    {
+      "key": "label_issuing_authority",
+      "value": "जारी करने वाली अथॉरिटी"
+    },
+    {
+      "key": "label_year",
+      "value": "साल"
+    },
+    {
+      "key": "label_delete_certificate",
+      "value": "प्रमाण पत्र हटाएं"
+    },
+    {
+      "key": "label_add_certificate",
+      "value": "प्रमाण पत्र डालें"
+    },
+    {
+      "key": "label_edit_certificate",
+      "value": "प्रमाणपत्र एडिट करें"
+    },
+    {
+      "key": "label_cert_added",
+      "value": "प्रमाणपत्र सफलतापूर्वक डाला गया"
+    },
+    {
+      "key": "label_cert_updated",
+      "value": "प्रमाणपत्र सफलतापूर्वक अपडेट किया गया।"
+    },
+    {
+      "key": "label_cert_removed",
+      "value": "प्रमाणपत्र सफलतापूर्वक हटा दिया गया।"
+    },
+    {
+      "key": "label_cert_exists",
+      "value": "प्रमाणपत्र पहले से मौजूद है।"
+    },
+    {
+      "key": "label_delete_cert_info",
+      "value": "क्या आप वाकई इस प्रमाणपत्र को हटाना चाहते हैं?"
+    },
+    {
+      "key": "label_adding_cert",
+      "value": "प्रमाण पत्र डालें"
+    },
+    {
+      "key": "label_updating_cert",
+      "value": "प्रमाण पत्र अपडेट हो रहा है"
+    },
+    {
+      "key": "label_deleting_cert",
+      "value": "प्रमाण पत्र हट रहा है"
+    },
+    {
+      "key": "label_cert_updated",
+      "value": "प्रमाणपत्र सफलतापूर्वक अपडेट किया गया।"
+    },
+    {
+      "key": "error_add_cert",
+      "value": "प्रमाणपत्र डालें"
+    },
+    {
+      "key": "error_add_authority",
+      "value": "अथॉरिटी डालें"
+    },
+    {
+      "key": "error_add_year",
+      "value": "साल डालें"
+    }
+  ],
+  "education": [
+    {
+      "key": "label_school_name",
+      "value": "School or College Name *"
+    },
+    {
+      "key": "label_subject",
+      "value": "Qualification / Certificate / Degree *"
+    },
+    {
+      "key": "error_choose_qualification",
+      "value": "Please choose Qualification / Certificate."
+    },
+    {
+      "key": "error_invalid_qualification",
+      "value": "Enter valid qualification"
+    },
+    {
+      "key": "error_choose_school_college",
+      "value": "Please choose your School or College Name."
+    },
+    {
+      "key": "error_set_start_date",
+      "value": "Set start date."
+    },
+    {
+      "key": "error_set_end_date",
+      "value": "Set end date."
+    },
+    {
+      "key": "error_academic_dates_conflict",
+      "value": "Academic duration that you selected is conflicting with another education details."
+    },
+    {
+      "key": "error_masters_cannot_be_before",
+      "value": "Masters cannot be before Graduation / Diploma / Matriculation / 10+2"
+    },
+    {
+      "key": "error_graduation_cannot_be_before",
+      "value": "Graduation cannot be before Diploma / Matriculation / 10+2"
+    },
+    {
+      "key": "error_puc_cannot_be_before",
+      "value": "Pre-University cannot be before 10+2"
+    },
+    {
+      "key": "error_matriculation_cannot_be_after_gmdm",
+      "value": "Matriculation start date cannot be after Graduation / Masters / Diploma / 10+2."
+    },
+    {
+      "key": "error_matriculation_cannot_be_after_gmd",
+      "value": "10+2 start date cannot be after Graduation / Masters / Diploma."
+    },
+    {
+      "key": "error_matriculation_cannot_be_after_gm",
+      "value": "10+2 start date cannot be after Graduation / Masters."
+    },
+    {
+      "key": "label_currently_pursuing",
+      "value": "मैं अभी यह कर रहा / रही हूँ"
+    },
+    {
+      "key": "label_delete_education",
+      "value": "शिक्षा डिलीट करें"
+    },
+    {
+      "key": "label_add_education",
+      "value": "शिक्षा डालें"
+    },
+    {
+      "key": "label_edit_education",
+      "value": "शिक्षा एडिट करें"
+    },
+    {
+      "key": "label_edu_added",
+      "value": "शिक्षा विवरण सफलतापूर्वक डाला गया"
+    },
+    {
+      "key": "label_edu_updated",
+      "value": "शिक्षा सफलतापूर्वक अपडेट हुई"
+    },
+    {
+      "key": "label_edu_removed",
+      "value": "शिक्षा विवरण सफलतापूर्वक हटाया गया।"
+    },
+    {
+      "key": "label_edu_exists",
+      "value": "शिक्षा विवरण पहले से मौजूद है।"
+    },
+    {
+      "key": "label_delete_edu_info",
+      "value": "क्या आप वाकई इस शिक्षा को हटाना चाहते हैं?"
+    },
+    {
+      "key": "label_adding_edu",
+      "value": "शिक्षा डालें"
+    },
+    {
+      "key": "label_updating_edu",
+      "value": "शिक्षा अपडेट करें"
+    },
+    {
+      "key": "label_deleting_edu",
+      "value": "शिक्षा हट रही है"
+    },
+    {
+      "key": "label_edu_updated",
+      "value": "शिक्षा सफलतापूर्वक अपडेट हुई"
+    },
+    {
+      "key": "error_add_inst",
+      "value": "संसथान डालें"
+    },
+    {
+      "key": "error_add_edu",
+      "value": "प्रमाणपत्र डालें"
+    },
+    {
+      "key": "error_add_authority",
+      "value": "अथॉरिटी डालें"
+    },
+    {
+      "key": "error_add_year",
+      "value": "साल डालें"
+    }
+  ],
+  "experience": [
+    {
+      "key": "label_job_industry",
+      "value": "नौकरी उद्योग"
+    },
+    {
+      "key": "label_job_role",
+      "value": "नौकरी का पद"
+    },
+    {
+      "key": "label_company",
+      "value": "कंपनी"
+    },
+    {
+      "key": "label_add_experience",
+      "value": "अनुभव डालें"
+    },
+    {
+      "key": "label_edit_experience",
+      "value": "अनुभव एडिट करें"
+    },
+    {
+      "key": "label_exp_added",
+      "value": "अनुभव विवरण सफलतापूर्वक डाला गया"
+    },
+    {
+      "key": "label_exp_updated",
+      "value": "अनुभव विवरण सफलतापूर्वक अपडेट किया गया।"
+    },
+    {
+      "key": "label_exp_removed",
+      "value": "अनुभव विवरण सफलतापूर्वक हटा दिया गया।"
+    },
+    {
+      "key": "label_exp_exists",
+      "value": "अनुभव विवरण पहले से मौजूद है।"
+    },
+    {
+      "key": "label_adding_exp",
+      "value": "अनुभव डालें"
+    },
+    {
+      "key": "label_updating_exp",
+      "value": "अनुभव अपडेट हो रहा है"
+    },
+    {
+      "key": "label_deletting_exp",
+      "value": "अनुभव हट रहा है"
+    },
+    {
+      "key": "label_exp_updated",
+      "value": "अनुभव विवरण सफलतापूर्वक अपडेट किया गया।"
+    },
+    {
+      "key": "error_enter_role",
+      "value": "नौकरी का पद दर्ज करें"
+    },
+    {
+      "key": "error_enter_company",
+      "value": "कंपनी का नाम दर्ज करें"
+    },
+    {
+      "key": "label_currently_working",
+      "value": "मैं अभी इस पद पे काम करता हूँ"
+    },
+    {
+      "key": "error_select_industry",
+      "value": "उद्योग चुनें"
+    },
+    {
+      "key": "error_select_skills",
+      "value": "कृपया कम से कम 3 हुनर चुनें!"
+    },
+    {
+      "key": "error_select_industry_first",
+      "value": "नौकरी का पद चुनने से पहले नौकरी उद्योग चुनें!"
+    },
+    {
+      "key": "label_select_top_skills",
+      "value": "इस नौकरी का पद डालने से पहले शीर्ष हुनर चुनें"
+    }
+  ],
+  "candidate_profile_and_edit": [
+    {
+      "key": "label_resume_created",
+      "value": "आपका बायोडाटा बन गया"
+    },
+    {
+      "key": "message_resume_added",
+      "value": "अब आप इसे कहीं भी और कभी भी इस्तेमाल कर सकते हैं सर्वोत्तम कंपनी में भर्ती पाने के लिए।"
+    },
+    {
+      "key": "label_download_now",
+      "value": "डाउनलोड करें"
+    },
+    {
+      "key": "label_current_salary",
+      "value": "वर्तमान वेतन"
+    },
+    {
+      "key": "title_edit_profile",
+      "value": "प्रोफ़ाइल एडिट करें"
+    },
+    {
+      "key": "label_text_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "hint_first_name",
+      "value": "नाम*"
+    },
+    {
+      "key": "title_headline",
+      "value": "शीर्षक"
+    },
+    {
+      "key": "hint_current_location",
+      "value": "वर्तमान लोकेशन"
+    },
+    {
+      "key": "hint_current_salary_per_month",
+      "value": "वर्तमान वेतन (प्रति माह)"
+    },
+    {
+      "key": "label_preferred_location",
+      "value": "लोकेशन जिसपे नौकरी खोज रहे"
+    },
+    {
+      "key": "label_expected_salary_per_month",
+      "value": "अपेक्षित वेतन (प्रति माह)"
+    },
+    {
+      "key": "error_update_profile",
+      "value": "आपकी प्रोफ़ाइल अपडेट करने में असमर्थ। कृपया पुन: प्रयास करें!"
+    },
+    {
+      "key": "label_salary_range",
+      "value": "%1$d - %2$d"
+    },
+    {
+      "key": "error_could_not_open_camera",
+      "value": "कैमरा नहीं खुल पाया!"
+    },
+    {
+      "key": "error_unable_to_set_dob",
+      "value": "जन्म तिथि सेट नहीं हो पायी!"
+    },
+    {
+      "key": "error_under_18_years",
+      "value": "आयु 18 वर्ष से कम नहीं होनी चाहिए"
+    },
+    {
+      "key": "error_no_sufficient_permissions",
+      "value": "कृपया पर्याप्त अनुमति प्रदान करें!"
+    },
+    {
+      "key": "message_pic_click_save",
+      "value": "फाईल सफलता पूर्वक अपलोड हुई! अपने नए प्रोफ़ाइल चित्र को सेट करने के लिए कृपया सेव बटन पर क्लिक करें।"
+    },
+    {
+      "key": "message_loader_file_uploading",
+      "value": "फ़ाइल अपलोड हो रही है… कृपया प्रतीक्षा करें!"
+    },
+    {
+      "key": "error_message_exp_required",
+      "value": "कुल कार्य अनुभव एक अनुभवी उम्मीदवार के लिए अनिवार्य है"
+    },
+    {
+      "key": "message_changes_saved_title",
+      "value": "बदलाव सेव हो गया!"
+    },
+    {
+      "key": "message_changes_saved_info",
+      "value": "आपकी प्रोफ़ाइल को नवीनतम बदलावों के साथ सफलतापूर्वक अपडेट कर दिया गया है।"
+    },
+    {
+      "key": "message_skills_updated",
+      "value": "कौशल अपडेट हुआ"
+    },
+    {
+      "key": "message_preference_updated",
+      "value": "नौकरी की प्रैफरेंसेज अपडेट हुई"
+    },
+    {
+      "key": "message_language_updated",
+      "value": "भाषाएँ अपडेट की गईं"
+    },
+    {
+      "key": "min_skills_title",
+      "value": "न्यूनतम 3 कौशल आवश्यक"
+    },
+    {
+      "key": "min_skills_info",
+      "value": "कम से कम 3 कौशल की आवश्यकता होती है। कृपया आगे बढ़ने के लिए कुछ और कौशल जोड़ें!"
+    },
+    {
+      "key": "error_email_not_editable",
+      "value": "अपना ईमेल बदलने के लिए सपोर्ट से संपर्क करें"
+    },
+    {
+      "key": "dialog_title_edit_confirmation",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "dialog_message_edit_confirmation",
+      "value": "If you edit the details of this experience, you will loose the Workex verification tag."
+    },
+    {
+      "key": "button_confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "label_verified",
+      "value": "VERIFIED"
+    }
+  ],
+  "location": [
+    {
+      "key": "hint_search_location",
+      "value": "इलाका या शहर टाइप करें"
+    },
+    {
+      "key": "rec_hint_search_location",
+      "value": "इलाका या शहर टाइप करें"
+    },
+    {
+      "key": "label_current_location",
+      "value": "वर्तमान स्थान"
+    },
+    {
+      "key": "label_gps",
+      "value": "जीपीएस का उपयोग कर रहे हैं"
+    },
+    {
+      "key": "label_fetching_location",
+      "value": "वर्तमान लोकेशन ला रहे हैं..."
+    }
+  ],
+  "search_company": [
+    {
+      "key": "label_find_company",
+      "value": "आपकी कंपनी नहीं मिली? चिंता मत कीजिये"
+    },
+    {
+      "key": "label_add_company",
+      "value": "+अपनी कंपनी डालें"
+    }
+  ],
+  "create_company": [
+    {
+      "key": "label_company_header_onboarding",
+      "value": "चलिए कंपनी प्रोफाइल सेट करते हैं"
+    },
+    {
+      "key": "label_company_header_jobposting",
+      "value": "चलिए आपकी कंपनी प्रोफाइल सेट करें"
+    },
+    {
+      "key": "label_upload_logo",
+      "value": "लोगो अपलोड करें"
+    },
+    {
+      "key": "label_company_name",
+      "value": "कंपनी का नाम"
+    },
+    {
+      "key": "label_industry",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "label_company_location",
+      "value": "कंपनी का स्थान"
+    },
+    {
+      "key": "label_company_strength",
+      "value": "कंपनी का सामर्थ्य"
+    },
+    {
+      "key": "label_done",
+      "value": "कर दिया"
+    },
+    {
+      "key": "error_enter_valid_name",
+      "value": "कृपया कोई मान्य नाम दर्ज करें"
+    },
+    {
+      "key": "error_enter_name",
+      "value": "कृपया नाम दर्ज करें"
+    },
+    {
+      "key": "error_enter_industry",
+      "value": "नौकरी उद्योग दर्ज करें"
+    },
+    {
+      "key": "error_enter_location",
+      "value": "कृपया अपना पता दर्ज करें"
+    },
+    {
+      "key": "error_enter_size",
+      "value": "कृपया आकार दर्ज करें"
+    },
+    {
+      "key": "label_company_size",
+      "value": "कंपनी में कर्मचारियों की संख्या"
+    },
+    {
+      "key": "label_failed_to_upload",
+      "value": "अपलोड करने में विफल, कृपया पुनः प्रयास करें"
+    },
+    {
+      "key": "label_failed_try_again",
+      "value": "विफल, कृपया पुनः प्रयास करें।"
+    },
+    {
+      "key": "label_company_created",
+      "value": "कंपनी पेज सफलतापूर्वक बनाया गया।"
+    },
+    {
+      "key": "message_storage_perm_denied",
+      "value": "स्टोरेज अनुमति से वंचित"
+    },
+    {
+      "key": "message_camera_perm_denied",
+      "value": "कैमरा अनुमति से इनकार किया"
+    }
+  ],
+  "call_feedback": [
+    {
+      "key": "label_whats_app_question_recruiter",
+      "value": "Do you want to drop a WhatsApp message to the candidate?"
+    },
+    {
+      "key": "label_whats_app_question_candidate",
+      "value": "Also, send WhatsApp to HR"
+    },
+    {
+      "key": "label_whats_app_explanation_recruiter",
+      "value": "Now you can also send a WhatsApp message to the candidate"
+    },
+    {
+      "key": "label_whats_app_explanation_candidate",
+      "value": "You can also share your profile with recruiter on WhatsApp"
+    },
+    {
+      "key": "label_whats_app_call_not_connected_recruiter",
+      "value": "Now you can also send a WhatsApp message to the candidate"
+    },
+    {
+      "key": "label_whats_app_call_not_connected_candidate",
+      "value": "Relax, you can always call back! You can also connect with the Recruiter over WhatsApp."
+    },
+    {
+      "key": "label_call_question_recruiter",
+      "value": "नमस्ते, क्या आप इस  उम्मीदवार के साथ कॉल कर पाए?"
+    },
+    {
+      "key": "label_call_question_employee",
+      "value": "क्या आपने नियोक्ता से बात की?"
+    },
+    {
+      "key": "label_call_positive_note_recruiter",
+      "value": "बहुत अच्छा! अब कृपया इस उम्मीदवार पर अपना फीडबैक दें"
+    },
+    {
+      "key": "label_call_positive_note_employee",
+      "value": "बहुत अच्छा! अब हमें कृपया अपनी कॉल के परिणाम के बारे में बताइये।"
+    },
+    {
+      "key": "label_call_negative_note_recruiter",
+      "value": "कोई चिंता नहीं! 'उन्हें सूचित करें' पर क्लिक करें और हम उम्मीदवार को सूचित करेंगे।"
+    },
+    {
+      "key": "label_call_negative_note_employee",
+      "value": "कोई चिंता नहीं! एक संदेश छोड़ें"
+    },
+    {
+      "key": "btn_chat_with_recruiter",
+      "value": "नियोक्ता के साथ चैट करें"
+    },
+    {
+      "key": "btn_notify_them",
+      "value": "उन्हें सूचित करें"
+    },
+    {
+      "key": "msg_thank_your_for_feedback",
+      "value": "आपके फीडबैक के लिए आपका धन्यवाद।"
+    },
+    {
+      "key": "label_why_permission",
+      "value": "हमें अनुमति की आवश्यकता क्यों है?"
+    },
+    {
+      "key": "msg_call_permission_denied",
+      "value": "यह अनुमति आपको सीधे हमारे ऐप से कॉल करने की अनुमति देगी और आपको फोन डायलर के माध्यम से जाने की आवश्यकता नहीं होगी। हमें अगले डायलाग बॉक्स में अनुमति देने के लिए पुनः प्रयास करें।"
+    },
+    {
+      "key": "msg_call_need_permission",
+      "value": "ये अनुमतियां आपको हमारे ऐप से सीधे कॉल करने की अनुमति देती हैं और फोन डायलर के माध्यम से जाने की आवश्यकता नहीं होती है। आप इन अनुमतियों को बाद में 'सेटिंग> एप्लीकेशन मैनेजर> पेर्मिशन्स' पर जाकर प्रदान कर सकते हैं।"
+    },
+    {
+      "key": "button_permission_later",
+      "value": "आप बाद में बदल सकते हैं"
+    },
+    {
+      "key": "button_i_am_sure",
+      "value": "मुझे यकीन है"
+    },
+    {
+      "key": "button_retry",
+      "value": "पुनः प्रयास करें"
+    },
+    {
+      "key": "button_yes_thumb_up",
+      "value": "%1$s हां"
+    },
+    {
+      "key": "button_no_thumb_down",
+      "value": "%1$s नहीं"
+    }
+  ],
+  "welcome_info": [
+    {
+      "key": "welcome_dialog_title",
+      "value": "Workex में आपका स्वागत है! अपनी नौकरी की तलाश शुरू करें, वीडियो देख कर जाने, App कैसे इस्तेमाल करनी है।"
+    },
+    {
+      "key": "welcome_dialog_button",
+      "value": "वीडियो देखें"
+    },
+    {
+      "key": "welcome_dialog_no_videoplay",
+      "value": "वीडियो नहीं चला सकते...!"
+    },
+    {
+      "key": "welcome_header",
+      "value": "अभी अपनी पहली नौकरी पोस्ट करें "
+    },
+    {
+      "key": "welcome_footer",
+      "value": "और हाँ, जॉब पोस्ट करना हमेशा फ्री है।"
+    },
+    {
+      "key": "welcome_title_1",
+      "value": "तुरंत नियुक्त करें।"
+    },
+    {
+      "key": "welcome_title_2",
+      "value": "हमेशा कम खर्च में नियुक्त करें।"
+    },
+    {
+      "key": "welcome_title_3",
+      "value": "सिर्फ सही नहीं, सबसे अच्छा।"
+    },
+    {
+      "key": "welcome_description_1",
+      "value": "नौकरी पोस्ट करने के तुरंत बाद योग्य उम्मीदवारों के आवेदन प्राप्त करना शुरू करें।"
+    },
+    {
+      "key": "welcome_description_2",
+      "value": "भारत में सबसे कम खर्च पर योग्य उम्मीदवारों को नियुक्त करें।"
+    },
+    {
+      "key": "welcome_description_3",
+      "value": "फ़िल्टर किये हुए लिस्ट से अपनी जरुरत के अनुसार सबसे योग्य उम्मीदवार चुने।"
+    },
+    {
+      "key": "welcome_button_text",
+      "value": "अपनी पहली नौकरी पोस्ट करें।"
+    },
+    {
+      "key": "welcome_video_close",
+      "value": "बंद करें।"
+    },
+    {
+      "key": "label_hi_candidate",
+      "value": "Hi, %1$s"
+    },
+    {
+      "key": "label_welcome_candidate_title",
+      "value": "You have successfully registered your job profile using your mobile number, "
+    },
+    {
+      "key": "label_welcome_candidate_sub_title",
+      "value": "Find Your Dream Job Today! Get Started by Applying to Your Dream Jobs Now!"
+    },
+    {
+      "key": "label_upload_educational_certificates",
+      "value": "Upload your educational certificates to mark your profile as legitimate and stand out to potential employers."
+    },
+    {
+      "key": "button_start_job_search",
+      "value": "Start Job Search"
+    }
+  ],
+  "info_remember": [
+    {
+      "key": "label_things_to_remember",
+      "value": "याद रखने वाली चीज़ें"
+    },
+    {
+      "key": "text_things_to_remember_candidate",
+      "value": "1. आप सभ्य और सहज भाषा  का प्रगोग करे जब भी आप नियोक्ता से बात करेंगे .<>2. नियोक्ता से विनम्रता से बात करें। <>3. अपने कौशल और योग्यता के अनुसार ही सवालो का सटीक जवाब दीजिये.<>4. आप कंपनी के नाम तथा नौकरी के बारे में अवगत हो जाये.<>5.कोशिश करे की इस बात चीत के दौरान आपका इरादा केवल काम के लिए ही हो.<>6. किसी भी प्रकार की अपमानजनक / भेदभावपूर्ण भाषा बर्दाश्त नहीं की जाएगी."
+    },
+    {
+      "key": "text_things_to_remember_recruiter",
+      "value": "1. उम्मीदवार के नाम और बैकग्राउंड से परिचित हो जाएं। <> 2। ढंग से जवाब देने के लिए नौकरी की आवश्यकताओं और जिम्मेदारियों को अच्छी तरह से जान लें। <> 3 नियोक्ता से बात करते समय पेशेवर, सभ्य भाषा का प्रयोग करें। <> 4। उम्मीदवार से विनम्रता से बात करें। <> 5। सुनिश्चित करें कि इस बातचीत का इरादा पूरी तरह काम के लिए है। कोई अपमानजनक / भेदभावपूर्ण भाषा प्रोत्साहित नहीं की जाएगी।"
+    },
+    {
+      "key": "button_got_it",
+      "value": "समझ गया"
+    }
+  ],
+  "filter_tab": [
+    {
+      "key": "tab_sort",
+      "value": "सॉर्ट करें"
+    },
+    {
+      "key": "tab_industry",
+      "value": "उद्योग"
+    },
+    {
+      "key": "tab_qualification",
+      "value": "योग्यता"
+    },
+    {
+      "key": "tab_experience",
+      "value": "अनुभव"
+    },
+    {
+      "key": "tab_salary",
+      "value": "वेतन"
+    },
+    {
+      "key": "tab_job_type",
+      "value": "रोज़गार का प्रकार"
+    },
+    {
+      "key": "tab_gender",
+      "value": "लिंग"
+    },
+    {
+      "key": "tab_language",
+      "value": "भाषा"
+    },
+    {
+      "key": "tab_radius",
+      "value": "दूरी"
+    },
+    {
+      "key": "tab_covid",
+      "value": "COVID-19 Vaccination Status"
+    }
+  ],
+  "no_more_candidate": [
+    {
+      "key": "message_no_more_candidate",
+      "value": "बस इतना ही! आप चाहें तो उचित प्रैफरेंसेज डाल के ऐसे और उम्मीदवार खोज सकते हैं।"
+    },
+    {
+      "key": "hint_search_by_specialization",
+      "value": "विशेषज्ञता, पद या हुनर द्वारा खोजें"
+    },
+    {
+      "key": "label_search_candidates",
+      "value": "उम्मीदवार खोजें"
+    }
+  ],
+  "card_candidate": [
+    {
+      "key": "message_no_more_candidate",
+      "value": "बस इतना ही! आप चाहें तो उचित प्रैफरेंसेज डाल के ऐसे और उम्मीदवार खोज सकते हैं।"
+    },
+    {
+      "key": "hint_search_by_specialization",
+      "value": "विशेषज्ञता, पद या हुनर द्वारा खोजें"
+    },
+    {
+      "key": "label_search_candidates",
+      "value": "उम्मीदवार खोजें"
+    },
+    {
+      "key": "label_skills",
+      "value": "हुनर"
+    },
+    {
+      "key": "label_last_seen",
+      "value": "लास्ट सीन %1$s"
+    },
+    {
+      "key": "label_percent_matching",
+      "value": "%1$d% अनुकूल"
+    },
+    {
+      "key": "button_contact_now",
+      "value": "संपर्क करें"
+    },
+    {
+      "key": "label_qualification",
+      "value": "योग्यता"
+    },
+    {
+      "key": "label_total_experience",
+      "value": "कुल अनुभव"
+    }
+  ],
+  "pending_actions": [
+    {
+      "key": "label_pending_actions",
+      "value": "बचे हुए एक्शन"
+    },
+    {
+      "key": "label_add_exp_title",
+      "value": "कार्य अनुभव डालें"
+    },
+    {
+      "key": "label_add_exp_info",
+      "value": "अपनी वर्तमान और पिछली नौकरियों के विवरण डालें"
+    },
+    {
+      "key": "label_add_edu_title",
+      "value": "शिक्षा डालें"
+    },
+    {
+      "key": "label_add_edu_info",
+      "value": "अपनी उच्चतम योग्यता डालें"
+    },
+    {
+      "key": "label_add_skill_title",
+      "value": "हुनर डालें"
+    },
+    {
+      "key": "label_add_skill_info",
+      "value": "अपने शीर्ष हुनर को डालें"
+    },
+    {
+      "key": "label_add_job_pref_title",
+      "value": "नौकरी की प्राथमिकता डालें"
+    },
+    {
+      "key": "label_add_job_pref_info",
+      "value": "अपनी शीर्ष नौकरी प्राथमिकता डालें"
+    },
+    {
+      "key": "label_loader_updating",
+      "value": "अपलोड हो रहा है"
+    }
+  ],
+  "job_card_candidate": [
+    {
+      "key": "label_monthly_salary",
+      "value": "मासिक वेतन"
+    },
+    {
+      "key": "label_exp",
+      "value": "अनुभव"
+    },
+    {
+      "key": "label_employment",
+      "value": "रोज़गार"
+    },
+    {
+      "key": "label_job_category",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "label_skills",
+      "value": "हुनर"
+    },
+    {
+      "key": "label_applicants",
+      "value": "आवेदक"
+    },
+    {
+      "key": "label_share",
+      "value": "शेयर करें"
+    },
+    {
+      "key": "label_contact_now",
+      "value": "अभी संपर्क करें"
+    },
+    {
+      "key": "label_yearly_salary",
+      "value": "वार्षिक वेतन"
+    },
+    {
+      "key": "label_early_applicant",
+      "value": "एक प्रारंभिक आवेदक बनें"
+    },
+    {
+      "key": "label_chat",
+      "value": "चैट करें"
+    },
+    {
+      "key": "label_call_now",
+      "value": "कॉल करें"
+    },
+    {
+      "key": "label_views_count",
+      "value": "%1$s व्यूज"
+    },
+    {
+      "key": "label_applicants_count",
+      "value": "%1$s आवेदक"
+    }
+  ],
+  "module_ats_fragment": [
+    {
+      "key": "tooltip_job_selector",
+      "value": "नौकरी चुनें"
+    },
+    {
+      "key": "rec_application_removed_contacted",
+      "value": "हायर / रिजेक्ट किये हुए सेक्शन में ले जाया गया"
+    },
+    {
+      "key": "rec_application_removed_decided",
+      "value": "ऍप्लिकेशन्स में ले जाया गया"
+    },
+    {
+      "key": "cand_application_removed_contacted",
+      "value": "इंटरव्यूज में ले जाया गया"
+    },
+    {
+      "key": "cand_application_removed_decided",
+      "value": "ऍप्लिकेशन्स में ले जाया गया"
+    },
+    {
+      "key": "no_job_applications",
+      "value": "कोई आवेदन नहीं मिले"
+    },
+    {
+      "key": "no_posted_jobs",
+      "value": "आपके पास कोई एक्टिव नौकरी नहीं है"
+    }
+  ],
+  "candidate_learn": [
+    {
+      "key": "label_view_all",
+      "value": "<![CDATA[सारे देखें >]]>"
+    },
+    {
+      "key": "message_best_job_hunting",
+      "value": "सर्वोत्तम नौकरी खोजने / नियुक्ति से सम्बंधित और पर्सनालिटी टिप्स"
+    },
+    {
+      "key": "title_learn",
+      "value": "सीखें"
+    },
+    {
+      "key": "title_career_tv",
+      "value": "करियर टीवी"
+    },
+    {
+      "key": "label_hi_name",
+      "value": "नमस्ते, %1$s।"
+    },
+    {
+      "key": "label_learn_question",
+      "value": "आज आप क्या सीखना चाहेंगे?"
+    },
+    {
+      "key": "label_challenge_of_the_week",
+      "value": "सप्ताह की चुनौती"
+    },
+    {
+      "key": "label_see_all",
+      "value": "सारे देखें"
+    },
+    {
+      "key": "error_no_topic_found",
+      "value": "विषय लोड करने में असमर्थ!"
+    },
+    {
+      "key": "label_course_count",
+      "value": "%1$d पाठ्यक्रम"
+    },
+    {
+      "key": "label_view_count",
+      "value": "%1$d व्यूज"
+    },
+    {
+      "key": "label_like_count",
+      "value": "%1$d लाइक्स"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "कृपया प्रतीक्षा करे।  हम आपका पसंदीदा विषय शेयर कर रहे है…"
+    }
+  ],
+  "topic_detail": [
+    {
+      "key": "label_likes",
+      "value": "लाइक्स"
+    },
+    {
+      "key": "label_views",
+      "value": "व्यूज"
+    },
+    {
+      "key": "label_shares",
+      "value": "शेयर्स"
+    },
+    {
+      "key": "label_video_blog_count",
+      "value": "%1$d वीडियो और ब्लॉग"
+    },
+    {
+      "key": "label_new",
+      "value": "नए"
+    },
+    {
+      "key": "error_no_blog_found",
+      "value": "ब्लॉग लोड करने में असमर्थ!"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "कृपया प्रतीक्षा करे।  हम आपका पसंदीदा विषय शेयर कर रहे है…"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "कृपया प्रतीक्षा करे। हम आपका पसंदीदा ब्लॉग शेयर कर रहे हैं…"
+    }
+  ],
+  "video_blog_detail": [
+    {
+      "key": "label_like",
+      "value": "लाइक करें"
+    },
+    {
+      "key": "label_unlike",
+      "value": "%1$d लाइक्स"
+    },
+    {
+      "key": "label_share",
+      "value": "शेयर"
+    },
+    {
+      "key": "label_related_course",
+      "value": "संबंधित पाठ्यक्रम"
+    },
+    {
+      "key": "error_youtube_player",
+      "value": "YouTubePlayer को शुरू करने में दिक्कत आयी। (%1$s)"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "कृपया प्रतीक्षा करे। हम आपका पसंदीदा ब्लॉग शेयर कर रहे हैं…"
+    }
+  ],
+  "cand_profile_enhancement": [
+    {
+      "key": "profile_update_needed",
+      "value": "प्रोफाइल अपडेट की जरूरत है"
+    },
+    {
+      "key": "label_requried_relevant_exp",
+      "value": "इस नौकरी के लिए %1$s में अनुकूल अनुभव होने की आवश्यकता है।"
+    },
+    {
+      "key": "label_qualification_required",
+      "value": "इस नौकरी के लिए %1$s की न्यूनतम शिक्षा आवश्यक है"
+    },
+    {
+      "key": "label_industry_pref_missing",
+      "value": "%2$s उद्योग में %1$s आपकी नौकरी की प्रेफरेंस में नहीं है"
+    },
+    {
+      "key": "label_specialized_in",
+      "value": "%1$s में विशेषज्ञता"
+    },
+    {
+      "key": "label_in_category",
+      "value": "%1$s उद्योग में"
+    },
+    {
+      "key": "label_select_5_skills",
+      "value": "कृपया कम से कम 5 हुनर का चयन करें"
+    },
+    {
+      "key": "label_update_pref",
+      "value": "यदि आप %1$s उद्योग में नौकरी प्रेफर करते हैं, तो आप इसे अपनी प्रोफ़ाइल में डाल सकते हैं"
+    },
+    {
+      "key": "label_back_warning",
+      "value": "क्या आप वाकई अपनी प्रोफ़ाइल अपडेट नहीं करना चाहते हैं?"
+    },
+    {
+      "key": "label_summary_back_warning",
+      "value": "क्या आप वाकई नियोक्ता से संपर्क करने का प्रयास नहीं करना चाहते हैं?"
+    }
+  ],
+  "edit_job_posting": [
+    {
+      "key": "label_job_title",
+      "value": "नौकरी का नाम"
+    },
+    {
+      "key": "text_industry",
+      "value": "नौकरी श्रेणी"
+    },
+    {
+      "key": "text_location",
+      "value": "नौकरी की लोकेशन"
+    },
+    {
+      "key": "check_box_hint_position_type",
+      "value": "रोजगार के प्रकार"
+    },
+    {
+      "key": "label_skills_required",
+      "value": "आवश्यक योग्यता"
+    },
+    {
+      "key": "label_core_skills",
+      "value": "मुख्य योग्यता"
+    },
+    {
+      "key": "label_secondary_skills",
+      "value": "गौण योग्यता"
+    },
+    {
+      "key": "sub_title_minimum_education_required",
+      "value": "न्यूनतम आवश्यक शिक्षा"
+    },
+    {
+      "key": "sub_title_work_exp_required",
+      "value": "आवश्यक कार्य अनुभव"
+    },
+    {
+      "key": "label_gender",
+      "value": "लिंग"
+    },
+    {
+      "key": "hint_salary",
+      "value": "वेतन"
+    },
+    {
+      "key": "hint_min_salary",
+      "value": "न्यूनतम वेतन"
+    },
+    {
+      "key": "hint_max_salary",
+      "value": "अधिकतम वेतन"
+    },
+    {
+      "key": "hint_salary_type",
+      "value": "वेतन प्रकार"
+    },
+    {
+      "key": "label_add_salary_range",
+      "value": "वेतन रेंज डालें"
+    },
+    {
+      "key": "title_add_job_description",
+      "value": "नौकरी का विवरण"
+    },
+    {
+      "key": "label_basic_info",
+      "value": "मुख्य जानकारी"
+    },
+    {
+      "key": "label_this_section_not_editable",
+      "value": "यह खंड संपादन योग्य नहीं है।"
+    },
+    {
+      "key": "label_job_requirements",
+      "value": "नौकरी की आवश्यकताएं"
+    },
+    {
+      "key": "label_add_job_summary_optional",
+      "value": "नौकरी का संक्षिप्त विवरण जोड़ें (वैकल्पिक)"
+    },
+    {
+      "key": "label_perks_benefits",
+      "value": "भत्ते और लाभ"
+    },
+    {
+      "key": "title_languages_required",
+      "value": "आवश्यक भाषाएं"
+    },
+    {
+      "key": "hint_shifts",
+      "value": "काम करने का समय"
+    },
+    {
+      "key": "hint_days",
+      "value": "काम करने के दिन"
+    },
+    {
+      "key": "label_edit_job",
+      "value": "नौकरी एडिट करें"
+    },
+    {
+      "key": "label_save",
+      "value": "सेव करें"
+    },
+    {
+      "key": "label_remove_salary_range",
+      "value": "वेतन रेंज निकालें"
+    },
+    {
+      "key": "error_min_salary_cant_exceed",
+      "value": "न्यूनतम वेतन अधिकतम वेतन से अधिक नहीं हो सकता है!"
+    },
+    {
+      "key": "error_enter_salary",
+      "value": "वेतन दर्ज करें"
+    },
+    {
+      "key": "error_min_salary",
+      "value": "न्यूनतम वेतन दर्ज करें"
+    },
+    {
+      "key": "error_enter_max_salary",
+      "value": "अधिकतम वेतन दर्ज करें"
+    },
+    {
+      "key": "error_enter_salary_type",
+      "value": "वेतन प्रकार दर्ज करें"
+    },
+    {
+      "key": "error_select_5_skills",
+      "value": "कृपया आगे बढ़ने के लिए कम से कम 5 हुनर का चयन करें!"
+    },
+    {
+      "key": "label_looking_for_freshers",
+      "value": "मैं फ्रेशर्स की तलाश में हूं"
+    },
+    {
+      "key": "label_job_details",
+      "value": "नौकरी विवरण"
+    },
+    {
+      "key": "hint_job_description",
+      "value": "अपनी नौकरी का विवरण यहाँ लिखें"
+    },
+    {
+      "key": "error_enter_job_description",
+      "value": "नौकरी का विवरण दर्ज करें"
+    },
+    {
+      "key": "error_enter_job_requirement",
+      "value": "नौकरी की आवश्यकताएं दर्ज करें"
+    }
+  ],
+  "verify_email": [
+    {
+      "key": "title_enter_otp",
+      "value": "OTP दर्ज करें"
+    },
+    {
+      "key": "label_otp_sent_to",
+      "value": "OTP %1$s पे भेजा गया"
+    },
+    {
+      "key": "label_invalid_otp",
+      "value": "अवैध OTP"
+    },
+    {
+      "key": "label_resend_otp",
+      "value": "OTP दोबारा भेजें"
+    },
+    {
+      "key": "label_email_verified_success",
+      "value": "Email ID सफलतापूर्वक वेरीफाई हो गयी"
+    },
+    {
+      "key": "label_email_verified_message",
+      "value": "बधाई हो, आप अब Workex परिवार के वेरिफाइड नियोक्ता हैं!"
+    },
+    {
+      "key": "error_enter_email",
+      "value": "कृपया अपना इमेल दर्ज करें"
+    },
+    {
+      "key": "error_enter_valid_email",
+      "value": "कृपया वैध इमेल डालें"
+    },
+    {
+      "key": "message_auth_verification",
+      "value": "OTP वेरीफाई कर रहे…"
+    },
+    {
+      "key": "label_verified",
+      "value": "सत्यापित"
+    }
+  ],
+  "profile_loading": [
+    {
+      "key": "label_loading_profile",
+      "value": "%1$s, Loading your profile…"
+    },
+    {
+      "key": "label_business_owner",
+      "value": "Business Account"
+    },
+    {
+      "key": "label_business_manager",
+      "value": "Manager Account"
+    },
+    {
+      "key": "label_business_staff",
+      "value": "Staff Account"
+    },
+    {
+      "key": "label_candidate_account",
+      "value": "Candidate Account"
+    },
+    {
+      "key": "error_no_other_profile",
+      "value": "No other profile found!"
+    },
+    {
+      "key": "label_business_owner_desc",
+      "value": "Post jobs for your business and manage attendance/payroll/teams of your business' staff"
+    },
+    {
+      "key": "label_business_manager_desc",
+      "value": "Manage attendance, leaves and payroll for staff reporting to you."
+    },
+    {
+      "key": "label_business_staff_desc",
+      "value": "Clock-in/clock-out, view real time salary, apply for leaves and get payslips."
+    },
+    {
+      "key": "label_candidate_account_desc",
+      "value": "To find jobs"
+    }
+  ],
+  "array_list": [
+    {
+      "key": "array_menu_recruiter",
+      "value": "होम|कैंडिडेट|नौकरी पोस्ट करें|प्लान|अकाउंट"
+    },
+    {
+      "key": "array_menu_employer",
+      "value": "होम|फीड|स्टाफ|नियुक्ति|प्लान्स"
+    },
+    {
+      "key": "array_menu_staff",
+      "value": "होम|अटेंडेंस|पेमेंट|चैट|फीड्स"
+    },
+    {
+      "key": "array_menu_candidate",
+      "value": "नौकरियां|इंटरव्यू|करियर टीवी|प्रोफ़ाइल"
+    },
+    {
+      "key": "array_review_sortlist",
+      "value": "सहायकता|रेटिंग|सबसे हाल का"
+    },
+    {
+      "key": "array_languages",
+      "value": "English|Hindi|Bengali|Gujarati|Kannada|Malayalam|Marathi|Tamil|Telugu"
+    }
+  ]
+}

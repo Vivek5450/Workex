@@ -1,0 +1,5224 @@
+{
+  "candidate_detail": [
+    {
+      "key": "label_candidate_profile",
+      "value": "Candidate Profile"
+    },
+    {
+      "key": "label_last_seen",
+      "value": "Last seen %1$s"
+    },
+    {
+      "key": "label_see_more",
+      "value": "See more"
+    },
+    {
+      "key": "label_see_less",
+      "value": "See less"
+    },
+    {
+      "key": "label_highted_text",
+      "value": "* Relevant candidate details are highlighted in green"
+    },
+    {
+      "key": "label_matched",
+      "value": "MATCH"
+    },
+    {
+      "key": "label_verified",
+      "value": "VERIFIED"
+    },
+    {
+      "key": "label_salary_details",
+      "value": "Salary Details"
+    },
+    {
+      "key": "label_current_salary",
+      "value": "Current Salary"
+    }
+  ],
+  "common_data": [
+    {
+      "key": "label_contact_again",
+      "value": "Contact again"
+    },
+    {
+      "key": "label_loading_pref",
+      "value": "Loading your job preference"
+    },
+    {
+      "key": "label_pref",
+      "value": "Job Preference"
+    },
+    {
+      "key": "label_pref_added_successfully",
+      "value": "Job preference added successfully"
+    },
+    {
+      "key": "label_failed_loading_pref_retry",
+      "value": "Failed to load your job preference. Tap to retry"
+    },
+    {
+      "key": "label_highest_education",
+      "value": "Highest Education"
+    },
+    {
+      "key": "label_edu_updated",
+      "value": "Education updated successfully"
+    },
+    {
+      "key": "label_select_highest_qualification",
+      "value": "Please select your highest qualification"
+    },
+    {
+      "key": "label_now",
+      "value": "Now"
+    },
+    {
+      "key": "label_exp_added_successfully",
+      "value": "Experience added successfully"
+    },
+    {
+      "key": "label_field_mandatory",
+      "value": "This field is mandatory"
+    },
+    {
+      "key": "label_current_job",
+      "value": "I currently work here"
+    },
+    {
+      "key": "label_joining_date",
+      "value": "Joining Date"
+    },
+    {
+      "key": "label_company_name",
+      "value": "Company Name"
+    },
+    {
+      "key": "label_skills_loading_failed_retry",
+      "value": "Failed to load skills. Tap to retry"
+    },
+    {
+      "key": "label_skills_select_role_first",
+      "value": "Skills will appear after you select a role"
+    },
+    {
+      "key": "label_your_skills",
+      "value": "Your Skills"
+    },
+    {
+      "key": "label_role",
+      "value": "Role"
+    },
+    {
+      "key": "label_details_added_successfully",
+      "value": "Details Added Successfully"
+    },
+    {
+      "key": "label_add_highest_edu",
+      "value": "Add Highest Education"
+    },
+    {
+      "key": "label_add_experience",
+      "value": "Add Experience"
+    },
+    {
+      "key": "label_step_counter",
+      "value": "Step %1$s of %2$s"
+    },
+    {
+      "key": "label_add_to_preference",
+      "value": "Add to Preference"
+    },
+    {
+      "key": "label_skip",
+      "value": "Skip"
+    },
+    {
+      "key": "label_file_upload_successful",
+      "value": "File uploaded successfully! Kindly click Save Button to set your new Profile Picture."
+    },
+    {
+      "key": "label_file_upload_loader_msg",
+      "value": "Uploading File..Please wait!"
+    },
+    {
+      "key": "label_file_upload_failed",
+      "value": "File upload failed! Please try again."
+    },
+    {
+      "key": "error_name_invalid1",
+      "value": "Name cannot be Empty!"
+    },
+    {
+      "key": "error_name_invalid2",
+      "value": "Name cannot contain numbers and special characters!"
+    },
+    {
+      "key": "error_name_invalid3",
+      "value": "Name cannot contain numbers!"
+    },
+    {
+      "key": "error_name_invalid4",
+      "value": "Name cannot contain special characters!"
+    },
+    {
+      "key": "error_name_invalid5",
+      "value": "Name cannot contain less than 3 characters!"
+    },
+    {
+      "key": "error_unable_to_open_camera",
+      "value": "Could not open Camera!"
+    },
+    {
+      "key": "error_provide_sufficient_permission",
+      "value": "Kindly provide sufficient  permissions!"
+    },
+    {
+      "key": "label_save",
+      "value": "Save"
+    },
+    {
+      "key": "label_loader_updating_profile",
+      "value": "Updating your profile"
+    },
+    {
+      "key": "label_profile_update_title",
+      "value": "Changes saved!"
+    },
+    {
+      "key": "label_profile_update_message",
+      "value": "Your profile has been successfully updated with the latest changes."
+    },
+    {
+      "key": "label_ok",
+      "value": "OK"
+    },
+    {
+      "key": "label_select_options",
+      "value": "Select options"
+    },
+    {
+      "key": "label_tell_us_why",
+      "value": "Tell us why"
+    },
+    {
+      "key": "button_done",
+      "value": "Done"
+    },
+    {
+      "key": "label_add_benefits",
+      "value": "+ Add Benefits"
+    },
+    {
+      "key": "label_help",
+      "value": "Help"
+    },
+    {
+      "key": "button_clear_all",
+      "value": "Clear All"
+    },
+    {
+      "key": "label_sort_colon",
+      "value": "Sort: "
+    },
+    {
+      "key": "label_best_match",
+      "value": "Best Match"
+    },
+    {
+      "key": "label_chat",
+      "value": "Chat"
+    },
+    {
+      "key": "label_view_less",
+      "value": "View Less"
+    },
+    {
+      "key": "label_view_more",
+      "value": "View More"
+    },
+    {
+      "key": "label_updating_review_helpful",
+      "value": "Updating the review as Helpful !"
+    },
+    {
+      "key": "label_updating_review_not_helpful",
+      "value": "Updating the review as Not Helpful !"
+    },
+    {
+      "key": "label_updating_ur_helpful_status",
+      "value": "Updating your helpful status !"
+    },
+    {
+      "key": "error_unable_to_sort_reviews",
+      "value": "Unable to sort reviews!"
+    },
+    {
+      "key": "label_sorting_reviews",
+      "value": "Sorting the reviews ..."
+    },
+    {
+      "key": "label_review_sort1",
+      "value": "Helpfulness"
+    },
+    {
+      "key": "label_review_sort3",
+      "value": "Most recent"
+    },
+    {
+      "key": "label_clear",
+      "value": "Clear"
+    },
+    {
+      "key": "label_all_reviews",
+      "value": "All Reviews"
+    },
+    {
+      "key": "label_all_jobs",
+      "value": "All Jobs"
+    },
+    {
+      "key": "label_all_recruiters",
+      "value": "All Recruiters"
+    },
+    {
+      "key": "label_unable_to_get_jobs",
+      "value": "Unable to get Jobs!"
+    },
+    {
+      "key": "label_reviews",
+      "value": "Reviews"
+    },
+    {
+      "key": "label_loader_fetching_jobs",
+      "value": "Fetching jobs ... Please wait !"
+    },
+    {
+      "key": "label_loader_fetching_reviews",
+      "value": "Fetching reviews ... Please wait !"
+    },
+    {
+      "key": "label_loader_fetching_recruiters",
+      "value": "Fetching recruiters ... Please wait !"
+    },
+    {
+      "key": "label_start_date",
+      "value": "Start Date"
+    },
+    {
+      "key": "error_enter_start_date",
+      "value": "Enter Start Date"
+    },
+    {
+      "key": "label_end_date",
+      "value": "End Date"
+    },
+    {
+      "key": "error_enter_end_date",
+      "value": "Enter End Date"
+    },
+    {
+      "key": "error_enter_start_date_first",
+      "value": "Please enter Start date first"
+    },
+    {
+      "key": "error_enter_start_date_exceeded",
+      "value": "Start date cannot exceed End date"
+    },
+    {
+      "key": "error_unlock_failed_try",
+      "value": "Could not unlock, Please try again"
+    },
+    {
+      "key": "error_low_no_credit",
+      "value": "LOW or NO credits 😐"
+    },
+    {
+      "key": "message_low_no_credit",
+      "value": "There are not enough credits in your wallet to contact this candidate. Please buy/upgrade to a new plan to take this action"
+    },
+    {
+      "key": "label_explore_plans",
+      "value": "Explore More Plans"
+    },
+    {
+      "key": "error_pending_review",
+      "value": "A little more time, please?"
+    },
+    {
+      "key": "message_pending_review",
+      "value": "You can contact this candidate once your job is live on the platform. Kindly wait until we notify you for the same."
+    },
+    {
+      "key": "label_view_job",
+      "value": "View Job"
+    },
+    {
+      "key": "message_action_incomplete",
+      "value": "Could not unlock! Please make sure your job is live and you have enough credits in your account"
+    },
+    {
+      "key": "message_loading",
+      "value": "Loading"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "Loading, please wait…"
+    },
+    {
+      "key": "button_apply",
+      "value": "Apply"
+    },
+    {
+      "key": "label_resume",
+      "value": "Resume"
+    },
+    {
+      "key": "error_failed_try_again",
+      "value": "Failed, please try again"
+    },
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "error_storage_permission_denied",
+      "value": "Storage Permission denied"
+    },
+    {
+      "key": "label_candidate",
+      "value": "Candidate"
+    },
+    {
+      "key": "label_recruiter",
+      "value": "Recruiter"
+    },
+    {
+      "key": "label_filter",
+      "value": "Filter"
+    },
+    {
+      "key": "label_select_language",
+      "value": "Select Languages"
+    },
+    {
+      "key": "label_choose_language",
+      "value": "Choose Your Language"
+    },
+    {
+      "key": "label_change_language_default",
+      "value": "Change Language"
+    },
+    {
+      "key": "label_change_language",
+      "value": "Change Language"
+    },
+    {
+      "key": "label_language_local",
+      "value": "<![CDATA[Language<br />(%1$s)]]>"
+    },
+    {
+      "key": "label_under_line_language",
+      "value": "<![CDATA[<u>%1$s ></u>]]>"
+    },
+    {
+      "key": "label_select_benefits_title",
+      "value": "Select Benefits Offered"
+    },
+    {
+      "key": "label_currently_working",
+      "value": "I currently work in this role"
+    },
+    {
+      "key": "label_unable_to_do_action",
+      "value": "Unable to perform action!"
+    },
+    {
+      "key": "label_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "label_no",
+      "value": "No"
+    },
+    {
+      "key": "label_report_company",
+      "value": "Report Company"
+    },
+    {
+      "key": "label_submit",
+      "value": "Submit"
+    },
+    {
+      "key": "label_describe_issue",
+      "value": "Describe your issue in details"
+    },
+    {
+      "key": "label_company_report_success",
+      "value": "Company Report Success !"
+    },
+    {
+      "key": "label_company_report_success_info",
+      "value": "The company has been reported successfully !"
+    },
+    {
+      "key": "label_loader_reporting_company",
+      "value": "Reporting about the company !"
+    },
+    {
+      "key": "label_select_reason",
+      "value": "Select Reason"
+    },
+    {
+      "key": "label_pls_select_reason",
+      "value": "Please select reason for Report"
+    },
+    {
+      "key": "label_select_issue",
+      "value": "Select an issue"
+    },
+    {
+      "key": "label_not_available",
+      "value": "-NA-"
+    },
+    {
+      "key": "label_location",
+      "value": "Location"
+    },
+    {
+      "key": "label_experience",
+      "value": "Experience"
+    },
+    {
+      "key": "label_qualification",
+      "value": "Qualification"
+    },
+    {
+      "key": "label_expected_salary",
+      "value": "Expected Salary"
+    },
+    {
+      "key": "label_about",
+      "value": "About"
+    },
+    {
+      "key": "keyskills",
+      "value": "Key Skills"
+    },
+    {
+      "key": "label_work_experience",
+      "value": "Work Experience"
+    },
+    {
+      "key": "label_education",
+      "value": "Education"
+    },
+    {
+      "key": "label_achievements",
+      "value": "Achievements"
+    },
+    {
+      "key": "label_certificate",
+      "value": "Certificates"
+    },
+    {
+      "key": "label_job_preference",
+      "value": "Job Preferences"
+    },
+    {
+      "key": "label_languages",
+      "value": "Languages"
+    },
+    {
+      "key": "label_personal_info",
+      "value": "Personal Info"
+    },
+    {
+      "key": "button_unlock_chat",
+      "value": "Unlock to Chat"
+    },
+    {
+      "key": "button_contact_now",
+      "value": "CONTACT NOW"
+    },
+    {
+      "key": "label_gender",
+      "value": "Gender"
+    },
+    {
+      "key": "label_hyphen_hyphen",
+      "value": "--"
+    },
+    {
+      "key": "label_dob",
+      "value": "Date of birth"
+    },
+    {
+      "key": "error_unlock_failed",
+      "value": "Unlock Failed!"
+    },
+    {
+      "key": "label_first_post_job",
+      "value": "But first, post a job 😇"
+    },
+    {
+      "key": "info_first_post_job_message",
+      "value": "You need to first post a job in order to view this candidate profile. Post a job now and check back to get in touch with them"
+    },
+    {
+      "key": "button_post_job_now",
+      "value": "Post a job now"
+    },
+    {
+      "key": "message_sharing",
+      "value": "Sharing…"
+    },
+    {
+      "key": "message_please_wait",
+      "value": "Please wait…"
+    },
+    {
+      "key": "message_unlocking",
+      "value": "Unlocking…"
+    },
+    {
+      "key": "label_call_could_not_initiated",
+      "value": "Call could not be initiated"
+    },
+    {
+      "key": "error_invalid_application_time",
+      "value": "You cannot be connected to the recruiter at the moment. Please try calling them between 9AM - 9PM."
+    },
+    {
+      "key": "error_call_failed",
+      "value": "Call failed! Please try again"
+    },
+    {
+      "key": "message_unlocking_wait",
+      "value": "Unlocking Please wait!"
+    },
+    {
+      "key": "share_other_profile_base_text",
+      "value": "Hey, check out this work profile on the Workex app - India’s favourite job-search and recruitment platform! You also can create your work profile in minutes and share it with others. Download the app and get started - %2$s"
+    },
+    {
+      "key": "message_fetching_jobs",
+      "value": "Fetching Jobs, Please wait…"
+    },
+    {
+      "key": "job_salary",
+      "value": "%1$s - %2$s"
+    },
+    {
+      "key": "error_some_occurred",
+      "value": "Some error occurred. Please try again."
+    },
+    {
+      "key": "label_other",
+      "value": "Other"
+    },
+    {
+      "key": "label_sort",
+      "value": "Sort"
+    },
+    {
+      "key": "error_enter_company_name",
+      "value": "Please enter your company name"
+    },
+    {
+      "key": "label_filter_sort",
+      "value": "Sort/Filter"
+    },
+    {
+      "key": "error_enter_location",
+      "value": "Please enter your location"
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "Please check the internet connectivity!"
+    },
+    {
+      "key": "message_success_unlocked",
+      "value": "Now you can receive messages/get in touch with this candidate anytime you want! Keep going!"
+    },
+    {
+      "key": "label_rating",
+      "value": "Rating"
+    },
+    {
+      "key": "label_edit",
+      "value": "Edit"
+    },
+    {
+      "key": "label_next",
+      "value": "Next"
+    },
+    {
+      "key": "label_monthly_salary",
+      "value": "Monthly Salary"
+    },
+    {
+      "key": "title_add_job_details",
+      "value": "Tell us whom do you want to hire?"
+    },
+    {
+      "key": "label_job_location",
+      "value": "Job Location"
+    },
+    {
+      "key": "error_enter_job_location",
+      "value": "Enter Job Location"
+    },
+    {
+      "key": "label_additional_header",
+      "value": "A little more to attract the best"
+    },
+    {
+      "key": "label_okay_got_it",
+      "value": "OKAY, GOT IT"
+    },
+    {
+      "key": "error_no_recommended_candidate",
+      "value": "No Recommended Candidates Found"
+    },
+    {
+      "key": "message_pending_application",
+      "value": "You can contact this recruiter once he shortlists your application. Or, kindly wait till they get back to you."
+    },
+    {
+      "key": "hint_search_by_industry",
+      "value": "Search Jobs by industry, location role or skills"
+    },
+    {
+      "key": "error_could_not_apply_job",
+      "value": "Could not apply for the Job!"
+    },
+    {
+      "key": "error_could_not_make_call",
+      "value": "Could not make a call!"
+    },
+    {
+      "key": "label_perks_benefits",
+      "value": "Perks & Benefits"
+    },
+    {
+      "key": "label_application_sent",
+      "value": "Application Sent 👍"
+    },
+    {
+      "key": "error_no_jobs_found",
+      "value": "No Jobs Found"
+    },
+    {
+      "key": "label_dismiss",
+      "value": "Dismiss"
+    },
+    {
+      "key": "share_job_base_text",
+      "value": "Hey, check out this job opening on the Workex app - India’s favourite job and career platform! Also, apply for any job of your choice in your preferred location! Download the app now to start applying - %2$s"
+    },
+    {
+      "key": "label_continue_applying",
+      "value": "Continue Applying"
+    },
+    {
+      "key": "label_call_failed",
+      "value": "Call Failed"
+    },
+    {
+      "key": "message_invalid_call_time",
+      "value": "Calling only allowed from 8 am to 9 pm"
+    },
+    {
+      "key": "message_recruiter_call_off",
+      "value": "Recruiter has turned off calling! Please send a message."
+    },
+    {
+      "key": "label_my_jobs",
+      "value": "My Jobs"
+    },
+    {
+      "key": "label_changes_unsaved_title",
+      "value": "Changes Unsaved !"
+    },
+    {
+      "key": "label_changes_unsaved_info",
+      "value": "All your changes will be lost if you continue. Are you sure you want to cancel?"
+    },
+    {
+      "key": "label_add_more_skills",
+      "value": "Add more skills"
+    },
+    {
+      "key": "label_see_all_skills",
+      "value": "See all skills"
+    },
+    {
+      "key": "label_hide_skills",
+      "value": "Hide skills"
+    },
+    {
+      "key": "label_skills",
+      "value": "Skills"
+    },
+    {
+      "key": "label_skills_required",
+      "value": "Skills Required"
+    },
+    {
+      "key": "label_edit_job",
+      "value": "Edit Job"
+    },
+    {
+      "key": "label_changes_saved",
+      "value": "Changes saved!"
+    },
+    {
+      "key": "label_job_updated_info",
+      "value": "Your Job has been successfully updated with the latest changes."
+    },
+    {
+      "key": "error_enter_industry",
+      "value": "Enter Job Industry"
+    },
+    {
+      "key": "label_currently_hiring_for",
+      "value": "Currently hiring for"
+    },
+    {
+      "key": "label_check_back",
+      "value": "Check back after a few days !"
+    },
+    {
+      "key": "label_no_posted_jobs",
+      "value": "This Recruiter has not posted any job yet !"
+    },
+    {
+      "key": "label_signout",
+      "value": "Signout"
+    },
+    {
+      "key": "message_signout",
+      "value": "Are you sure you want to log out?"
+    },
+    {
+      "key": "hint_email",
+      "value": "Email"
+    },
+    {
+      "key": "hint_text_total_work_experience",
+      "value": "Total Work Experience"
+    },
+    {
+      "key": "label_male",
+      "value": "Male"
+    },
+    {
+      "key": "label_female",
+      "value": "Female"
+    },
+    {
+      "key": "label_fresher",
+      "value": "Fresher"
+    },
+    {
+      "key": "label_experienced",
+      "value": "Experienced"
+    },
+    {
+      "key": "label_status",
+      "value": "Status"
+    },
+    {
+      "key": "title_expected_salary_in_rs",
+      "value": "Select Expected Salary (in Rs)"
+    },
+    {
+      "key": "title_current_salary_in_rs",
+      "value": "Select Current Salary (in Rs)"
+    },
+    {
+      "key": "title_experience_in_years",
+      "value": "Select Experience in Years"
+    },
+    {
+      "key": "label_comma_separator",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "key": "label_describe_issue",
+      "value": "Please describe your issue"
+    },
+    {
+      "key": "loader_reporting_job",
+      "value": "Reporting Job..."
+    },
+    {
+      "key": "label_report_sent",
+      "value": "Report Sent!"
+    },
+    {
+      "key": "label_report_job_failed",
+      "value": "Report Job Failed!"
+    },
+    {
+      "key": "label_profile_act_30_days",
+      "value": "Recruiters have viewed your profile in the last 30 days."
+    },
+    {
+      "key": "label_profile_act_90_days",
+      "value": "Recruiters have shown interest in your profile in the last 90 days"
+    },
+    {
+      "key": "label_profile_views",
+      "value": "Profile Views"
+    },
+    {
+      "key": "label_no_users_found",
+      "value": "No Users Found"
+    },
+    {
+      "key": "label_okay_got_it",
+      "value": "Okay,got it"
+    },
+    {
+      "key": "label_complete",
+      "value": "Complete"
+    },
+    {
+      "key": "label_updated_profile_text",
+      "value": "Updated profile are most likely to be contacted by more employers"
+    },
+    {
+      "key": "label_profile_details_missing",
+      "value": "%1$d profile details are missing >"
+    },
+    {
+      "key": "label_profile_detail_missing",
+      "value": "%1$d profile detail is missing >"
+    },
+    {
+      "key": "label_report_job",
+      "value": "Report Job"
+    },
+    {
+      "key": "label_see_all_benefits",
+      "value": "See all benefits"
+    },
+    {
+      "key": "label_hide_benefits",
+      "value": "Hide benefits"
+    },
+    {
+      "key": "label_click_save_to_update",
+      "value": "Kindly click Save button to update your changes"
+    },
+    {
+      "key": "label_live_jobs",
+      "value": "Live Jobs"
+    },
+    {
+      "key": "label_my_posted_jobs",
+      "value": "My Posted Jobs"
+    },
+    {
+      "key": "label_recommended_candidates",
+      "value": "Recommended Candidates"
+    },
+    {
+      "key": "message_signing_out",
+      "value": "Logging out…"
+    },
+    {
+      "key": "error_could_not_signout",
+      "value": "Could not log out!"
+    },
+    {
+      "key": "label_search_result",
+      "value": "%1$d Results"
+    },
+    {
+      "key": "label_my_account",
+      "value": "My Account"
+    },
+    {
+      "key": "label_select_job_type",
+      "value": "Select Employment Type"
+    },
+    {
+      "key": "label_delete_experience",
+      "value": "Delete Experience"
+    },
+    {
+      "key": "label_delete_exp_info",
+      "value": "Do you sure want to delete this Experience ?"
+    },
+    {
+      "key": "error_no_jobs_matching",
+      "value": "No jobs matching this criteria"
+    },
+    {
+      "key": "label_oops",
+      "value": "Oops! 😐"
+    },
+    {
+      "key": "info_unable_to_take_job_live",
+      "value": "You cannot take this job live with the current purchased plan. Please either close/pause any of your previous ‘Active’ jobs or buy a new plan to activate this job."
+    },
+    {
+      "key": "label_buy_a_new_plan",
+      "value": "Buy a new plan"
+    },
+    {
+      "key": "message_relevant_candidates",
+      "value": "Showing you relevant candidates for this job"
+    },
+    {
+      "key": "message_job_under_review",
+      "value": "This job is under review"
+    },
+    {
+      "key": "error_no_unlocked_candidates",
+      "value": "No Unlocked Candidates"
+    },
+    {
+      "key": "message_sharing_job",
+      "value": "Sharing Job…"
+    },
+    {
+      "key": "message_call_again",
+      "value": "We will remind you to call again next at 9AM."
+    },
+    {
+      "key": "message_hire",
+      "value": "Candidate hired"
+    },
+    {
+      "key": "message_reject",
+      "value": "Application rejected"
+    },
+    {
+      "key": "message_request_interview",
+      "value": "Interview requested"
+    },
+    {
+      "key": "message_reject_offer",
+      "value": "Job offer rejected"
+    },
+    {
+      "key": "message_shortlist",
+      "value": "Candidate shortlisted"
+    },
+    {
+      "key": "dialog_title_reject",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "dialog_message_reject",
+      "value": "You will stop receiving any sort of interaction from this candidate if you reject them. However, you can 'Reopen Application' to enable incoming and outgoing communication again. Do you still want to proceed?"
+    },
+    {
+      "key": "dialog_title_reject_offer",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "dialog_message_reject_offer",
+      "value": "You will stop receiving any sort of interaction from this recruiter if you reject their offer. However, you can 'Reopen Application' to enable incoming and outgoing communication again. Do you still want to proceed?"
+    },
+    {
+      "key": "dialog_title_shortlist",
+      "value": "Great! Let's move ahead then."
+    },
+    {
+      "key": "dialog_message_shortlist",
+      "value": "We've notified the candidate that they are shortlisted for the job. Now quickly contact to let them know about their interview time, date and venue details."
+    },
+    {
+      "key": "hint_start_typing",
+      "value": "Start Typing…"
+    },
+    {
+      "key": "label_all_jobs_button",
+      "value": "All Jobs"
+    },
+    {
+      "key": "label_whats_app_not_initiated",
+      "value": "Could not start WhatsApp"
+    },
+    {
+      "key": "label_whatsapp_hr",
+      "value": "WHATSAPP HR"
+    },
+    {
+      "key": "button_whatsapp_now",
+      "value": "WHATSAPP NOW"
+    },
+    {
+      "key": "label_no_internet_title",
+      "value": "OOPS!"
+    },
+    {
+      "key": "label_no_internet_desc",
+      "value": "No internet connection found, Please check your connection."
+    },
+    {
+      "key": "label_server_maintenance_title",
+      "value": "Server is down!"
+    },
+    {
+      "key": "label_server_maintenance_message",
+      "value": "This app is currently down and will back up in a few minutes. Grab a tea / coffee and check back in few minutes."
+    }
+  ],
+  "array_gender": [
+    {
+      "key": "Male",
+      "value": "Male"
+    },
+    {
+      "key": "Female",
+      "value": "Female"
+    },
+    {
+      "key": "Other",
+      "value": "Other"
+    }
+  ],
+  "array_job_gender": [
+    {
+      "key": "Any",
+      "value": "Any"
+    },
+    {
+      "key": "Male",
+      "value": "Male"
+    },
+    {
+      "key": "Female",
+      "value": "Female"
+    }
+  ],
+  "array_qualification": [
+    {
+      "key": "Phd",
+      "value": "Phd"
+    },
+    {
+      "key": "Masters",
+      "value": "Masters"
+    },
+    {
+      "key": "Graduate",
+      "value": "Graduate"
+    },
+    {
+      "key": "Diploma",
+      "value": "Diploma"
+    },
+    {
+      "key": "10+2 Pass",
+      "value": "10+2 Pass"
+    },
+    {
+      "key": "10th Pass",
+      "value": "10th Pass"
+    },
+    {
+      "key": "Below 10th",
+      "value": "Below 10th"
+    },
+    {
+      "key": "Other than mentioned",
+      "value": "Other than mentioned"
+    }
+  ],
+  "array_experience": [
+    {
+      "key": "Fresher",
+      "value": "Fresher"
+    },
+    {
+      "key": "1 Year",
+      "value": "1 Year"
+    },
+    {
+      "key": "2 Years",
+      "value": "2 Years"
+    },
+    {
+      "key": "3 Years",
+      "value": "3 Years"
+    },
+    {
+      "key": "4 Years",
+      "value": "4 Years"
+    },
+    {
+      "key": "5 Years",
+      "value": "5 Years"
+    },
+    {
+      "key": "6 Years",
+      "value": "6 Years"
+    },
+    {
+      "key": "7 Years",
+      "value": "7 Years"
+    },
+    {
+      "key": "7+ Years",
+      "value": "7+ Years"
+    }
+  ],
+  "array_join": [
+    {
+      "key": "Immediately",
+      "value": "Immediately"
+    },
+    {
+      "key": "15 Days",
+      "value": "15 Days"
+    },
+    {
+      "key": "60 Days",
+      "value": "60 Days"
+    }
+  ],
+  "array_recruiter_home_sort": [
+    {
+      "key": "DEFAULT",
+      "value": "Best Match"
+    },
+    {
+      "key": "DISTANCE",
+      "value": "Proximity (Distance)"
+    },
+    {
+      "key": "DATE",
+      "value": "New Candidates"
+    }
+  ],
+  "array_candidate_home_sort": [
+    {
+      "key": "DEFAULT",
+      "value": "Best Match"
+    },
+    {
+      "key": "DATE",
+      "value": "New Jobs"
+    },
+    {
+      "key": "DISTANCE",
+      "value": "Distance"
+    }
+  ],
+  "array_feedback_success_message": [
+    {
+      "key": "rate_1",
+      "value": "We’re extremely disappointed that we didn’t meet your expectations. We’ll surely take action to rectify the issues."
+    },
+    {
+      "key": "rate_2",
+      "value": "We’re sorry we didn’t meet your expectations. We’ll try harder next time."
+    },
+    {
+      "key": "rate_3",
+      "value": "Thanks for letting us know! We’ll do our best to improve further."
+    }
+  ],
+  "array_feedback_playstore_title": [
+    {
+      "key": "title_1",
+      "value": "Glad to hear this from you!"
+    },
+    {
+      "key": "title_2",
+      "value": "Wohoo! We are as amazed as you are!"
+    }
+  ],
+  "array_feedback_playstore_text": [
+    {
+      "key": "message_1",
+      "value": "Want to help us out on Playstore too?"
+    },
+    {
+      "key": "message_2",
+      "value": "मLet’s move on to a Playstore rating then!हिला"
+    }
+  ],
+  "onboarding": [
+    {
+      "key": "label_login",
+      "value": "Login"
+    },
+    {
+      "key": "hint_mobile_number",
+      "value": "Enter mobile number"
+    },
+    {
+      "key": "label_login_title",
+      "value": "Welcome to the World of Work & Workers"
+    },
+    {
+      "key": "label_choose_language",
+      "value": "Choose Your Language"
+    },
+    {
+      "key": "label_change_language_default",
+      "value": "Change Language"
+    },
+    {
+      "key": "label_change_language",
+      "value": "Change Language"
+    },
+    {
+      "key": "label_language_local",
+      "value": "<![CDATA[Language<br />(%1$s)]]>"
+    },
+    {
+      "key": "label_under_line_language",
+      "value": "<![CDATA[<u>%1$s ></u>]]>"
+    },
+    {
+      "key": "label_find_jobs_find_candidates",
+      "value": "<![CDATA[Find <b>Jobs.</b> Find <br/><b>Candidates.</b>]]>"
+    },
+    {
+      "key": "label_fulfil_your_job_search",
+      "value": "<![CDATA[Fulfill your <b>JOB-SEARCH</b> & <b>HIRING needs</b> with Workex!]]>"
+    },
+    {
+      "key": "label_logged_in_as",
+      "value": "Login as %1$s"
+    },
+    {
+      "key": "label_let_get_started",
+      "value": "Let's get you started."
+    },
+    {
+      "key": "label_tell_us_number",
+      "value": "Tell us your phone number"
+    },
+    {
+      "key": "label_plus_91",
+      "value": "+91"
+    },
+    {
+      "key": "label_terms",
+      "value": "By providing your number, you agree to receive all the job notifications and updates via WhatsApp and SMS and also agree to our Terms of Privacy Policy.",
+      "type": "CTA",
+      "style": {
+        "cta_start_index": 128,
+        "cta_end_index": 152,
+        "cta_color": "#2269ff"
+      }
+    },
+    {
+      "key": "label_privacy_policy",
+      "value": "Privacy Policy"
+    },
+    {
+      "key": "label_enter_code",
+      "value": "Enter your verification code"
+    },
+    {
+      "key": "label_sent_to",
+      "value": "Sent to %1$s        ·        "
+    },
+    {
+      "key": "label_timer",
+      "value": "00:%1$s"
+    },
+    {
+      "key": "label_did_not_get_code",
+      "value": "Didn't get a code?"
+    },
+    {
+      "key": "label_candidate_info_title",
+      "value": "We would love to know about you"
+    },
+    {
+      "key": "label_candidate_info_subtext",
+      "value": "Create your profile to find JOBS!"
+    },
+    {
+      "key": "label_add_photo",
+      "value": "Add Photo"
+    },
+    {
+      "key": "label_by_registering",
+      "value": "By registering, you agree to our"
+    },
+    {
+      "key": "label_hi_name",
+      "value": "Hi, %1$s!"
+    },
+    {
+      "key": "label_choose_work_status",
+      "value": "Choose work status"
+    },
+    {
+      "key": "label_your_highest_qualification",
+      "value": "Your highest qualification"
+    },
+    {
+      "key": "label_select_experience",
+      "value": "Select experience(in years)"
+    },
+    {
+      "key": "label_what_kind_job",
+      "value": "What kind of jobs are you looking for?"
+    },
+    {
+      "key": "label_salary_expectations",
+      "value": "Salary Expectations"
+    },
+    {
+      "key": "label_tell_us_work_exp",
+      "value": "Tell us about your latest work experience"
+    },
+    {
+      "key": "label_current_job_onboarding",
+      "value": "This is my current job"
+    },
+    {
+      "key": "label_monthly",
+      "value": "(Monthly)"
+    },
+    {
+      "key": "label_when_join",
+      "value": "How soon can you join if appointed?"
+    },
+    {
+      "key": "label_select_salary",
+      "value": "Select Salary"
+    },
+    {
+      "key": "label_cant_find_company",
+      "value": "Can't find your %1$s? Don't Worry!"
+    },
+    {
+      "key": "label_add_your_company",
+      "value": "+Add your %1$s"
+    },
+    {
+      "key": "label_degree",
+      "value": "Degree"
+    },
+    {
+      "key": "label_company",
+      "value": "Company"
+    },
+    {
+      "key": "label_industry",
+      "value": "Industry"
+    },
+    {
+      "key": "label_role",
+      "value": "Role"
+    },
+    {
+      "key": "label_designation",
+      "value": "Designation"
+    },
+    {
+      "key": "label_institute",
+      "value": "Institute"
+    },
+    {
+      "key": "label_staff",
+      "value": "Staff"
+    },
+    {
+      "key": "label_select_job_industry",
+      "value": "Select Job Industry"
+    },
+    {
+      "key": "label_select_up_to_3",
+      "value": "You can select up to 3"
+    },
+    {
+      "key": "label_select_area_of_interest",
+      "value": "Please select your area of interest"
+    },
+    {
+      "key": "label_good_to_go",
+      "value": "Good to go!"
+    },
+    {
+      "key": "label_out_of_three",
+      "value": "%1$d/3"
+    },
+    {
+      "key": "label_known_for",
+      "value": "What are you known for?"
+    },
+    {
+      "key": "label_state_top_skills",
+      "value": "State out your top skills. The more the skills, the better the job opportunities."
+    },
+    {
+      "key": "label_tell_us_about_yourself",
+      "value": "Tell us about yourself"
+    },
+    {
+      "key": "label_creating_profile",
+      "value": "Start by creating your profile with us"
+    },
+    {
+      "key": "label_have_referral",
+      "value": "<![CDATA[<u>I have a Referral Code</u>]]>"
+    },
+    {
+      "key": "label_referral_applied_success",
+      "value": "Referral Code Applied Successfully"
+    },
+    {
+      "key": "title_category_change",
+      "value": "Different Category Detected"
+    },
+    {
+      "key": "message_category_change",
+      "value": "The Role you have selected is of different category, would you like to proceed with new category?"
+    },
+    {
+      "key": "hint_name",
+      "value": "Name"
+    },
+    {
+      "key": "hint_preferred_job_location",
+      "value": "Your preferred job location"
+    },
+    {
+      "key": "hint_preferred_job_industry",
+      "value": "Preferred Job Industry"
+    },
+    {
+      "key": "hint_latest_company_name",
+      "value": "Latest Company Name"
+    },
+    {
+      "key": "hint_latest_role",
+      "value": "Latest Role"
+    },
+    {
+      "key": "hint_designation",
+      "value": "Designation"
+    },
+    {
+      "key": "hint_from",
+      "value": "From"
+    },
+    {
+      "key": "hint_to",
+      "value": "To"
+    },
+    {
+      "key": "hint_autocomplete",
+      "value": "Skill eg:(Bachelors)"
+    },
+    {
+      "key": "hint_skill",
+      "value": "SKill(Eg. Manager, Java, Analyst)"
+    },
+    {
+      "key": "hint_degree",
+      "value": "Degree(Eg. BE)"
+    },
+    {
+      "key": "hint_company",
+      "value": "Company(Eg. TATA)"
+    },
+    {
+      "key": "hint_industry",
+      "value": "Industry(Eg. Healthcare)"
+    },
+    {
+      "key": "hint_role",
+      "value": "Role(Eg. Manager)"
+    },
+    {
+      "key": "hint_designation_ex",
+      "value": "Designation(Eg. Manager)"
+    },
+    {
+      "key": "hint_institute",
+      "value": "College(Eg. Bangalore University)"
+    },
+    {
+      "key": "hint_search_staff",
+      "value": "Search Staff by name"
+    },
+    {
+      "key": "hint_your_location",
+      "value": "Your location"
+    },
+    {
+      "key": "hint_search_location",
+      "value": "Type area or city"
+    },
+    {
+      "key": "hint_your_full_name",
+      "value": "Your Full Name"
+    },
+    {
+      "key": "hint_your_work_email",
+      "value": "Your Work Email"
+    },
+    {
+      "key": "hint_company_location",
+      "value": "Your location*"
+    },
+    {
+      "key": "hint_your_company_name",
+      "value": "Your Company name*"
+    },
+    {
+      "key": "hint_your_designation_in_company",
+      "value": "Your Designation in company*"
+    },
+    {
+      "key": "button_search_jobs",
+      "value": "Search JOBS"
+    },
+    {
+      "key": "button_hire_candidates",
+      "value": "HIRE Candidates"
+    },
+    {
+      "key": "button_verify",
+      "value": "Verify"
+    },
+    {
+      "key": "button_register",
+      "value": "Register"
+    },
+    {
+      "key": "button_terms_and_conditions",
+      "value": "Terms and Conditions"
+    },
+    {
+      "key": "button_add_more_experience",
+      "value": "Add more experience"
+    },
+    {
+      "key": "button_create_profile",
+      "value": "Create my profile"
+    },
+    {
+      "key": "button_skip",
+      "value": "Skip"
+    },
+    {
+      "key": "message_requesting_otp",
+      "value": "Requesting OTP…"
+    },
+    {
+      "key": "message_auth_verification",
+      "value": "Verifying OTP…"
+    },
+    {
+      "key": "message_please_wait",
+      "value": "Please wait…"
+    },
+    {
+      "key": "user_blocked_title",
+      "value": "User Blocked!"
+    },
+    {
+      "key": "user_blocked_message",
+      "value": "You have been blocked from Workex Application for violating our terms and conditions. Contact support team for further details."
+    },
+    {
+      "key": "error_could_not_login",
+      "value": "Couldn't login properly. Please reopen the link after login."
+    },
+    {
+      "key": "error_enter_valid_mobile",
+      "value": "Enter valid mobile number"
+    },
+    {
+      "key": "error_enter_your_name",
+      "value": "Please enter your name"
+    },
+    {
+      "key": "error_enter_email",
+      "value": "Please enter your Email"
+    },
+    {
+      "key": "error_gender_not_selected",
+      "value": "Please select your gender"
+    },
+    {
+      "key": "error_whatsapp_not_installed",
+      "value": "Whatsapp have not been installed"
+    },
+    {
+      "key": "error_could_not_open_link",
+      "value": "Could not open link!"
+    },
+    {
+      "key": "error_select_highest_qualification",
+      "value": "Please select your highest education qualification"
+    },
+    {
+      "key": "error_select_job_location",
+      "value": "Please select your location"
+    },
+    {
+      "key": "error_select_total_experience",
+      "value": "Please select your total experience"
+    },
+    {
+      "key": "error_select_job",
+      "value": "Please select your dream job"
+    },
+    {
+      "key": "error_select_location",
+      "value": "Please select your preferred location"
+    },
+    {
+      "key": "error_select_start_date",
+      "value": "Select start date first"
+    },
+    {
+      "key": "error_enter_job_industry",
+      "value": "Please enter your job industry"
+    },
+    {
+      "key": "error_enter_designation",
+      "value": "Please enter your designation"
+    },
+    {
+      "key": "error_enter_job_start_date",
+      "value": "Please enter your job start date"
+    },
+    {
+      "key": "error_enter_job_end_date",
+      "value": "Please enter your job end date"
+    },
+    {
+      "key": "error_select_salary",
+      "value": "Please select your salary"
+    },
+    {
+      "key": "error_select_job_industry",
+      "value": "Please select your industry!"
+    },
+    {
+      "key": "error_empty_search_cannot_save",
+      "value": "Empty search cannot be saved"
+    },
+    {
+      "key": "error_no_skill_selected",
+      "value": "No Skills Selected!"
+    },
+    {
+      "key": "error_could_not_get_address",
+      "value": "Couldn't get your address"
+    },
+    {
+      "key": "error_could_not_get_city",
+      "value": "Couldn't get your city"
+    },
+    {
+      "key": "error_could_not_get_coordinates",
+      "value": "Couldn't get your coordinates"
+    },
+    {
+      "key": "error_could_not_load_location",
+      "value": "Could not load Location Details"
+    },
+    {
+      "key": "error_update_play_service",
+      "value": "Please update play services!"
+    },
+    {
+      "key": "error_invalid_lat_long",
+      "value": "Invalid latitude or longitude."
+    },
+    {
+      "key": "error_no_address_found",
+      "value": "No address found for this location"
+    },
+    {
+      "key": "error_fetch_location",
+      "value": "Sorry, couldn't fetch your location. Please try again."
+    },
+    {
+      "key": "error_select_at_least_one",
+      "value": "Please select at least 1"
+    },
+    {
+      "key": "error_max_three_allowed",
+      "value": "Maximum 3 categories allowed."
+    },
+    {
+      "key": "error_poor_connection",
+      "value": "Unable to load, poor internet connection."
+    },
+    {
+      "key": "error_select_three_skills",
+      "value": "Please select at least 3 skills"
+    },
+    {
+      "key": "error_failed_to_get_experience",
+      "value": "Failed to get your experience"
+    },
+    {
+      "key": "hint_name",
+      "value": "Name *"
+    },
+    {
+      "key": "hint_email",
+      "value": "Email *"
+    },
+    {
+      "key": "label_gender",
+      "value": "Gender *"
+    },
+    {
+      "key": "hint_dob",
+      "value": "Date of Birth*"
+    },
+    {
+      "key": "error_min_age",
+      "value": "Age should not be under 16 years"
+    },
+    {
+      "key": "error_invalid_name",
+      "value": "Name must be at least 5 characters, Name must contain only letters and spaces."
+    },
+    {
+      "key": "label_set_dob",
+      "value": "Please set your DOB.!"
+    },
+    {
+      "key": "error_invalid_age",
+      "value": "Age should not be under 16 years"
+    },
+    {
+      "key": "message_email_verified",
+      "value": "Email verified successfully."
+    },
+    {
+      "key": "label_tell_us_about_education",
+      "value": "Tell us about your Education"
+    },
+    {
+      "key": "label_add_highest_education",
+      "value": "Add Your Highest Education"
+    },
+    {
+      "key": "error_set_education",
+      "value": "Set your education details."
+    }
+  ],
+  "recruiter_home": [
+    {
+      "key": "menu_home",
+      "value": "Home"
+    },
+    {
+      "key": "menu_candidates",
+      "value": "Candidates"
+    },
+    {
+      "key": "menu_post_job",
+      "value": "Post Job"
+    },
+    {
+      "key": "menu_account",
+      "value": "Account"
+    },
+    {
+      "key": "menu_plans",
+      "value": "Plans"
+    },
+    {
+      "key": "label_credits_remaining",
+      "value": "Credits Remaining"
+    },
+    {
+      "key": "label_add_location",
+      "value": "Add your location to see jobs near you"
+    },
+    {
+      "key": "label_buy_a_new_plan",
+      "value": "Buy a new plan"
+    },
+    {
+      "key": "label_recommended_candidate_for_you",
+      "value": "Recommended Candidates For You"
+    },
+    {
+      "key": "label_first_post_job",
+      "value": "But first, post a job 😇"
+    },
+    {
+      "key": "label_oops",
+      "value": "Oops! 😐"
+    },
+    {
+      "key": "label_your_jobs",
+      "value": "Your Jobs"
+    },
+    {
+      "key": "label_live_jobs_count",
+      "value": "Live Jobs : %1$d/%2$d"
+    },
+    {
+      "key": "label_sort",
+      "value": "Sort"
+    },
+    {
+      "key": "button_recharge",
+      "value": "Recharge"
+    },
+    {
+      "key": "button_post_job_now",
+      "value": "Post a job now"
+    },
+    {
+      "key": "button_filter_jobs",
+      "value": "Filter Jobs"
+    },
+    {
+      "key": "button_job_a_job",
+      "value": "Post a Job"
+    },
+    {
+      "key": "message_relevant_candidates",
+      "value": "Showing you relevant candidates for this job"
+    },
+    {
+      "key": "message_job_under_review",
+      "value": "This job is under review"
+    },
+    {
+      "key": "message_could_not_open_whatsapp",
+      "value": "Could not open WhatsApp!"
+    },
+    {
+      "key": "info_unable_to_take_job_live",
+      "value": "You cannot take this job live with the current purchased plan. Please either close/pause any of your previous ‘Active’ jobs or buy a new plan to activate this job."
+    },
+    {
+      "key": "info_first_post_job_message",
+      "value": "You need to first post a job in order to view this candidate profile. Post a job now and check back to get in touch with them"
+    },
+    {
+      "key": "error_enable_gps",
+      "value": "Please enable GPS or Provide Location Permission"
+    },
+    {
+      "key": "error_add_location",
+      "value": "Add your location to see candidates near you"
+    },
+    {
+      "key": "error_no_job_posted",
+      "value": "There are currently no jobs posted!"
+    },
+    {
+      "key": "error_no_recommended_jobs",
+      "value": "No Recommended Jobs Found"
+    },
+    {
+      "key": "label_select_languages_required",
+      "value": "Select Languages Required"
+    },
+    {
+      "key": "message_switching_to_business",
+      "value": "Switching to business view…"
+    },
+    {
+      "key": "message_switching_to_manager",
+      "value": "Switching to manager view…"
+    },
+    {
+      "key": "message_switching_to_candidate",
+      "value": "Switching to candidate view…"
+    },
+    {
+      "key": "message_switching_to_staff",
+      "value": "Switching to staff view…"
+    },
+    {
+      "key": "label_business_owner",
+      "value": "Business Account"
+    },
+    {
+      "key": "label_business_manager",
+      "value": "Manager Account"
+    },
+    {
+      "key": "label_business_staff",
+      "value": "Staff Account"
+    },
+    {
+      "key": "label_candidate_account",
+      "value": "Candidate Account"
+    }
+  ],
+  "recruiter_candidates": [
+    {
+      "key": "label_my_candidates",
+      "value": "My Candidates"
+    },
+    {
+      "key": "label_search_more_candidates",
+      "value": "Search more candidates"
+    },
+    {
+      "key": "label_please_post_a_job",
+      "value": "Please post a job"
+    },
+    {
+      "key": "label_category",
+      "value": "Category"
+    },
+    {
+      "key": "tab_suggestions",
+      "value": "Suggestions"
+    },
+    {
+      "key": "tab_contacted",
+      "value": "Contacted"
+    },
+    {
+      "key": "tooltip_job_selector",
+      "value": "Select job"
+    }
+  ],
+  "recommended_candidates": [
+    {
+      "key": "label_space_suggestions",
+      "value": " Suggestions"
+    },
+    {
+      "key": "label_candidate_moved_to_contacted",
+      "value": "%1$s moved to Contacted."
+    },
+    {
+      "key": "error_unable_to_call",
+      "value": "Unable to call right now"
+    },
+    {
+      "key": "message_call_unsuccessful",
+      "value": "Call Unsuccessful!"
+    },
+    {
+      "key": "label_distance",
+      "value": "Distance"
+    },
+    {
+      "key": "label_distance_km",
+      "value": "%1$skm"
+    },
+    {
+      "key": "label_search_more_candidates",
+      "value": "Search more candidates"
+    },
+    {
+      "key": "label_see_candidates",
+      "value": "See candidates"
+    }
+  ],
+  "contacted_candidates": [
+    {
+      "key": "label_conversations",
+      "value": "Conversations"
+    },
+    {
+      "key": "label_empty",
+      "value": "Empty"
+    },
+    {
+      "key": "error_no_data_found",
+      "value": "No data found"
+    },
+    {
+      "key": "message_loading_chats",
+      "value": "Loading chats…"
+    },
+    {
+      "key": "error_no_active_chats",
+      "value": "You don't have any active chats for this job"
+    }
+  ],
+  "recruiter_account": [
+    {
+      "key": "label_my_transactions",
+      "value": "My Transactions"
+    },
+    {
+      "key": "label_my_company_profile",
+      "value": "My Company Profile"
+    },
+    {
+      "key": "label_contact_us",
+      "value": "Contact us"
+    },
+    {
+      "key": "label_tax_detail",
+      "value": "Tax Details"
+    },
+    {
+      "key": "label_feedback",
+      "value": "Feedback"
+    },
+    {
+      "key": "label_refer_earn",
+      "value": "Refer and Earn"
+    },
+    {
+      "key": "label_my_account",
+      "value": "My Account"
+    },
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "label_refer_earn_rewards",
+      "value": "Refer and Earn Rewards"
+    },
+    {
+      "key": "label_your_referral_code",
+      "value": "(Your Referral Code)"
+    }
+  ],
+  "recruiter_edit": [
+    {
+      "key": "label_your_name",
+      "value": "Your Name"
+    },
+    {
+      "key": "label_your_designation",
+      "value": "Your Designation"
+    },
+    {
+      "key": "label_edit_profile",
+      "value": "Edit Profile"
+    },
+    {
+      "key": "label_your_location",
+      "value": "Your Location"
+    },
+    {
+      "key": "label_your_email",
+      "value": "Your Email"
+    },
+    {
+      "key": "label_your_company",
+      "value": "Your Company"
+    },
+    {
+      "key": "error_designation_invalid1",
+      "value": "Designation cannot be empty"
+    },
+    {
+      "key": "error_designation_invalid2",
+      "value": "Designation cannot contain less than 3 characters!"
+    },
+    {
+      "key": "label_edit_profile",
+      "value": "Edit Profile"
+    },
+    {
+      "key": "message_requesting_otp",
+      "value": "Requesting OTP…"
+    },
+    {
+      "key": "label_your_mobile_number",
+      "value": "Your Mobile"
+    },
+    {
+      "key": "label_your_gender",
+      "value": "Your Gender"
+    },
+    {
+      "key": "error_empty_number",
+      "value": "Please enter your mobile number!"
+    },
+    {
+      "key": "error_empty_gender",
+      "value": "Please select your gender!"
+    },
+    {
+      "key": "error_not_editable",
+      "value": "Contact support to change %1$s"
+    },
+    {
+      "key": "error_company_not_editable",
+      "value": "Contact support to change your Company"
+    },
+    {
+      "key": "error_email_not_editable",
+      "value": "Contact support to change your Email"
+    },
+    {
+      "key": "button_verify",
+      "value": "Verify"
+    },
+    {
+      "key": "label_verified",
+      "value": "Verified"
+    },
+    {
+      "key": "error_non_editable",
+      "value": "Contact your manager to change %1$s!"
+    }
+  ],
+  "recruiter_plans": [
+    {
+      "key": "title_activity_plans",
+      "value": "Recruitment Plans"
+    },
+    {
+      "key": "label_plans",
+      "value": "Plans"
+    },
+    {
+      "key": "label_available_credits",
+      "value": "Available credits"
+    },
+    {
+      "key": "label_rupee_symbol",
+      "value": "₹"
+    },
+    {
+      "key": "label_loading_packages",
+      "value": "Loading Packages"
+    },
+    {
+      "key": "label_no_subscription",
+      "value": "No Packages Found"
+    },
+    {
+      "key": "message_could_not_open_whatsapp",
+      "value": "Could not open WhatsApp!"
+    },
+    {
+      "key": "label_requested_callback",
+      "value": "Requested Callback Successfully"
+    },
+    {
+      "key": "info_team_contact_within_24",
+      "value": "Our team will get back to you within 24hrs"
+    },
+    {
+      "key": "label_price_per_key",
+      "value": "₹ %1$d"
+    },
+    {
+      "key": "message_requesting_callback",
+      "value": "Requesting Callback…"
+    },
+    {
+      "key": "msg_loading_generate_order",
+      "value": "Please wait, Generating Payment Order"
+    },
+    {
+      "key": "company_name",
+      "value": "Workex Solutions"
+    },
+    {
+      "key": "label_payment_desc",
+      "value": "Buy %1$d Credits"
+    },
+    {
+      "key": "error_payment_gateway_failed",
+      "value": "Failed to load Payment Gateway, Please try again!"
+    },
+    {
+      "key": "error_please_contact_support",
+      "value": "Something went wrong! Please contact support team"
+    },
+    {
+      "key": "error_could_not_initiate_payment",
+      "value": "Could not initiate Payment Order"
+    },
+    {
+      "key": "msg_loading_capturing_payment",
+      "value": "Please wait, Capturing Payment"
+    },
+    {
+      "key": "error_could_not_process_payment",
+      "value": "Could not process your payment"
+    },
+    {
+      "key": "message_payment_successful",
+      "value": "Payment Successful! Check your purchase history"
+    },
+    {
+      "key": "label_payment_failure",
+      "value": "Payment Failed! Check your purchase history"
+    },
+    {
+      "key": "plans_info_title",
+      "value": "What are Workex recruitment plans?"
+    },
+    {
+      "key": "plans_info_subtitle",
+      "value": "Workex recruitment plans are our in-app credit through which you can increase the visibility of your job posts by 3x and get in touch with the most qualified candidates around you by unlocking their profiles to gain access over them through chats and calls."
+    },
+    {
+      "key": "plans_info_content",
+      "value": "With the Workex recruitment package, you also can - \n\n1. Take multiple jobs live at a time, on the app.\n2. Receive 3 times more applications from qualified candidates after your job is live and visible on the app. \n3. Gain access to thousands of candidate profiles every day, exclusively recommended for your job post.\n"
+    },
+    {
+      "key": "plans_info_button",
+      "value": "Okay. Got it"
+    },
+    {
+      "key": "plans_info_button",
+      "value": "Okay. Got it"
+    },
+    {
+      "key": "label_available_balance",
+      "value": "Available Balance : %1$d"
+    },
+    {
+      "key": "label_see_all_details",
+      "value": "See All Details"
+    },
+    {
+      "key": "label_see_less_details",
+      "value": "See Less Details"
+    },
+    {
+      "key": "label_total_users_bought",
+      "value": "%1$d Bought this plan"
+    },
+    {
+      "key": "label_payment_description",
+      "value": "Paying Rs.%1$d + GST Rs.%2$d"
+    },
+    {
+      "key": "label_adapter_gst",
+      "value": "Inc. GST"
+    },
+    {
+      "key": "label_adapter_off",
+      "value": "%1$d % OFF"
+    },
+    {
+      "key": "label_adapter_buy_now",
+      "value": "BUY NOW"
+    },
+    {
+      "key": "label_adapter_post_job",
+      "value": "POST JOB"
+    },
+    {
+      "key": "label_adapter_get_in_touch",
+      "value": "Get In Touch"
+    },
+    {
+      "key": "label_custom_plan_title",
+      "value": "Looking for a customized plan"
+    },
+    {
+      "key": "label_custom_plan_sub_title",
+      "value": "We understand that a lot of new recruiters joining us every day may need different plans. Let us know your request and we will get back to you."
+    },
+    {
+      "key": "button_submit_request",
+      "value": "Submit Request"
+    },
+    {
+      "key": "label_no_of_openings",
+      "value": "Number of openings"
+    },
+    {
+      "key": "label_your_budget",
+      "value": "Your budget"
+    },
+    {
+      "key": "label_call_us_title",
+      "value": "Not sure which plan is right for you? Give us a call."
+    },
+    {
+      "key": "label_faq_title",
+      "value": "Frequently Asked Questions"
+    },
+    {
+      "key": "text_custom_request_sent_title",
+      "value": "Request Submitted Successfully"
+    },
+    {
+      "key": "text_custom_request_sent_body",
+      "value": "Your request for customized plan has been sent to our team, Our representative will call you shortly"
+    },
+    {
+      "key": "text_payment_receipt",
+      "value": "Purchasing %1$d Credits"
+    },
+    {
+      "key": "text_payment_notes",
+      "value": "Credit Order"
+    },
+    {
+      "key": "label_recommended_packages",
+      "value": "Best hiring plan for you"
+    }
+  ],
+  "plans_history": [
+    {
+      "key": "title_activity_keys_history",
+      "value": "Credits History"
+    },
+    {
+      "key": "label_unlocked",
+      "value": "Spend History"
+    },
+    {
+      "key": "label_purchased",
+      "value": "Purchase History"
+    },
+    {
+      "key": "error_no_purchase_history",
+      "value": "Purchase History Not Found…"
+    },
+    {
+      "key": "error_no_spend_history",
+      "value": "Spend History Not Found…"
+    },
+    {
+      "key": "button_download_invoice",
+      "value": "Download Invoice"
+    },
+    {
+      "key": "label_email_sent",
+      "value": "Check Email"
+    },
+    {
+      "key": "message_email_sent",
+      "value": "We have taken your information and will shortly send your invoice over email shortly. \nPlease check your email after an hour."
+    },
+    {
+      "key": "title_open_pdf",
+      "value": "Open File(Pdf) with…"
+    },
+    {
+      "key": "error_no_pdf_app",
+      "value": "No app found that can show PDF file!"
+    },
+    {
+      "key": "title_add_tax_detail",
+      "value": "Add GST Detail"
+    },
+    {
+      "key": "message_add_tax_detail",
+      "value": "Please update your GST details to get an updated tax invoice."
+    }
+  ],
+  "job_posting": [
+    {
+      "key": "sub_title_job_post_basic_info",
+      "value": "Add these details to frame your job post!"
+    },
+    {
+      "key": "title_skills_required",
+      "value": "What are the skills you want to see in your employee?"
+    },
+    {
+      "key": "sub_title_job_post_skills",
+      "value": "Select the top 5 skills. The more specific skills you select, the better candidate suggestions you get."
+    },
+    {
+      "key": "text_industry",
+      "value": "Job Industry"
+    },
+    {
+      "key": "hint_job_title",
+      "value": "Job Title"
+    },
+    {
+      "key": "hint_position_type",
+      "value": "Employment Type"
+    },
+    {
+      "key": "is_self_job_post",
+      "value": "Are you posting this job for your company?"
+    },
+    {
+      "key": "error_job_title",
+      "value": "Enter Job Title"
+    },
+    {
+      "key": "error_job_category",
+      "value": "Enter Job Category"
+    },
+    {
+      "key": "error_type_of_position",
+      "value": "Enter Type of Position"
+    },
+    {
+      "key": "hint_enter_company_name",
+      "value": "Enter the hiring company's name"
+    },
+    {
+      "key": "hint_enter_job_industry",
+      "value": "Enter Job Industry"
+    },
+    {
+      "key": "error_company_name_mandatory",
+      "value": "Company Name is mandatory if you are not posting job for your company!"
+    },
+    {
+      "key": "error_title_only_spaces",
+      "value": "Title cannot have only spaces"
+    },
+    {
+      "key": "error_title_min_5_chars",
+      "value": "Title should have minimum 5 characters"
+    },
+    {
+      "key": "hint_no_of_openings",
+      "value": "Number Of Openings"
+    },
+    {
+      "key": "label_min_education",
+      "value": "Minimum educational qualification required"
+    },
+    {
+      "key": "label_work_exp_required",
+      "value": "Work experience required"
+    },
+    {
+      "key": "label_looking_for_freshers",
+      "value": "I am looking for Freshers"
+    },
+    {
+      "key": "hint_salary",
+      "value": "Salary"
+    },
+    {
+      "key": "label_salary_offered",
+      "value": "Salary offered"
+    },
+    {
+      "key": "hint_max_salary",
+      "value": "Max Salary"
+    },
+    {
+      "key": "hint_salary_type",
+      "value": "Salary Type"
+    },
+    {
+      "key": "hint_min_salary",
+      "value": "Min Salary"
+    },
+    {
+      "key": "label_add_range",
+      "value": "Add Range"
+    },
+    {
+      "key": "error_no_of_vacancies",
+      "value": "Enter No of vacancies"
+    },
+    {
+      "key": "error_min_education",
+      "value": "Select Minimum Education"
+    },
+    {
+      "key": "error_enter_salary",
+      "value": "Enter Salary"
+    },
+    {
+      "key": "error_min_salary",
+      "value": " Enter Min Salary"
+    },
+    {
+      "key": "error_enter_max_salary",
+      "value": "Enter Max Salary"
+    },
+    {
+      "key": "error_enter_salary_type",
+      "value": "Enter Salary Type"
+    },
+    {
+      "key": "error_enter_min_salary_first",
+      "value": "Select Minimum Salary before selecting Maximum Salary!"
+    },
+    {
+      "key": "error_address_not_proper",
+      "value": "Address not fetched properly.Please try again !"
+    },
+    {
+      "key": "error_min_salary_cant_exceed",
+      "value": "Minimum Salary cannot exceed Maximum Salary!"
+    },
+    {
+      "key": "error_select_5_skills",
+      "value": "Please select atleast 5 skills to proceed further !"
+    },
+    {
+      "key": "label_description_header",
+      "value": "Write your way to Hire the Best!"
+    },
+    {
+      "key": "label_description_subheader",
+      "value": "Add a Job Description to specify your hiring requirements in details."
+    },
+    {
+      "key": "label_additional_subheader",
+      "value": "Add these additional details to multiply the chances of getting contacted by quality candidates."
+    },
+    {
+      "key": "hint_job_description",
+      "value": "Write your job description here"
+    },
+    {
+      "key": "error_enter_valid_job_description",
+      "value": "Please enter valid description"
+    },
+    {
+      "key": "error_job_description_spaces",
+      "value": "Description cannot have only spaces"
+    },
+    {
+      "key": "error_enter_job_description",
+      "value": "Enter Job Description"
+    },
+    {
+      "key": "label_preview_job_post",
+      "value": "Preview Job Post"
+    },
+    {
+      "key": "hint_required_languages",
+      "value": "Required Languages"
+    },
+    {
+      "key": "hint_working_days",
+      "value": "Working Days"
+    },
+    {
+      "key": "hint_working_shifts",
+      "value": "Working Shifts"
+    },
+    {
+      "key": "hint_add_perks",
+      "value": "Add Perks & Benefits"
+    },
+    {
+      "key": "label_description_subheader",
+      "value": "Add a Job Description to specify your hiring requirements in details."
+    },
+    {
+      "key": "label_yearly_salary",
+      "value": "Yearly Salary"
+    },
+    {
+      "key": "label_employment",
+      "value": "Employment"
+    },
+    {
+      "key": "label_min_qualification",
+      "value": "Min Qualification"
+    },
+    {
+      "key": "label_job_description",
+      "value": "Job Description"
+    },
+    {
+      "key": "label_no_of_openings",
+      "value": "No of openings"
+    },
+    {
+      "key": "label_job_posted_by",
+      "value": "Job Posted By"
+    },
+    {
+      "key": "label_company",
+      "value": "Company"
+    },
+    {
+      "key": "label_publish_job",
+      "value": "Publish Job"
+    },
+    {
+      "key": "label_job_published",
+      "value": "Job Published"
+    },
+    {
+      "key": "error_failed_to_post_job",
+      "value": "Failed to post job! Please try again."
+    },
+    {
+      "key": "label_job_post_preview",
+      "value": "Job Post Preview"
+    },
+    {
+      "key": "label_create_company_first",
+      "value": "Create Company First!"
+    },
+    {
+      "key": "label_create_company_first_label",
+      "value": "Please create company to post a job!"
+    },
+    {
+      "key": "label_see_more",
+      "value": "See more"
+    },
+    {
+      "key": "label_see_less",
+      "value": "See less"
+    },
+    {
+      "key": "label_cancel_msg",
+      "value": "All details entered would be lost.Do you sure want to cancel?"
+    },
+    {
+      "key": "label_cancel_title",
+      "value": "Cancel?"
+    },
+    {
+      "key": "error_select_job_industry_first",
+      "value": "Please select Job Industry first to select Job Title"
+    },
+    {
+      "key": "label_job_posting_rules",
+      "value": "Job Posting Rules"
+    },
+    {
+      "key": "label_job_posting_rules_subheader",
+      "value": "Your job post will be not considered legit if it contains any of the following             – "
+    },
+    {
+      "key": "content_rules",
+      "value": "<![CDATA[<br>1. If the job description contains misleading or inaccurate information and does not match the job title in terms of salary, location, working hours and other requirements. <br><br>2. Job posts or recruiters demanding candidates for a periodic payment on joining or before joining, or requiring references of other candidates.<br><br>3. Jobs containing inappropriate or discriminatory content on the ground of age, sex, appearance, etc.<br><br>4. Jobs containing abusive or sexual content or seeking employees for jobs of sexual nature.<br><br>5. Jobs that deny monthly or weekly payments of the employees.<br><br>6. Job descriptions that try to promote, advertise or sell services or products.<br><br>7. Jobs containing a mobile number/email id in job title/description.<br><br><br><b>Notice:</b> <i>If your job post is subjected to any of the above content and is reported by several candidates, then it will be removed immediately and the respective accounts will be blocked.</i>]]>"
+    },
+    {
+      "key": "freemium_title",
+      "value": "<![CDATA[<font style=\"text-size: 16px; font-weight: bold\">Your Free Job has been Posted \uD83E\uDD73🥳</font>]]>"
+    },
+    {
+      "key": "freemium_sub_title",
+      "value": "<![CDATA[<font style=\"text-size: 14px; font-weight: bold\">Here’s what you can crack with this deal!</font>]]>"
+    },
+    {
+      "key": "freemium_body",
+      "value": "<![CDATA[<br>- Enjoy 200 FREE Credits for your Hiring!<br/>- Get 5 Free Applications or unlock 5 candidate profiles.<br>- 30 Days Validity.<br>- 40 credits per unlock]]>"
+    },
+    {
+      "key": "freemium_action",
+      "value": "View Candidates"
+    },
+    {
+      "key": "label_select_working_shifts",
+      "value": "Select Working Shifts"
+    },
+    {
+      "key": "label_select_working_days",
+      "value": "Select Working Days"
+    },
+    {
+      "key": "label_select_salary_type",
+      "value": "Select Salary Type"
+    },
+    {
+      "key": "label_select_min_salary",
+      "value": "Select Min Salary (in Rs)"
+    },
+    {
+      "key": "label_select_max_salary",
+      "value": "Select Max Salary (in Rs)"
+    },
+    {
+      "key": "label_select_no_of_openings",
+      "value": "Select No of Openings"
+    },
+    {
+      "key": "label_job_requirements",
+      "value": "Select No of Openings"
+    },
+    {
+      "key": "label_job_category",
+      "value": "Job Category"
+    },
+    {
+      "key": "text_view_hint_hiring_budget",
+      "value": "Hiring Budget"
+    },
+    {
+      "key": "label_see_more",
+      "value": "…See More"
+    },
+    {
+      "key": "label_space_in_space",
+      "value": "%1$s in %2$s"
+    },
+    {
+      "key": "tab_highlights",
+      "value": "Highlights"
+    },
+    {
+      "key": "tab_job_details",
+      "value": "Job Details"
+    },
+    {
+      "key": "label_salary_type",
+      "value": "Rs. %1$s"
+    },
+    {
+      "key": "label_job_type",
+      "value": "    \u00b7    %1$s"
+    },
+    {
+      "key": "label_languages_required",
+      "value": "Languages Required"
+    },
+    {
+      "key": "label_job_summary",
+      "value": "Job Summary"
+    },
+    {
+      "key": "label_recruiter_info",
+      "value": "Recruiter Info"
+    },
+    {
+      "key": "label_company_info",
+      "value": "Company Info"
+    },
+    {
+      "key": "label_basic_info",
+      "value": "Basic Info"
+    },
+    {
+      "key": "label_job_requirements",
+      "value": "Job Requirements"
+    },
+    {
+      "key": "label_perks_benefits",
+      "value": "Perks & Benefits"
+    },
+    {
+      "key": "label_job_close",
+      "value": "Job Closed Successfully!"
+    },
+    {
+      "key": "message_job_close",
+      "value": "Now you will no more receive any interaction on this job post."
+    }
+  ],
+  "recruiter_help": [
+    {
+      "key": "faq",
+      "value": "FAQs"
+    },
+    {
+      "key": "tAndC",
+      "value": "Legal Terms & Conditions"
+    },
+    {
+      "key": "label_help",
+      "value": "Help & Support"
+    },
+    {
+      "key": "label_have_queries_reach_us",
+      "value": "Have Queries? Reach out to us and we would be happy to help you out"
+    },
+    {
+      "key": "label_chat_now",
+      "value": "Chat Now"
+    },
+    {
+      "key": "label_call_now",
+      "value": "Call Now"
+    },
+    {
+      "key": "label_email_us",
+      "value": "Email Us"
+    },
+    {
+      "key": "label_drop_on_whatsapp",
+      "value": "Drop us a message on WhatsApp. [Average response time 7-8 minutes]"
+    },
+    {
+      "key": "label_call_support_sub_title",
+      "value": "For a smoother experience, call us from your Registered Number"
+    },
+    {
+      "key": "label_drop_us_email",
+      "value": "Drop us a message. [Average response time 7-8 minutes]"
+    },
+    {
+      "key": "label_email_us_sub_title",
+      "value": "You can also email us at <b>help@workex.xyz</b>"
+    },
+    {
+      "key": "label_will_get_back_to_you",
+      "value": "We will get back to you in 24 hours."
+    },
+    {
+      "key": "label_see_how_workex_works",
+      "value": "See how Workex works"
+    },
+    {
+      "key": "label_help_video_subtitle_employer",
+      "value": "Know everything you'll need for sourcing, hiring &amp; managing your staff."
+    },
+    {
+      "key": "label_help_video_subtitle_staff",
+      "value": "Know everything you'll need for attendance and payroll"
+    }
+  ],
+  "recruiter_contact_us": [
+    {
+      "key": "label_have_queries",
+      "value": "Have queries? please get in touch and we will be happy to help you"
+    },
+    {
+      "key": "label_chat_with_us",
+      "value": "Chat with us"
+    },
+    {
+      "key": "label_chat_info",
+      "value": "Average response time 7–8 Min"
+    },
+    {
+      "key": "label_call_now",
+      "value": "Call Now"
+    },
+    {
+      "key": "label_call_now_info",
+      "value": "For better experience call from your registered mobile number"
+    },
+    {
+      "key": "label_contact_extra_info_1",
+      "value": "<![CDATA[You can also email us @ <font color='black'><b>support@workex.xyz</b></font>]]>"
+    },
+    {
+      "key": "label_contact_extra_info_2",
+      "value": "We will get back to you in 24 hours."
+    },
+    {
+      "key": "label_contact_us",
+      "value": "Contact us"
+    },
+    {
+      "key": "message_could_not_open_whatsapp",
+      "value": "Could not open WhatsApp!"
+    },
+    {
+      "key": "error_could_not_open_dialer",
+      "value": "Could not open Phone Dialer"
+    },
+    {
+      "key": "error_no_gmail_app",
+      "value": "Unable to launch Gmail Application!  Try manually!"
+    },
+    {
+      "key": "error_no_email_app",
+      "value": "Could not open Email App"
+    }
+  ],
+  "job_category": [
+    {
+      "key": "label_select_job_category",
+      "value": "Select Job Category"
+    },
+    {
+      "key": "error_failed_please_restart",
+      "value": "Failed to load, please restart."
+    }
+  ],
+  "free_search": [
+    {
+      "key": "hint_search_for_area_street_locality",
+      "value": "Search for area, street name or locality"
+    },
+    {
+      "key": "hint_search_by_specialization",
+      "value": "Search by specialization, role or skills"
+    },
+    {
+      "key": "label_top_category",
+      "value": "Top Categories"
+    },
+    {
+      "key": "error_please_select_location",
+      "value": "Please select your location first"
+    },
+    {
+      "key": "tab_label_jobs",
+      "value": "Jobs"
+    },
+    {
+      "key": "tab_label_company",
+      "value": "Companies"
+    },
+    {
+      "key": "error_no_companies_found",
+      "value": "No Companies Found"
+    },
+    {
+      "key": "error_no_results_found",
+      "value": "No Results Found"
+    },
+    {
+      "key": "text_search_candidates",
+      "value": "Search Candidates by industry, role or skills"
+    },
+    {
+      "key": "text_search_job",
+      "value": "Search Jobs by industry, role or skills"
+    },
+    {
+      "key": "error_unable_load",
+      "value": "Unable to load"
+    },
+    {
+      "key": "label_find_jobs",
+      "value": "Search Jobs"
+    }
+  ],
+  "company_review": [
+    {
+      "key": "label_submit",
+      "value": "Submit"
+    },
+    {
+      "key": "review_info_title",
+      "value": "We reserve the right not to post your review if it contains any of the following types of content or violates other guidelines:"
+    },
+    {
+      "key": "review_info_text",
+      "value": " <![CDATA[<br>1. Obscenities, discriminatory language, or other languages not suitable for a public forum.          <br>2. Advertisements, \"spam\" content, or references to other companies, offers, or websites.          <br>3. Email addresses, URLs, phone numbers, physical addresses, or other forms of contact information.          <br>4. Critical or spiteful comments on other reviews posted on the page or their authors.          <br>5. Ensure any facts you include in your review are true and accurate. We do not encourage defamatory content on our platform.]]>"
+    },
+    {
+      "key": "label_hint_review_title",
+      "value": "Review Title"
+    },
+    {
+      "key": "label_add_review_anonymously",
+      "value": "Add Review Anonymously"
+    },
+    {
+      "key": "label_hint_start_writing_review",
+      "value": "Start writing review"
+    },
+    {
+      "key": "error_review_title",
+      "value": "Enter Review Title"
+    },
+    {
+      "key": "error_start_writing_review",
+      "value": "Enter Review Description"
+    },
+    {
+      "key": "label_work_life_balance",
+      "value": "Work-Life Balance"
+    },
+    {
+      "key": "label_pay_and_benefits",
+      "value": "Pay & Benefits"
+    },
+    {
+      "key": "label_job_security",
+      "value": "Job Security & Career Advancement"
+    },
+    {
+      "key": "label_culture_management",
+      "value": "Culture & Management"
+    },
+    {
+      "key": "label_job_interview",
+      "value": "Interview"
+    },
+    {
+      "key": "label_your_role",
+      "value": "Your Role"
+    },
+    {
+      "key": "error_enter_job_role",
+      "value": "Enter Job Role"
+    },
+    {
+      "key": "label_job_type",
+      "value": "Job Type"
+    },
+    {
+      "key": "error_enter_job_type",
+      "value": "Enter Job Type"
+    },
+    {
+      "key": "label_loader_review_post",
+      "value": "Posting your review.. Kindly  wait"
+    },
+    {
+      "key": "label_review_posted_success_info",
+      "value": "Our team will review this and your post will reflect in next 24 hours."
+    },
+    {
+      "key": "label_review_updated_success_info",
+      "value": "The changes in your review post has been updated successfully! Our team will review this and your post will be visible in the next 24 hours."
+    },
+    {
+      "key": "label_review_posted_success_title",
+      "value": "Review posted successfully"
+    },
+    {
+      "key": "label_review_updated_success_title",
+      "value": "Review updated successfully"
+    }
+  ],
+  "company_page": [
+    {
+      "key": "label_company",
+      "value": "Company"
+    },
+    {
+      "key": "label_industry",
+      "value": "Industry"
+    },
+    {
+      "key": "label_company_size",
+      "value": "Company Size"
+    },
+    {
+      "key": "label_founded",
+      "value": "Founded"
+    },
+    {
+      "key": "label_overview",
+      "value": "Overview"
+    },
+    {
+      "key": "label_review",
+      "value": "Review"
+    },
+    {
+      "key": "label_reviews",
+      "value": "Reviews"
+    },
+    {
+      "key": "label_hiring_for",
+      "value": "Hiring For"
+    },
+    {
+      "key": "label_rating_and_reviews",
+      "value": "Rating & Reviews"
+    },
+    {
+      "key": "label_add_your_review",
+      "value": "Add Your Review"
+    },
+    {
+      "key": "label_work_life_balance",
+      "value": "Work-Life Balance"
+    },
+    {
+      "key": "label_pay_and_benefits",
+      "value": "Pay & Benefits"
+    },
+    {
+      "key": "label_job_security",
+      "value": "Job Security & Career Advancement"
+    },
+    {
+      "key": "label_culture_management",
+      "value": "Culture & Management"
+    },
+    {
+      "key": "label_job_interview",
+      "value": "Interview"
+    },
+    {
+      "key": "label_see_all_recruiters",
+      "value": "See all Recruiters"
+    },
+    {
+      "key": "label_read_all_reviews",
+      "value": "Read all reviews"
+    },
+    {
+      "key": "label_add_image",
+      "value": "Add Image"
+    },
+    {
+      "key": "label_social_profiles",
+      "value": "Social Profiles"
+    },
+    {
+      "key": "label_facebook",
+      "value": "Facebook"
+    },
+    {
+      "key": "label_linkedin",
+      "value": "LinkedIn"
+    },
+    {
+      "key": "label_instagram",
+      "value": "Instagram"
+    },
+    {
+      "key": "label_twitter",
+      "value": "Twitter"
+    },
+    {
+      "key": "label_add_upto_5_images",
+      "value": "Images(You can add upto 5 images)"
+    },
+    {
+      "key": "label_website",
+      "value": "Website"
+    },
+    {
+      "key": "label_report_company",
+      "value": "Report Company"
+    },
+    {
+      "key": "error_enter_company_name_invalid",
+      "value": "Company Name should have minimum 4 characters!"
+    },
+    {
+      "key": "error_select_industry",
+      "value": "Select Industry"
+    },
+    {
+      "key": "error_enter_valid_fb",
+      "value": "Enter Valid Facebook Link"
+    },
+    {
+      "key": "error_enter_valid_linkedin",
+      "value": "Enter Valid LinkedIn Link"
+    },
+    {
+      "key": "error_enter_valid_insta",
+      "value": "Enter Valid Instagram Link"
+    },
+    {
+      "key": "error_enter_valid_twitter",
+      "value": "Enter Valid Twitter Link"
+    },
+    {
+      "key": "error_enter_valid_website",
+      "value": "Enter Valid Website Link"
+    },
+    {
+      "key": "error_images_restriction",
+      "value": "You can't add more than 5 images !"
+    },
+    {
+      "key": "label_company_updated_info",
+      "value": "Your Company has been successfully updated with the latest changes."
+    },
+    {
+      "key": "label_company_updated_title",
+      "value": "Changes Saved"
+    },
+    {
+      "key": "label_company_updated_loader",
+      "value": "Updating Company Profile..Please wait"
+    },
+    {
+      "key": "label_company_updated_error",
+      "value": "Update failed, please try again"
+    },
+    {
+      "key": "label_select_company_size",
+      "value": "Select Company Size"
+    },
+    {
+      "key": "label_edit_company",
+      "value": "Edit Company"
+    },
+    {
+      "key": "label_edit_company_pic_uploaded",
+      "value": "File uploaded successfully ! Kindly click Save Button to update your Company Profile."
+    }
+  ],
+  "chat_messaging": [
+    {
+      "key": "last_getting_last_seen",
+      "value": "Getting last seen, please wait"
+    },
+    {
+      "key": "label_plus_sign",
+      "value": "+"
+    },
+    {
+      "key": "label_request_callback",
+      "value": "Request Callback"
+    },
+    {
+      "key": "label_unlock_candidate",
+      "value": "Unlock Candidate"
+    },
+    {
+      "key": "label_chat_blocked",
+      "value": "This chat has been blocked."
+    },
+    {
+      "key": "label_chat_room_send_disabled",
+      "value": "You can only receive messages here"
+    },
+    {
+      "key": "label_document",
+      "value": "Document"
+    },
+    {
+      "key": "label_gallery",
+      "value": "Gallery"
+    },
+    {
+      "key": "label_location",
+      "value": "Location"
+    },
+    {
+      "key": "label_schedule_interview",
+      "value": "Schedule Interview"
+    },
+    {
+      "key": "label_reject",
+      "value": "Reject"
+    },
+    {
+      "key": "label_shortlist",
+      "value": "Shortlist"
+    },
+    {
+      "key": "label_camera",
+      "value": "Camera"
+    },
+    {
+      "key": "label_request_interview",
+      "value": "Request Interview"
+    },
+    {
+      "key": "error_choose_future_date_time",
+      "value": "Please choose a date and time in future"
+    },
+    {
+      "key": "label_select_reason_for_blocking",
+      "value": "Please select your reason for blocking this person"
+    },
+    {
+      "key": "error_unable_to_block",
+      "value": "Unable to block right now, please try again later"
+    },
+    {
+      "key": "error_select_at_least_one_reason",
+      "value": "Please select at least one reason to block"
+    },
+    {
+      "key": "title_success_unlock",
+      "value": "Yayy! Successfully unlocked!"
+    },
+    {
+      "key": "message_request_callback_sent",
+      "value": "Request callback sent!"
+    },
+    {
+      "key": "message_blocked_successfully",
+      "value": "Blocked successfully"
+    },
+    {
+      "key": "label_last_seen",
+      "value": "Last seen %1$s"
+    },
+    {
+      "key": "error_last_seen_not_available",
+      "value": "Last seen not available"
+    },
+    {
+      "key": "error_cannot_move_to_state",
+      "value": "Cannot move to this state"
+    },
+    {
+      "key": "label_call_space",
+      "value": "Call "
+    },
+    {
+      "key": "message_unlocking",
+      "value": "Unlocking…"
+    },
+    {
+      "key": "message_interview_cancelled",
+      "value": "Interview schedule cancelled"
+    },
+    {
+      "key": "hint_candidate_chat_message",
+      "value": "Search recruiter by name or company"
+    },
+    {
+      "key": "label_conversations",
+      "value": "Conversations"
+    },
+    {
+      "key": "label_filter",
+      "value": "Filter"
+    },
+    {
+      "key": "label_empty",
+      "value": "Empty"
+    },
+    {
+      "key": "error_no_active_chats",
+      "value": "You don't have any active chats for this job"
+    },
+    {
+      "key": "error_no_data_found",
+      "value": "No data found"
+    },
+    {
+      "key": "error_connect_internet",
+      "value": "Unable to connect to internet"
+    },
+    {
+      "key": "label_call_could_not_initiated",
+      "value": "Call could not be initiated"
+    },
+    {
+      "key": "hint_type_message",
+      "value": "Type your message here...."
+    }
+  ],
+  "candidate_home": [
+    {
+      "key": "label_education_certificate_required",
+      "value": "EDUCATION CERTIFICATE REQUIRED"
+    },
+    {
+      "key": "label_education_certificate_required_desc",
+      "value": "Please upload your highest education certificate to validate your profile."
+    },
+    {
+      "key": "label_upload_certificates",
+      "value": "Upload your educational certificates"
+    },
+    {
+      "key": "label_recommended_jobs",
+      "value": "Recommended Jobs"
+    },
+    {
+      "key": "label_sort_colon",
+      "value": "Sort: "
+    },
+    {
+      "key": "label_best_match",
+      "value": "Best Match"
+    },
+    {
+      "key": "error_no_recommended_jobs",
+      "value": "No Recommended Jobs Found"
+    },
+    {
+      "key": "label_add_location",
+      "value": "Add your location to see jobs near you"
+    },
+    {
+      "key": "label_jobs_near_you_count",
+      "value": "%1$d Jobs Near You"
+    },
+    {
+      "key": "label_jobs_near_you",
+      "value": "Jobs Near You"
+    },
+    {
+      "key": "error_load_job_details",
+      "value": "Could not load job details!"
+    },
+    {
+      "key": "error_max_page",
+      "value": "Reached maximum page"
+    },
+    {
+      "key": "label_apply",
+      "value": "Apply Now"
+    },
+    {
+      "key": "message_switching_to_business",
+      "value": "Switching to business view…"
+    },
+    {
+      "key": "message_switching_to_manager",
+      "value": "Switching to manager view…"
+    },
+    {
+      "key": "message_switching_to_candidate",
+      "value": "Switching to candidate view…"
+    },
+    {
+      "key": "message_switching_to_staff",
+      "value": "Switching to staff view…"
+    },
+    {
+      "key": "label_business_owner",
+      "value": "Business Account"
+    },
+    {
+      "key": "label_business_manager",
+      "value": "Manager Account"
+    },
+    {
+      "key": "label_business_staff",
+      "value": "Staff Account"
+    },
+    {
+      "key": "label_candidate_account",
+      "value": "Candidate Account"
+    }
+  ],
+  "candidate_ats": [
+    {
+      "key": "label_99_plus",
+      "value": "99+"
+    },
+    {
+      "key": "tab_applied",
+      "value": "Applied"
+    },
+    {
+      "key": "tab_shortlisted",
+      "value": "Shortlisted"
+    },
+    {
+      "key": "tab_interview",
+      "value": "Interview"
+    },
+    {
+      "key": "tab_rejected",
+      "value": "Rejected"
+    },
+    {
+      "key": "tab_saved",
+      "value": "Saved"
+    }
+  ],
+  "job_details": [
+    {
+      "key": "label_monthly_salary",
+      "value": "Monthly Salary"
+    },
+    {
+      "key": "label_yearly_salary",
+      "value": "Yearly Salary"
+    },
+    {
+      "key": "label_employment",
+      "value": "Employment"
+    },
+    {
+      "key": "label_min_qualification",
+      "value": "Min Qualification"
+    },
+    {
+      "key": "label_job_description",
+      "value": "Job Description"
+    },
+    {
+      "key": "label_no_of_openings",
+      "value": "No of openings"
+    },
+    {
+      "key": "label_job_posted_by",
+      "value": "Job Posted By"
+    },
+    {
+      "key": "label_company",
+      "value": "Company"
+    },
+    {
+      "key": "label_pls_wait",
+      "value": "Please wait!"
+    },
+    {
+      "key": "label_recruiter_not_found",
+      "value": "Recruiter not found!!"
+    },
+    {
+      "key": "label_comp_not_found",
+      "value": "Company not found!!"
+    },
+    {
+      "key": "label_no_chat_flow_match",
+      "value": "Nothing Matched for Chat flow"
+    },
+    {
+      "key": "label_call_now",
+      "value": "Call Now"
+    },
+    {
+      "key": "label_no_similar_jobs",
+      "value": "No similar jobs found!"
+    },
+    {
+      "key": "label_remove_bookmark",
+      "value": "Remove Bookmark"
+    },
+    {
+      "key": "label_bookmark",
+      "value": "Bookmark"
+    },
+    {
+      "key": "label_job_bookmarked",
+      "value": "Job post bookmarked"
+    },
+    {
+      "key": "label_bookmark_removed",
+      "value": "Bookmark removed successfully."
+    },
+    {
+      "key": "label_bookmark_failed",
+      "value": "Bookmark Failed!"
+    },
+    {
+      "key": "label_job_not_loaded",
+      "value": "Could not load the job details. Please try again!"
+    },
+    {
+      "key": "label_be_early_applicant",
+      "value": "Be An Early Applicant"
+    },
+    {
+      "key": "label_applicants",
+      "value": "Applicants"
+    },
+    {
+      "key": "label_see_all_similar_jobs",
+      "value": "See All Similar Jobs >>"
+    },
+    {
+      "key": "label_similar_jobs",
+      "value": "Similar Jobs"
+    },
+    {
+      "key": "hint_working_days",
+      "value": "Working Days"
+    },
+    {
+      "key": "hint_working_shifts",
+      "value": "Working Shifts"
+    },
+    {
+      "key": "label_continue_applying",
+      "value": "Continue Applying"
+    },
+    {
+      "key": "label_report_job",
+      "value": "Report Job"
+    }
+  ],
+  "common_list_page": [
+    {
+      "key": "loader_fetching_recruiters",
+      "value": "Fetching recruiters ... Please wait"
+    },
+    {
+      "key": "label_no_action_performed",
+      "value": "Unable to perform action!"
+    },
+    {
+      "key": "label_updating_ur_helpful_status",
+      "value": "Updating your helpful status !"
+    },
+    {
+      "key": "label_clear",
+      "value": "Clear"
+    },
+    {
+      "key": "label_review_sort1",
+      "value": "Helpfulness"
+    },
+    {
+      "key": "label_review_sort3",
+      "value": "Most recent"
+    },
+    {
+      "key": "label_review_sort2",
+      "value": "Rating"
+    },
+    {
+      "key": "label_sort",
+      "value": "Sort"
+    },
+    {
+      "key": "label_loader_fetching_jobs",
+      "value": "Fetching jobs ... Please wait !"
+    },
+    {
+      "key": "label_no_jobs",
+      "value": "Unable to get Jobs!"
+    },
+    {
+      "key": "label_loader_fetching_reviews",
+      "value": "Fetching reviews ... Please wait"
+    },
+    {
+      "key": "label_reviews",
+      "value": "Reviews"
+    },
+    {
+      "key": "loader_fetching_recruiters",
+      "value": "Fetching Recruiters..."
+    },
+    {
+      "key": "label_all_jobs",
+      "value": "All Jobs"
+    },
+    {
+      "key": "label_all_recruiters",
+      "value": "All Recruiters"
+    }
+  ],
+  "candidate_account": [
+    {
+      "key": "label_my_account",
+      "value": "My Account"
+    },
+    {
+      "key": "label_my_resume",
+      "value": "My Resume >>"
+    },
+    {
+      "key": "label_applied",
+      "value": "Applied"
+    },
+    {
+      "key": "label_shortlisted",
+      "value": "Shortlisted"
+    },
+    {
+      "key": "label_interviews",
+      "value": "Interviews"
+    },
+    {
+      "key": "label_rejected",
+      "value": "Rejected"
+    },
+    {
+      "key": "label_profile_activity",
+      "value": "You profile activity"
+    },
+    {
+      "key": "label_profile_act_30_days",
+      "value": "Recruiters have viewed your profile in the last 30 days."
+    },
+    {
+      "key": "label_profile_act_90_days",
+      "value": "Recruiters have shown interest in your profile in the last 90 days."
+    },
+    {
+      "key": "label_saved",
+      "value": "Saved"
+    },
+    {
+      "key": "label_covid_status",
+      "value": "Update covid vaccination status"
+    },
+    {
+      "key": "label_help",
+      "value": "Help"
+    },
+    {
+      "key": "label_feedback",
+      "value": "Feedback"
+    },
+    {
+      "key": "label_employment_history",
+      "value": "Employment History"
+    },
+    {
+      "key": "button_switch_business",
+      "value": "Switch to Business View"
+    },
+    {
+      "key": "label_switch_business_desc",
+      "value": "Hire and Manage Staff"
+    },
+    {
+      "key": "label_settings",
+      "value": "Settings"
+    }
+  ],
+  "feedback": [
+    {
+      "key": "label_feedback",
+      "value": "Feedback"
+    },
+    {
+      "key": "label_love_to_hear",
+      "value": "We would love to hear from you!"
+    },
+    {
+      "key": "label_what_you_loved",
+      "value": "Tell us what you loved about us, or what you would like to see changed."
+    },
+    {
+      "key": "message_give_rating",
+      "value": "Please give your rating!"
+    },
+    {
+      "key": "message_sending_feedback",
+      "value": "Sending Feedback…"
+    },
+    {
+      "key": "error_cound_not_send_feedback",
+      "value": "Could not send feedback! Please try again later."
+    },
+    {
+      "key": "error_small_feedback",
+      "value": "Feedback cannot be lesser than 10 Characters"
+    },
+    {
+      "key": "title_positive_feedback",
+      "value": "Wohoo! We are as amazed as you are!"
+    },
+    {
+      "key": "message_positive_feedback",
+      "value": "Let’s move on to a Playstore rating then!"
+    },
+    {
+      "key": "title_feedback_submitted",
+      "value": "Feedback Submitted!"
+    },
+    {
+      "key": "label_may_be_later",
+      "value": "Maybe Later"
+    },
+    {
+      "key": "label_yes_do_it",
+      "value": "Yes, let’s do it"
+    }
+  ],
+  "achievement": [
+    {
+      "key": "label_achievement",
+      "value": "Achievement"
+    },
+    {
+      "key": "label_issuing_authority",
+      "value": "Issuing authority"
+    },
+    {
+      "key": "label_year",
+      "value": "Year"
+    },
+    {
+      "key": "label_delete_achievement",
+      "value": "Delete Achievement"
+    },
+    {
+      "key": "label_add_achievement",
+      "value": "Add Achievement"
+    },
+    {
+      "key": "label_edit_achievement",
+      "value": "Edit Achievement"
+    },
+    {
+      "key": "label_ach_added",
+      "value": "Achievement added successfully"
+    },
+    {
+      "key": "label_ach_updated",
+      "value": "Achievement updated successfully."
+    },
+    {
+      "key": "label_ach_removed",
+      "value": "Achievement removed successfully."
+    },
+    {
+      "key": "label_ach_exists",
+      "value": "Achievement already exists."
+    },
+    {
+      "key": "label_delete_ach_info",
+      "value": "Do you sure want to delete this Achievement ?"
+    },
+    {
+      "key": "label_adding_ach",
+      "value": "Adding Achievement"
+    },
+    {
+      "key": "label_updating_ach",
+      "value": "Updating Achievement"
+    },
+    {
+      "key": "label_deleting_ach",
+      "value": "Deleting Achievement"
+    },
+    {
+      "key": "label_ach_updated",
+      "value": "Achievement updated successfully."
+    },
+    {
+      "key": "error_add_ach",
+      "value": "Add Achievement"
+    },
+    {
+      "key": "error_add_authority",
+      "value": "Add Authority"
+    },
+    {
+      "key": "error_add_year",
+      "value": "Add Year"
+    }
+  ],
+  "certificate": [
+    {
+      "key": "label_certificate_name",
+      "value": "Certificate Name"
+    },
+    {
+      "key": "label_issuing_authority",
+      "value": "Issuing authority"
+    },
+    {
+      "key": "label_year",
+      "value": "Year"
+    },
+    {
+      "key": "label_delete_certificate",
+      "value": "Delete certificate"
+    },
+    {
+      "key": "label_add_certificate",
+      "value": "Add Certificate"
+    },
+    {
+      "key": "label_edit_certificate",
+      "value": "Edit certificate"
+    },
+    {
+      "key": "label_cert_added",
+      "value": "Certificate added successfully"
+    },
+    {
+      "key": "label_cert_updated",
+      "value": "Certificate updated successfully."
+    },
+    {
+      "key": "label_cert_removed",
+      "value": "Certificate removed successfully."
+    },
+    {
+      "key": "label_cert_exists",
+      "value": "Certificate already exists."
+    },
+    {
+      "key": "label_delete_cert_info",
+      "value": "Do you sure want to delete this Certificate ?"
+    },
+    {
+      "key": "label_adding_cert",
+      "value": "Adding Certificate"
+    },
+    {
+      "key": "label_updating_cert",
+      "value": "Updating Certificate"
+    },
+    {
+      "key": "label_deleting_cert",
+      "value": "Deleting Certificate"
+    },
+    {
+      "key": "label_cert_updated",
+      "value": "Certificate updated successfully."
+    },
+    {
+      "key": "error_add_cert",
+      "value": "Add Certificate"
+    },
+    {
+      "key": "error_add_authority",
+      "value": "Add Authority"
+    },
+    {
+      "key": "error_add_year",
+      "value": "Add Year"
+    }
+  ],
+  "education": [
+    {
+      "key": "label_school_name",
+      "value": "School or College Name *"
+    },
+    {
+      "key": "label_subject",
+      "value": "Qualification / Certificate / Degree *"
+    },
+    {
+      "key": "error_choose_qualification",
+      "value": "Please choose Qualification / Certificate."
+    },
+    {
+      "key": "error_invalid_qualification",
+      "value": "Enter valid qualification"
+    },
+    {
+      "key": "error_choose_school_college",
+      "value": "Please choose your School or College Name."
+    },
+    {
+      "key": "error_set_start_date",
+      "value": "Set start date."
+    },
+    {
+      "key": "error_set_end_date",
+      "value": "Set end date."
+    },
+    {
+      "key": "error_academic_dates_conflict",
+      "value": "Academic duration that you selected is conflicting with another education details."
+    },
+    {
+      "key": "error_masters_cannot_be_before",
+      "value": "Masters cannot be before Graduation / Diploma / Matriculation / 10+2"
+    },
+    {
+      "key": "error_graduation_cannot_be_before",
+      "value": "Graduation cannot be before Diploma / Matriculation / 10+2"
+    },
+    {
+      "key": "error_puc_cannot_be_before",
+      "value": "Pre-University cannot be before 10+2"
+    },
+    {
+      "key": "error_matriculation_cannot_be_after_gmdm",
+      "value": "Matriculation start date cannot be after Graduation / Masters / Diploma / 10+2."
+    },
+    {
+      "key": "error_matriculation_cannot_be_after_gmd",
+      "value": "10+2 start date cannot be after Graduation / Masters / Diploma."
+    },
+    {
+      "key": "error_matriculation_cannot_be_after_gm",
+      "value": "10+2 start date cannot be after Graduation / Masters."
+    },
+    {
+      "key": "label_currently_pursuing",
+      "value": "I'm currently pursuing this"
+    },
+    {
+      "key": "label_delete_education",
+      "value": "Delete Education"
+    },
+    {
+      "key": "label_add_education",
+      "value": "Add Education"
+    },
+    {
+      "key": "label_edit_education",
+      "value": "Edit Education"
+    },
+    {
+      "key": "label_edu_added",
+      "value": "Education details added successfully"
+    },
+    {
+      "key": "label_edu_updated",
+      "value": "Education details updated successfully."
+    },
+    {
+      "key": "label_edu_removed",
+      "value": "Education details removed successfully."
+    },
+    {
+      "key": "label_edu_exists",
+      "value": "Education details already exists."
+    },
+    {
+      "key": "label_delete_edu_info",
+      "value": "Do you sure want to delete this Education ?"
+    },
+    {
+      "key": "label_adding_edu",
+      "value": "Adding Education"
+    },
+    {
+      "key": "label_updating_edu",
+      "value": "Updating Education"
+    },
+    {
+      "key": "label_deleting_edu",
+      "value": "Deleting Education"
+    },
+    {
+      "key": "label_edu_updated",
+      "value": "Education updated successfully."
+    },
+    {
+      "key": "error_add_inst",
+      "value": "Add Institution"
+    },
+    {
+      "key": "error_add_edu",
+      "value": "Add Education"
+    },
+    {
+      "key": "error_add_authority",
+      "value": "Add Authority"
+    },
+    {
+      "key": "error_add_year",
+      "value": "Add Year"
+    }
+  ],
+  "experience": [
+    {
+      "key": "label_job_industry",
+      "value": "Job Industry"
+    },
+    {
+      "key": "label_job_role",
+      "value": "Job Role"
+    },
+    {
+      "key": "label_company",
+      "value": "Company"
+    },
+    {
+      "key": "label_add_experience",
+      "value": "Add Experience"
+    },
+    {
+      "key": "label_edit_experience",
+      "value": "Edit Experience"
+    },
+    {
+      "key": "label_exp_added",
+      "value": "Experience details added successfully"
+    },
+    {
+      "key": "label_exp_updated",
+      "value": "Experience updated successfully."
+    },
+    {
+      "key": "label_exp_removed",
+      "value": "Experience details removed successfully."
+    },
+    {
+      "key": "label_exp_exists",
+      "value": "Experience details already exists."
+    },
+    {
+      "key": "label_adding_exp",
+      "value": "Adding Experience"
+    },
+    {
+      "key": "label_updating_exp",
+      "value": "Updating Experience"
+    },
+    {
+      "key": "label_deletting_exp",
+      "value": "Deleting Experience"
+    },
+    {
+      "key": "label_exp_updated",
+      "value": "Experience details updated successfully."
+    },
+    {
+      "key": "error_enter_role",
+      "value": "Enter Job Role"
+    },
+    {
+      "key": "error_enter_company",
+      "value": "Enter Company Name"
+    },
+    {
+      "key": "label_currently_working",
+      "value": "I'm currently working in this job"
+    },
+    {
+      "key": "error_select_industry",
+      "value": "Please select Industry or Skills!"
+    },
+    {
+      "key": "error_select_skills",
+      "value": "Please select atleast 3 skills !"
+    },
+    {
+      "key": "error_select_industry_first",
+      "value": "Select Job industry before selecting Job Role !"
+    },
+    {
+      "key": "label_select_top_skills",
+      "value": "Select your top skills associated with this job role"
+    }
+  ],
+  "candidate_profile_and_edit": [
+    {
+      "key": "label_resume_created",
+      "value": "Your resume is created"
+    },
+    {
+      "key": "message_resume_added",
+      "value": "Now you use it anytime, anywhere to get hired by the best organisations.Now you use it anytime, anywhere to get hired by."
+    },
+    {
+      "key": "label_download_now",
+      "value": "Download Now"
+    },
+    {
+      "key": "label_current_salary",
+      "value": "Current Salary"
+    },
+    {
+      "key": "title_edit_profile",
+      "value": "Edit Profile"
+    },
+    {
+      "key": "label_text_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "hint_first_name",
+      "value": "Name*"
+    },
+    {
+      "key": "title_headline",
+      "value": "Headline"
+    },
+    {
+      "key": "hint_current_location",
+      "value": "Current Location"
+    },
+    {
+      "key": "hint_current_salary_per_month",
+      "value": "Current Salary (Per Month)"
+    },
+    {
+      "key": "label_preferred_location",
+      "value": "Preferred Location"
+    },
+    {
+      "key": "label_expected_salary_per_month",
+      "value": "Expected Salary (Per Month)"
+    },
+    {
+      "key": "error_update_profile",
+      "value": "Unable to update your profile. Please try again!"
+    },
+    {
+      "key": "label_salary_range",
+      "value": "%1$d - %2$d"
+    },
+    {
+      "key": "error_could_not_open_camera",
+      "value": "Could not open Camera!"
+    },
+    {
+      "key": "error_unable_to_set_dob",
+      "value": "Could not set DOB!"
+    },
+    {
+      "key": "error_under_18_years",
+      "value": "Age should not be under 18 years"
+    },
+    {
+      "key": "error_no_sufficient_permissions",
+      "value": "Kindly provide sufficient permissions!"
+    },
+    {
+      "key": "message_pic_click_save",
+      "value": "File uploaded successfully! Kindly click Save Button to set your new  Profile Picture."
+    },
+    {
+      "key": "message_loader_file_uploading",
+      "value": "Uploading File… Please wait!"
+    },
+    {
+      "key": "error_message_exp_required",
+      "value": "Total Work Experience is mandatory for an Experienced Candidate"
+    },
+    {
+      "key": "message_changes_saved_title",
+      "value": "Changes saved!"
+    },
+    {
+      "key": "message_changes_saved_info",
+      "value": "Your profile has been successfully updated with the latest changes."
+    },
+    {
+      "key": "message_skills_updated",
+      "value": "Skills Updated"
+    },
+    {
+      "key": "message_preference_updated",
+      "value": "Job Preferences Updated"
+    },
+    {
+      "key": "message_language_updated",
+      "value": "Languages Updated"
+    },
+    {
+      "key": "min_skills_title",
+      "value": "Minimum 3 Skills Required"
+    },
+    {
+      "key": "min_skills_info",
+      "value": "Atleast 3 Skills are required . Kindly add some more skills to perform your action !"
+    },
+    {
+      "key": "error_email_not_editable",
+      "value": "Contact support to change your Email"
+    },
+    {
+      "key": "dialog_title_edit_confirmation",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "dialog_message_edit_confirmation",
+      "value": "If you edit the details of this experience, you will loose the Workex verification tag."
+    },
+    {
+      "key": "button_confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "label_verified",
+      "value": "VERIFIED"
+    }
+  ],
+  "location": [
+    {
+      "key": "hint_search_location",
+      "value": "Type area or city"
+    },
+    {
+      "key": "rec_hint_search_location",
+      "value": "Type area or city"
+    },
+    {
+      "key": "label_current_location",
+      "value": "Current Location"
+    },
+    {
+      "key": "label_gps",
+      "value": "Using Gps"
+    },
+    {
+      "key": "label_fetching_location",
+      "value": "Fetching current location..."
+    }
+  ],
+  "search_company": [
+    {
+      "key": "label_find_company",
+      "value": "Can’t find your company?"
+    },
+    {
+      "key": "label_add_company",
+      "value": "+Add Your Company"
+    }
+  ],
+  "create_company": [
+    {
+      "key": "label_company_header_onboarding",
+      "value": "Let's set up the Company Profile"
+    },
+    {
+      "key": "label_company_header_jobposting",
+      "value": "Let's set up your Company Profile"
+    },
+    {
+      "key": "label_upload_logo",
+      "value": "Upload Logo"
+    },
+    {
+      "key": "label_create_company_name",
+      "value": "Company Name*"
+    },
+    {
+      "key": "label_industry",
+      "value": "Industry*"
+    },
+    {
+      "key": "label_company_location",
+      "value": "Company Location*"
+    },
+    {
+      "key": "label_company_strength",
+      "value": "Company Strength*"
+    },
+    {
+      "key": "label_done",
+      "value": "Done"
+    },
+    {
+      "key": "error_enter_valid_name",
+      "value": "Please enter a valid name"
+    },
+    {
+      "key": "error_enter_name",
+      "value": "Please enter the name"
+    },
+    {
+      "key": "error_enter_industry",
+      "value": "Please enter the industry"
+    },
+    {
+      "key": "error_enter_location",
+      "value": "Please enter the location"
+    },
+    {
+      "key": "error_enter_size",
+      "value": "Please enter the size"
+    },
+    {
+      "key": "label_company_size",
+      "value": "Select Company Size"
+    },
+    {
+      "key": "label_failed_to_upload",
+      "value": "Failed to upload, please try again"
+    },
+    {
+      "key": "label_failed_try_again",
+      "value": "Failed, please try again."
+    },
+    {
+      "key": "label_company_created",
+      "value": "Company page created successfully."
+    },
+    {
+      "key": "message_storage_perm_denied",
+      "value": "Storage Permission denied"
+    },
+    {
+      "key": "message_camera_perm_denied",
+      "value": "Camera Permission denied"
+    }
+  ],
+  "call_feedback": [
+    {
+      "key": "label_call_question_recruiter",
+      "value": "Hi, were you able to connect with the candidate over a call?"
+    },
+    {
+      "key": "label_call_question_employee",
+      "value": "Did you talk to the recruiter?"
+    },
+    {
+      "key": "label_call_positive_note_recruiter",
+      "value": "Great! Now kindly let us know your feedback on this candidate"
+    },
+    {
+      "key": "label_call_positive_note_employee",
+      "value": "Great! Now kindly let us know about your takeaway from the call attempted"
+    },
+    {
+      "key": "label_call_negative_note_recruiter",
+      "value": "No worries! Click on 'Notify Them' and we will notify the candidate."
+    },
+    {
+      "key": "label_call_negative_note_employee",
+      "value": "NO worries! Leave a message"
+    },
+    {
+      "key": "btn_chat_with_recruiter",
+      "value": "Chat With Recruiter"
+    },
+    {
+      "key": "btn_notify_them",
+      "value": "Notify Them"
+    },
+    {
+      "key": "msg_thank_your_for_feedback",
+      "value": "Thank you for your feedback."
+    },
+    {
+      "key": "label_why_permission",
+      "value": "Why we need permission?"
+    },
+    {
+      "key": "msg_call_permission_denied",
+      "value": "This permission will allow you to directly place the call from our app and not need you to go via the phone dialer. Retry to give us the permission in next dialog box."
+    },
+    {
+      "key": "msg_call_need_permission",
+      "value": "These permissions allow you to place call directly from our app and not need to go via the phone dialer. You can provide these permissions later by going to 'Settings > Application Manager > Permissions'."
+    },
+    {
+      "key": "button_permission_later",
+      "value": "You Can Change Later"
+    },
+    {
+      "key": "button_i_am_sure",
+      "value": "I/'M SURE"
+    },
+    {
+      "key": "button_retry",
+      "value": "RE-TRY"
+    },
+    {
+      "key": "button_yes_thumb_up",
+      "value": "%1$s Yes"
+    },
+    {
+      "key": "button_no_thumb_down",
+      "value": "%1$s No"
+    },
+    {
+      "key": "label_whats_app_question_recruiter",
+      "value": "Do you want to drop a WhatsApp message to the candidate?"
+    },
+    {
+      "key": "label_whats_app_question_candidate",
+      "value": "Also, send WhatsApp to HR"
+    },
+    {
+      "key": "label_whats_app_explanation_recruiter",
+      "value": "Now you can also send a WhatsApp message to the candidate"
+    },
+    {
+      "key": "label_whats_app_explanation_candidate",
+      "value": "You can also share your profile with recruiter on WhatsApp"
+    },
+    {
+      "key": "label_whats_app_call_not_connected_recruiter",
+      "value": "Now you can also send a WhatsApp message to the candidate"
+    },
+    {
+      "key": "label_whats_app_call_not_connected_candidate",
+      "value": "Relax, you can always call back! You can also connect with the Recruiter over WhatsApp."
+    }
+  ],
+  "welcome_info": [
+    {
+      "key": "welcome_dialog_title",
+      "value": "Welcome to Workex! Enjoy your job hunting. Watch the video to know how to use the app"
+    },
+    {
+      "key": "welcome_dialog_button",
+      "value": "Watch Video"
+    },
+    {
+      "key": "welcome_dialog_no_videoplay",
+      "value": "Could not play video..!"
+    },
+    {
+      "key": "welcome_header",
+      "value": "Post your first job now"
+    },
+    {
+      "key": "welcome_footer",
+      "value": "Also, posting a job is always FREE!"
+    },
+    {
+      "key": "welcome_title_1",
+      "value": "Hire in an instant."
+    },
+    {
+      "key": "welcome_title_2",
+      "value": "Budget-friendly hiring, always."
+    },
+    {
+      "key": "welcome_title_3",
+      "value": "Not only the right but also the best."
+    },
+    {
+      "key": "welcome_description_1",
+      "value": "Receive applications from quality candidates instantly after you post a job."
+    },
+    {
+      "key": "welcome_description_2",
+      "value": "Hire the best candidates under the best prices of the industry."
+    },
+    {
+      "key": "welcome_description_3",
+      "value": "Choose from the top filtered candidates best matched to suit your preferences."
+    },
+    {
+      "key": "welcome_button_text",
+      "value": "Post Your First Job"
+    },
+    {
+      "key": "welcome_video_close",
+      "value": "Close"
+    },
+    {
+      "key": "label_hi_candidate",
+      "value": "Hi, %1$s"
+    },
+    {
+      "key": "label_welcome_candidate_title",
+      "value": "You have successfully registered your job profile using your mobile number, "
+    },
+    {
+      "key": "label_welcome_candidate_sub_title",
+      "value": "Find Your Dream Job Today! Get Started by Applying to Your Dream Jobs Now!"
+    },
+    {
+      "key": "label_upload_educational_certificates",
+      "value": "Upload your educational certificates to mark your profile as legitimate and stand out to potential employers."
+    },
+    {
+      "key": "button_start_job_search",
+      "value": "Start Job Search"
+    }
+  ],
+  "info_remember": [
+    {
+      "key": "label_things_to_remember",
+      "value": "Things to Remember"
+    },
+    {
+      "key": "text_things_to_remember_candidate",
+      "value": "1. Use professional and decent language while interacting with the recruiter.<>2. Be polite to the recruiter.<>3. Be specific with your skills and qualifications to answer appropriately.<>4. Ensure that you’re familiar with the job position and company.<>5. Ensure that the intention of this interaction is wholly work oriented.<>6. No abusive/discriminatory language will be tolerated.<>7.We do not encourage any recruiter to ask for money. Please do not pay money to any recruiter on our platform"
+    },
+    {
+      "key": "text_things_to_remember_recruiter",
+      "value": "1. Familiarize yourself with the candidate’s name and background.<>2. Know the position’s requirements and responsibilities well to answer effectively.<>3. Use professional, decent language while interacting with the recruiter.<>4. Be polite to the candidate.<>5. Ensure that the intention of this interaction is wholly work oriented.6. No abusive/discriminatory language will be encouraged."
+    },
+    {
+      "key": "button_got_it",
+      "value": "Got It"
+    }
+  ],
+  "filter_tab": [
+    {
+      "key": "tab_sort",
+      "value": "Sort"
+    },
+    {
+      "key": "tab_industry",
+      "value": "Industry"
+    },
+    {
+      "key": "tab_qualification",
+      "value": "Qualification"
+    },
+    {
+      "key": "tab_experience",
+      "value": "Experience"
+    },
+    {
+      "key": "tab_salary",
+      "value": "Salary"
+    },
+    {
+      "key": "tab_job_type",
+      "value": "Job Type"
+    },
+    {
+      "key": "tab_gender",
+      "value": "Gender"
+    },
+    {
+      "key": "tab_language",
+      "value": "Language"
+    },
+    {
+      "key": "tab_radius",
+      "value": "Radius"
+    },
+    {
+      "key": "tab_covid",
+      "value": "COVID-19 Vaccination Status"
+    }
+  ],
+  "no_more_candidate": [
+    {
+      "key": "message_no_more_candidate",
+      "value": "That’s all! Maybe you could try finding similar candidates by searching using specific preferences"
+    },
+    {
+      "key": "hint_search_by_specialization",
+      "value": "Search by specialization, role or skills"
+    },
+    {
+      "key": "label_search_candidates",
+      "value": "Search Candidates"
+    }
+  ],
+  "card_candidate": [
+    {
+      "key": "message_no_more_candidate",
+      "value": "That’s all! Maybe you could try finding similar candidates by searching using specific preferences"
+    },
+    {
+      "key": "hint_search_by_specialization",
+      "value": "Search by specialization, role or skills"
+    },
+    {
+      "key": "label_search_candidates",
+      "value": "Search Candidates"
+    },
+    {
+      "key": "label_skills",
+      "value": "Skills"
+    },
+    {
+      "key": "label_last_seen",
+      "value": "Last seen %1$s"
+    },
+    {
+      "key": "label_percent_matching",
+      "value": "%1$d% Matching"
+    },
+    {
+      "key": "button_contact_now",
+      "value": "CONTACT NOW"
+    },
+    {
+      "key": "label_qualification",
+      "value": "Qualification"
+    },
+    {
+      "key": "label_total_experience",
+      "value": "Total Experience"
+    }
+  ],
+  "pending_actions": [
+    {
+      "key": "label_pending_actions",
+      "value": "Pending Actions"
+    },
+    {
+      "key": "label_add_exp_title",
+      "value": "Add Work Experience"
+    },
+    {
+      "key": "label_add_exp_info",
+      "value": "Add details about your current and previous jobs"
+    },
+    {
+      "key": "label_add_edu_title",
+      "value": "Add Education"
+    },
+    {
+      "key": "label_add_edu_info",
+      "value": "Add your highest qualification"
+    },
+    {
+      "key": "label_add_skill_title",
+      "value": "Add Skill"
+    },
+    {
+      "key": "label_add_skill_info",
+      "value": "Add your top skills"
+    },
+    {
+      "key": "label_add_job_pref_title",
+      "value": "Add Job Preference"
+    },
+    {
+      "key": "label_add_job_pref_info",
+      "value": "Add your top job preferences"
+    },
+    {
+      "key": "label_loader_updating",
+      "value": "Updating"
+    }
+  ],
+  "job_card_candidate": [
+    {
+      "key": "label_monthly_salary",
+      "value": "Monthly Salary"
+    },
+    {
+      "key": "label_exp",
+      "value": "Experience"
+    },
+    {
+      "key": "label_employment",
+      "value": "Employment"
+    },
+    {
+      "key": "label_job_category",
+      "value": "Job Category"
+    },
+    {
+      "key": "label_skills",
+      "value": "Skills"
+    },
+    {
+      "key": "label_applicants",
+      "value": "Applicants"
+    },
+    {
+      "key": "label_share",
+      "value": "Share"
+    },
+    {
+      "key": "label_contact_now",
+      "value": "Contact Now"
+    },
+    {
+      "key": "label_yearly_salary",
+      "value": "Yearly Salary"
+    },
+    {
+      "key": "label_early_applicant",
+      "value": "Be An Early Applicant"
+    },
+    {
+      "key": "label_chat",
+      "value": "CHAT"
+    },
+    {
+      "key": "label_call_now",
+      "value": "CALL NOW"
+    },
+    {
+      "key": "label_views_count",
+      "value": "%1$s Views"
+    },
+    {
+      "key": "label_applicants_count",
+      "value": "%1$s Applicants"
+    }
+  ],
+  "module_ats_fragment": [
+    {
+      "key": "tooltip_job_selector",
+      "value": "Select job"
+    },
+    {
+      "key": "rec_application_removed_contacted",
+      "value": "Moved to Hired/Rejected section"
+    },
+    {
+      "key": "rec_application_removed_decided",
+      "value": "Moved to Applications section"
+    },
+    {
+      "key": "cand_application_removed_contacted",
+      "value": "Moved to Interviews section"
+    },
+    {
+      "key": "cand_application_removed_decided",
+      "value": "Moved to Applications section"
+    },
+    {
+      "key": "no_job_applications",
+      "value": "No applications found"
+    },
+    {
+      "key": "no_posted_jobs",
+      "value": "You don't have any active jobs"
+    }
+  ],
+  "candidate_learn": [
+    {
+      "key": "label_view_all",
+      "value": "<![CDATA[View All >]]>"
+    },
+    {
+      "key": "message_best_job_hunting",
+      "value": "Best Job hunting, Recruitment and Personality Tips"
+    },
+    {
+      "key": "title_learn",
+      "value": "Learn"
+    },
+    {
+      "key": "title_career_tv",
+      "value": "Career TV"
+    },
+    {
+      "key": "label_hi_name",
+      "value": "Hi, %1$s!"
+    },
+    {
+      "key": "label_learn_question",
+      "value": "What would you like learn today?"
+    },
+    {
+      "key": "label_challenge_of_the_week",
+      "value": "Challenge of The Week"
+    },
+    {
+      "key": "label_see_all",
+      "value": "See All"
+    },
+    {
+      "key": "error_no_topic_found",
+      "value": "Unable to load Topics!"
+    },
+    {
+      "key": "label_course_count",
+      "value": "%1$d Courses"
+    },
+    {
+      "key": "label_view_count",
+      "value": "%1$d Views"
+    },
+    {
+      "key": "label_like_count",
+      "value": "%1$d Likes"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "Please wait while we share your favorite topic…"
+    }
+  ],
+  "topic_detail": [
+    {
+      "key": "label_likes",
+      "value": "Likes"
+    },
+    {
+      "key": "label_views",
+      "value": "Views"
+    },
+    {
+      "key": "label_shares",
+      "value": "Shares"
+    },
+    {
+      "key": "label_video_blog_count",
+      "value": "%1$d Videos & Blogs"
+    },
+    {
+      "key": "label_new",
+      "value": "New"
+    },
+    {
+      "key": "error_no_blog_found",
+      "value": "Unable to load Blogs!"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "Please wait while we share your favorite topic…"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "Please wait while we share your favorite blog…"
+    }
+  ],
+  "video_blog_detail": [
+    {
+      "key": "label_like",
+      "value": "Like"
+    },
+    {
+      "key": "label_unlike",
+      "value": "%1$d Likes"
+    },
+    {
+      "key": "label_share",
+      "value": "Share"
+    },
+    {
+      "key": "label_related_course",
+      "value": "Related Course"
+    },
+    {
+      "key": "error_youtube_player",
+      "value": "There was an error initializing the YouTubePlayer (%1$s)"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "Please wait while we share your favorite blog…"
+    }
+  ],
+  "cand_profile_enhancement": [
+    {
+      "key": "profile_update_needed",
+      "value": "Profile Update Needed"
+    },
+    {
+      "key": "label_requried_relevant_exp",
+      "value": "This job requires relevant experience in %1$s"
+    },
+    {
+      "key": "label_qualification_required",
+      "value": "This job requires a min education of %1$s"
+    },
+    {
+      "key": "label_industry_pref_missing",
+      "value": "%1$s in %2$s Industry is not there in your job preference"
+    },
+    {
+      "key": "label_specialized_in",
+      "value": "Specialized in %1$s"
+    },
+    {
+      "key": "label_in_category",
+      "value": "in %1$s Industry"
+    },
+    {
+      "key": "label_select_5_skills",
+      "value": "Please select at least 5 skills"
+    },
+    {
+      "key": "label_update_pref",
+      "value": "If you prefer jobs in %1$s industry, you can add it to your profile"
+    },
+    {
+      "key": "label_back_warning",
+      "value": "Are you sure you don't want to update your profile?"
+    },
+    {
+      "key": "label_summary_back_warning",
+      "value": "Are you sure you don't want to try contacting the recruiter?"
+    }
+  ],
+  "edit_job_posting": [
+    {
+      "key": "label_job_title",
+      "value": "Job Title"
+    },
+    {
+      "key": "text_industry",
+      "value": "Industry"
+    },
+    {
+      "key": "text_location",
+      "value": "Location"
+    },
+    {
+      "key": "check_box_hint_position_type",
+      "value": "Employment Type"
+    },
+    {
+      "key": "label_skills_required",
+      "value": "Skills Required"
+    },
+    {
+      "key": "label_core_skills",
+      "value": "Core Skills"
+    },
+    {
+      "key": "label_secondary_skills",
+      "value": "Secondary Skills"
+    },
+    {
+      "key": "sub_title_minimum_education_required",
+      "value": "Minimum Education Required"
+    },
+    {
+      "key": "sub_title_work_exp_required",
+      "value": "Work Experience Required"
+    },
+    {
+      "key": "label_gender",
+      "value": "Gender"
+    },
+    {
+      "key": "hint_salary",
+      "value": "Salary"
+    },
+    {
+      "key": "hint_min_salary",
+      "value": "Min Salary"
+    },
+    {
+      "key": "hint_max_salary",
+      "value": "Max Salary"
+    },
+    {
+      "key": "hint_salary_type",
+      "value": "Salary Type"
+    },
+    {
+      "key": "label_add_salary_range",
+      "value": "Add Salary Range"
+    },
+    {
+      "key": "title_add_job_description",
+      "value": "Job Description"
+    },
+    {
+      "key": "label_basic_info",
+      "value": "Basic Info"
+    },
+    {
+      "key": "label_this_section_not_editable",
+      "value": "This section is not editable."
+    },
+    {
+      "key": "label_job_requirements",
+      "value": "Job Requirements"
+    },
+    {
+      "key": "label_add_job_summary_optional",
+      "value": "Add Job Summary (optional)"
+    },
+    {
+      "key": "label_perks_benefits",
+      "value": "Perks & Benefits"
+    },
+    {
+      "key": "title_languages_required",
+      "value": "Languages Required"
+    },
+    {
+      "key": "hint_shifts",
+      "value": "Working Shifts"
+    },
+    {
+      "key": "hint_days",
+      "value": "Working Days"
+    },
+    {
+      "key": "label_edit_job",
+      "value": "Edit Job"
+    },
+    {
+      "key": "label_save",
+      "value": "Save"
+    },
+    {
+      "key": "label_remove_salary_range",
+      "value": "Remove Salary Range"
+    },
+    {
+      "key": "error_min_salary_cant_exceed",
+      "value": "Minimum Salary cannot exceed Maximum Salary!"
+    },
+    {
+      "key": "error_enter_salary",
+      "value": "Enter Salary"
+    },
+    {
+      "key": "error_min_salary",
+      "value": " Enter Min Salary"
+    },
+    {
+      "key": "error_enter_max_salary",
+      "value": "Enter Max Salary"
+    },
+    {
+      "key": "error_enter_salary_type",
+      "value": "Enter Salary Type"
+    },
+    {
+      "key": "error_select_5_skills",
+      "value": "Please select at least 5 skills to proceed further!"
+    },
+    {
+      "key": "label_looking_for_freshers",
+      "value": "I am looking for Freshers"
+    },
+    {
+      "key": "label_job_details",
+      "value": "Job Details"
+    },
+    {
+      "key": "hint_job_description",
+      "value": "Job Description"
+    },
+    {
+      "key": "error_enter_job_description",
+      "value": "Enter Job Description"
+    },
+    {
+      "key": "error_enter_job_requirement",
+      "value": "Enter Job Requirements"
+    }
+  ],
+  "verify_email": [
+    {
+      "key": "title_enter_otp",
+      "value": "Enter OTP"
+    },
+    {
+      "key": "label_otp_sent_to",
+      "value": "OTP sent to %1$s"
+    },
+    {
+      "key": "label_invalid_otp",
+      "value": "Invalid OTP"
+    },
+    {
+      "key": "label_resend_otp",
+      "value": "Resend OTP"
+    },
+    {
+      "key": "label_email_verified_success",
+      "value": "Email ID verified successfully"
+    },
+    {
+      "key": "label_email_verified_message",
+      "value": "Congratulations, You are now verified recruiter of Workex Family!"
+    },
+    {
+      "key": "error_enter_email",
+      "value": "Please enter your Email"
+    },
+    {
+      "key": "error_enter_valid_email",
+      "value": "Please enter valid email!"
+    },
+    {
+      "key": "message_auth_verification",
+      "value": "Verifying OTP…"
+    },
+    {
+      "key": "label_verified",
+      "value": "Verified"
+    }
+  ],
+  "profile_loading": [
+    {
+      "key": "label_loading_profile",
+      "value": "%1$s, Loading your profile…"
+    },
+    {
+      "key": "label_business_owner",
+      "value": "Business Account"
+    },
+    {
+      "key": "label_business_manager",
+      "value": "Manager Account"
+    },
+    {
+      "key": "label_business_staff",
+      "value": "Staff Account"
+    },
+    {
+      "key": "label_candidate_account",
+      "value": "Candidate Account"
+    },
+    {
+      "key": "error_no_other_profile",
+      "value": "No other profile found!"
+    },
+    {
+      "key": "label_business_owner_desc",
+      "value": "Post jobs for your business and manage attendance/payroll/teams of your business' staff"
+    },
+    {
+      "key": "label_business_manager_desc",
+      "value": "Manage attendance, leaves and payroll for staff reporting to you."
+    },
+    {
+      "key": "label_business_staff_desc",
+      "value": "Clock-in/clock-out, view real time salary, apply for leaves and get payslips."
+    },
+    {
+      "key": "label_candidate_account_desc",
+      "value": "To find jobs"
+    }
+  ],
+  "array_list": [
+    {
+      "key": "array_menu_recruiter",
+      "value": "Home|Candidates|Post Job|Plans|Account"
+    },
+    {
+      "key": "array_menu_employer",
+      "value": "Home|Feed|Staff|Hiring|Plans"
+    },
+    {
+      "key": "array_menu_staff",
+      "value": "Home|Attendance|Payment|Chat|Feeds"
+    },
+    {
+      "key": "array_menu_candidate",
+      "value": "My Jobs|Interviews|Career TV|Profile"
+    },
+    {
+      "key": "array_review_sortlist",
+      "value": "Helpfulness|Rating|Most recent"
+    },
+    {
+      "key": "array_languages",
+      "value": "English|Hindi|Bengali|Gujarati|Kannada|Malayalam|Marathi|Tamil|Telugu"
+    }
+  ]
+}

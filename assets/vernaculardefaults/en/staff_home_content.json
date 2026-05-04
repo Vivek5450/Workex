@@ -1,0 +1,1084 @@
+{
+  "common_data": [
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "Please check the internet connectivity!"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "Loading, please wait…"
+    },
+    {
+      "key": "error_no_data_found",
+      "value": "No Data Found!!"
+    },
+    {
+      "key": "error_no_chat_found",
+      "value": "No Chat Found!!"
+    }
+  ],
+  "array_pointers_candidate": [
+    {
+      "key": "pointer_0",
+      "value": "Verified Jobs & Recruiters"
+    },
+    {
+      "key": "pointer_1",
+      "value": "Connect with Recruiters directly"
+    },
+    {
+      "key": "pointer_2",
+      "value": "Get Hired in 24 Hours!"
+    }
+  ],
+  "array_pointers_employer": [
+    {
+      "key": "pointer_0",
+      "value": "Fast Hiring & Paperless Onboarding"
+    },
+    {
+      "key": "pointer_1",
+      "value": "Verified Attendance Tracking"
+    },
+    {
+      "key": "pointer_2",
+      "value": "Automated Payroll & Error-Free Compliance"
+    }
+  ],
+  "array_pointers_hire_staff": [
+    {
+      "key": "pointer_0",
+      "value": "Free Job Posting"
+    },
+    {
+      "key": "pointer_1",
+      "value": "Top-Ranked Talents"
+    },
+    {
+      "key": "pointer_2",
+      "value": "Seamless Application Tracking"
+    }
+  ],
+  "array_pointers_manage_staff": [
+    {
+      "key": "pointer_0",
+      "value": "Verified Attendance Tracking"
+    },
+    {
+      "key": "pointer_1",
+      "value": "Automated Payroll"
+    },
+    {
+      "key": "pointer_2",
+      "value": "Error-Free Compliance"
+    }
+  ],
+  "array_employer_onborading_manage_pointers": [
+    {
+      "key": "item_1",
+      "value": "Track attendance, manage leaves and monitor overtime of your staff.",
+      "desc": "https://storage.googleapis.com/nakula/ic_track.png"
+    },
+    {
+      "key": "item_2",
+      "value": "Easy & Accurate Payroll Processing with no compliance errors.",
+      "desc": "https://storage.googleapis.com/nakula/ic_auto_payroll.png"
+    },
+    {
+      "key": "item_3",
+      "value": "Monitor & Rate your Staff’s performance and ensure higher productivity.",
+      "desc": "https://storage.googleapis.com/nakula/ic_ats.png"
+    },
+    {
+      "key": "item_4",
+      "value": "Post a job and hire the best talents for your business right away!",
+      "desc": "https://storage.googleapis.com/nakula/ic_job_post.png"
+    }
+  ],
+  "array_employer_onborading_hire_pointers": [
+    {
+      "key": "item_1",
+      "value": "Post a Job for free and find staff for your business at lowest cost.",
+      "desc": "https://storage.googleapis.com/nakula/ic_job_post.png"
+    },
+    {
+      "key": "item_2",
+      "value": "Connect with 5 top-ranked candidates instantly for FREE!",
+      "desc": "https://storage.googleapis.com/nakula/ic_people.png"
+    },
+    {
+      "key": "item_3",
+      "value": "Connect with over more than 10 million qualified candidates on Workex.",
+      "desc": "https://storage.googleapis.com/nakula/ic_three_stars.png"
+    },
+    {
+      "key": "item_4",
+      "value": "Connect, Shortlist, Hire or Reject Candidates easily through our all-in-one ATS for free.",
+      "desc": "https://storage.googleapis.com/nakula/ic_ats.png"
+    }
+  ],
+  "role_selection": [
+    {
+      "key": "label_choose_your_role",
+      "value": "We're glad you're here!"
+    },
+    {
+      "key": "label_choose_your_role_desc",
+      "value": "Please select an action below"
+    },
+    {
+      "key": "label_hire_manage_title",
+      "value": "I am a Business"
+    },
+    {
+      "key": "label_hire_manage_sub_title",
+      "value": "Manage & Pay your Staff with Ease!"
+    },
+    {
+      "key": "label_hire_manage_button",
+      "value": "GET STARTED"
+    },
+    {
+      "key": "label_login_staff_button",
+      "value": "Login as staff"
+    },
+    {
+      "key": "label_find_job_title",
+      "value": "I am a Job Seeker"
+    },
+    {
+      "key": "label_find_job_sub_title",
+      "value": "Search from 4,50,000+ Active Jobs"
+    },
+    {
+      "key": "label_find_job_button",
+      "value": "FIND A JOB"
+    },
+    {
+      "key": "label_skip",
+      "value": "Skip >>"
+    },
+    {
+      "key": "label_new",
+      "value": "New"
+    },
+    {
+      "key": "button_decline",
+      "value": "Decline"
+    },
+    {
+      "key": "button_accept",
+      "value": "Accept"
+    },
+    {
+      "key": "label_profile_found_description",
+      "value": "You have below profiles existing on Workex. Please select one that you want to proceed with"
+    },
+    {
+      "key": "text_invitation_title",
+      "value": "Hey %1$s,"
+    },
+    {
+      "key": "text_invitation_sub_title",
+      "value": "%1$s has invited you to join them on Workex app, mark your attendance and track your payments as %2$s at %3$s"
+    },
+    {
+      "key": "label_business_account_tag",
+      "value": "Business account"
+    },
+    {
+      "key": "label_staff_account_tag",
+      "value": "Staff account"
+    },
+    {
+      "key": "label_business_account_sub_title",
+      "value": "* To Manage Staff"
+    },
+    {
+      "key": "label_staff_account_sub_title",
+      "value": "* To mark attendance & track payments"
+    },
+    {
+      "key": "label_role_and_company",
+      "value": "%1$s @ %2$s"
+    },
+    {
+      "key": "label_error_loading_roles",
+      "value": "No Roles Found!, Please retry"
+    },
+    {
+      "key": "label_add_staff_title",
+      "value": "Manage Staff"
+    },
+    {
+      "key": "text_add_staff_desc",
+      "value": "Effortless Staff Management"
+    },
+    {
+      "key": "button_add_staff",
+      "value": "GET STARTED"
+    },
+    {
+      "key": "label_post_a_job_descritpion",
+      "value": "Choose from over 10 Million Candidates!"
+    },
+    {
+      "key": "button_post_a_free_job",
+      "value": "POST A JOB"
+    },
+    {
+      "key": "label_hire_staff",
+      "value": "Hire Staff"
+    },
+    {
+      "key": "label_choose_your_role_in_employer",
+      "value": "Let's get started!"
+    },
+    {
+      "key": "user_blocked_message",
+      "value": "You have been blocked from Workex Application for violating our terms and conditions. Contact support team for further details."
+    },
+    {
+      "key": "user_blocked_title",
+      "value": "User Blocked!"
+    },
+    {
+      "key": "label_ok",
+      "value": "OK"
+    }
+  ],
+  "home": [
+    {
+      "key": "text_staff_welcome_title",
+      "value": "Hello %1$s, Welcome back"
+    },
+    {
+      "key": "text_staff_welcome_sub_title",
+      "value": "Working hard, yeah? Do not forget to Clock In/Out to get the correct and timely payments."
+    },
+    {
+      "key": "label_your_employment_details",
+      "value": "Your Employment Details"
+    },
+    {
+      "key": "label_current_employer",
+      "value": "Current Employer"
+    },
+    {
+      "key": "label_monthly_salary",
+      "value": "%1$s Salary"
+    },
+    {
+      "key": "label_joining_date",
+      "value": "Joining Date"
+    },
+    {
+      "key": "label_my_earnings_title",
+      "value": "My Earning"
+    },
+    {
+      "key": "label_crn",
+      "value": "CRN"
+    },
+    {
+      "key": "label_my_earnings_sub_title",
+      "value": "Earning details..."
+    },
+    {
+      "key": "label_total_amount",
+      "value": "Total Amount"
+    },
+    {
+      "key": "text_shift_timing",
+      "value": "Shift Timings [%1$s - %2$s]"
+    },
+    {
+      "key": "label_confirm_clock_out_title",
+      "value": "Clock Out?"
+    },
+    {
+      "key": "label_confirm_clock_out_body",
+      "value": "Are you sure you are done with today's shift? Once marked as clocked out cannot be changed"
+    },
+    {
+      "key": "button_confirm_clock_out",
+      "value": "Confirm Clock Out"
+    },
+    {
+      "key": "button_cancel_clock_out",
+      "value": "Cancel"
+    },
+    {
+      "key": "error_mark_attendance",
+      "value": "Could not mark your attendance! Please try again..."
+    },
+    {
+      "key": "label_add_staff",
+      "value": "Add Staff"
+    },
+    {
+      "key": "label_manage_staff",
+      "value": "Manage Staff"
+    },
+    {
+      "key": "label_post_a_job",
+      "value": "Post a Job"
+    },
+    {
+      "key": "label_add_staff_title",
+      "value": "Add & Manage Staff"
+    },
+    {
+      "key": "text_add_staff_desc",
+      "value": "Manage & Pay your Staff with ease!"
+    },
+    {
+      "key": "button_add_staff",
+      "value": "Add Staff"
+    },
+    {
+      "key": "label_manage_staff_description",
+      "value": "Manage & Pay your Staff with ease!"
+    },
+    {
+      "key": "label_post_a_job_descritpion",
+      "value": "Find your next employee in 24 hours!"
+    },
+    {
+      "key": "button_post_a_free_job",
+      "value": "POST FREE JOB"
+    },
+    {
+      "key": "button_post_a_job",
+      "value": "POST A JOB"
+    },
+    {
+      "key": "label_your_job_title",
+      "value": "Your Jobs"
+    },
+    {
+      "key": "label_your_job_sub_title",
+      "value": "See your posted jobs"
+    },
+    {
+      "key": "label_view_reports",
+      "value": "Reports"
+    },
+    {
+      "key": "label_view_reports_sub_title",
+      "value": "Download Attendance, Compliance & Salary Reports"
+    },
+    {
+      "key": "label_how_workex_works_video_title",
+      "value": "See how Workex Works"
+    },
+    {
+      "key": "label_how_workex_works_video_description",
+      "value": "Watch out this video to know how Workex works"
+    },
+    {
+      "key": "label_how_workex_works_video_button",
+      "value": "See how Workex works"
+    },
+    {
+      "key": "label_rupee_salary",
+      "value": "₹ %1$s"
+    },
+    {
+      "key": "text_no_attendance_config_found",
+      "value": "You can mark your attendance from %1$s"
+    },
+    {
+      "key": "label_how_workex_works_staff_video_description",
+      "value": "Keep track of your salary, manage your attendance, leaves, overtime and more."
+    },
+    {
+      "key": "button_clock_in",
+      "value": "Clock In"
+    },
+    {
+      "key": "button_clock_out",
+      "value": "Clock Out"
+    },
+    {
+      "key": "label_manager_marked_absent",
+      "value": "* Manager has marked you as absent."
+    },
+    {
+      "key": "label_error_mark_attendance",
+      "value": "Could not mark your attendance!"
+    },
+    {
+      "key": "label_no_attendance_config_created",
+      "value": "You can mark your attendance from %1$s"
+    },
+    {
+      "key": "label_on_leave_full_paid",
+      "value": "On Leave (Full Paid)"
+    },
+    {
+      "key": "label_on_leave_half_day",
+      "value": "On Leave (Half Day)"
+    },
+    {
+      "key": "label_weekly_off",
+      "value": "Weekly Off"
+    },
+    {
+      "key": "label_on_leave_unpaid",
+      "value": "On Leave (UnPaid)"
+    },
+    {
+      "key": "label_pending_requests",
+      "value": "PENDING REQUESTS"
+    },
+    {
+      "key": "label_pending_request_desc",
+      "value": "%1$s Request awaiting your response"
+    },
+    {
+      "key": "label_pending_requests_desc",
+      "value": "%1$s Requests awaiting your response"
+    },
+    {
+      "key": "button_see_details",
+      "value": "See Details"
+    },
+    {
+      "key": "label_last_working_date",
+      "value": "Last Working Date"
+    },
+    {
+      "key": "label_last_working_day_in_org",
+      "value": "Your Last working day in this Organization is %1$s"
+    },
+    {
+      "key": "label_my_leave_title",
+      "value": "My Leave"
+    },
+    {
+      "key": "label_my_leave_sub_title",
+      "value": "Apply for leave and leave history…"
+    },
+    {
+      "key": "label_my_shift_title",
+      "value": "My Shift"
+    },
+    {
+      "key": "label_my_shift_sub_title",
+      "value": "View your current & upcoming shifts"
+    },
+    {
+      "key": "error_loading_video",
+      "value": "Could not load video! Please try again..."
+    },
+    {
+      "key": "label_important_tag",
+      "value": "IMPORTANT"
+    },
+    {
+      "key": "label_your_cin_number",
+      "value": "Your CIN Number for login"
+    },
+    {
+      "key": "label_photos_under_verification",
+      "value": "Photos under verification"
+    },
+    {
+      "key": "label_register_face",
+      "value": "Register your selfie"
+    },
+    {
+      "key": "label_button_text_pending",
+      "value": "Pending"
+    },
+    {
+      "key": "label_button_register_selfie",
+      "value": "Register Selfie Now"
+    },
+    {
+      "key": "label_register_selfie_desc",
+      "value": "Selfie needs to be added for attendance to work."
+    },
+    {
+      "key": "label_pending_selfie_verification_desc",
+      "value": "You will be notified once its been verified. Till then you wont be able to clock in."
+    },
+    {
+      "key": "label_company_address_missing_title",
+      "value": "Company Address Missing..!"
+    },
+    {
+      "key": "label_company_address_missing_desc",
+      "value": "Please update your company address to enjoy the full functionality of the app."
+    },
+    {
+      "key": "label_adjustment_approved",
+      "value": "Adjustment Approved"
+    },
+    {
+      "key": "label_title_out_of_restricted_location",
+      "value": "Out of restricted location!"
+    },
+    {
+      "key": "label_desc_out_of_restricted_location",
+      "value": "Your attendance requires the manager’s approval as you’re not within your attendance location!"
+    },
+    {
+      "key": "label_button_out_of_restricted_location",
+      "value": "Okay"
+    },
+    {
+      "key": "error_contact_manager",
+      "value": "Your profile is incomplete, please inform your manager to contact our support team!"
+    }
+  ],
+  "intermediate_login": [
+    {
+      "key": "label_choose_your_role",
+      "value": "What would you like to do?"
+    },
+    {
+      "key": "label_hire_manage_title",
+      "value": "Are you looking to hire & manage people?"
+    },
+    {
+      "key": "label_hire_manage_sub_title",
+      "value": "You can create a new business account with us."
+    },
+    {
+      "key": "label_hire_manage_button",
+      "value": "Hire & Manage"
+    },
+    {
+      "key": "label_login_staff_button",
+      "value": "Login as Staff"
+    },
+    {
+      "key": "label_find_job_title",
+      "value": "Are you looking for jobs?"
+    },
+    {
+      "key": "label_find_job_sub_title",
+      "value": "You can create a new candidate account with us."
+    },
+    {
+      "key": "label_find_job_button",
+      "value": "FIND A JOB"
+    },
+    {
+      "key": "label_skip",
+      "value": "Skip"
+    },
+    {
+      "key": "label_new",
+      "value": "NEW"
+    },
+    {
+      "key": "button_decline",
+      "value": "Decline"
+    },
+    {
+      "key": "button_accept",
+      "value": "Accept"
+    },
+    {
+      "key": "button_reject",
+      "value": "Reject"
+    },
+    {
+      "key": "label_profile_manager_found_count",
+      "value": "%1$s business account found"
+    },
+    {
+      "key": "label_profile_staff_found_count",
+      "value": "%1$s staff account found"
+    },
+    {
+      "key": "label_profile_both_found_count",
+      "value": "%1$s existing profiles on Workex"
+    },
+    {
+      "key": "label_profile_found_description",
+      "value": "You have below profiles existing on Workex. Please select one that you want to proceed with"
+    },
+    {
+      "key": "text_invitation_title",
+      "value": "Hey %1$s,"
+    },
+    {
+      "key": "text_invitation_sub_title",
+      "value": "%1$s has invited you to join them on Workex app, mark your attendance and track your payments as %2$s at %3$s"
+    },
+    {
+      "key": "label_business_account_tag",
+      "value": "BUSINESS ACCOUNT"
+    },
+    {
+      "key": "label_staff_account_tag",
+      "value": "STAFF ACCOUNT"
+    },
+    {
+      "key": "label_business_account_sub_title",
+      "value": "* To Manage Staff"
+    },
+    {
+      "key": "label_staff_account_sub_title",
+      "value": "* To mark attendance & track payments"
+    },
+    {
+      "key": "label_role_and_company",
+      "value": "%1$s @ %2$s"
+    },
+    {
+      "key": "label_error_loading_roles",
+      "value": "No Roles Found!, Please retry"
+    },
+    {
+      "key": "label_add_staff_title",
+      "value": "Manage Staff"
+    },
+    {
+      "key": "text_add_staff_desc",
+      "value": "<![CDATA[&#8226; Automatic payroll calculation<br/>&#8226; Manage attendance, leaves and overtimes<br/>&#8226; Seamless employee performance tracking]]>"
+    },
+    {
+      "key": "button_add_staff",
+      "value": "ADD A STAFF"
+    },
+    {
+      "key": "label_post_a_job_descritpion",
+      "value": "<![CDATA[&#8226; Post your first job for free<br/>&#8226; Get applicants with the right skills & experience<br/>&#8226; Interview & Hire the best talent for your Business]]>"
+    },
+    {
+      "key": "button_post_a_free_job",
+      "value": "POST A FREE JOB"
+    },
+    {
+      "key": "label_hire_staff",
+      "value": "Hire Staff"
+    },
+    {
+      "key": "label_manager_account_tag",
+      "value": "Manager"
+    },
+    {
+      "key": "label_login_manager_button",
+      "value": "Login as Manager"
+    },
+    {
+      "key": "label_manager_account_sub_title",
+      "value": "* To manage attendance / payroll of your team"
+    },
+    {
+      "key": "label_we_are_glad",
+      "value": "We are glad you are here let’s get started"
+    },
+    {
+      "key": "label_added_as_staff",
+      "value": "You have been added as a staff"
+    },
+    {
+      "key": "label_please_read",
+      "value": "Please read the info carefully and proceed"
+    }
+  ],
+  "recruiter_new_look": [
+    {
+      "key": "title_new_app_look",
+      "value": "App new look is here!"
+    },
+    {
+      "key": "label_new_app_look_desc",
+      "value": "We have added some new features to our app"
+    },
+    {
+      "key": "label_new_app_look_detail",
+      "value": "<![CDATA[&#8226; Automatic payroll calculation<br/>&#8226; Manage attendance, leaves and overtimes<br/>&#8226; Seamless employee performance tracking]]>"
+    },
+    {
+      "key": "label_learn_more",
+      "value": "You can still post jobs, call candidates, manage applications and do hiring. Learn how below"
+    },
+    {
+      "key": "title_see_how_works",
+      "value": "See how hiring works"
+    },
+    {
+      "key": "label_see_how_works_desc",
+      "value": "Know everything you'll need to hire your staff."
+    },
+    {
+      "key": "button_see_how_works",
+      "value": "See how hiring works"
+    },
+    {
+      "key": "label_continue_hiring",
+      "value": "Continue Hiring"
+    },
+    {
+      "key": "label_continue_hiring_desc",
+      "value": "Post Jobs & fulfill your hiring needs."
+    },
+    {
+      "key": "label_manage_staff",
+      "value": "Manage Staff"
+    },
+    {
+      "key": "label_manage_staff_desc",
+      "value": "Automated Payroll & Staff Management"
+    },
+    {
+      "key": "banner_app_update",
+      "value": "https://storage.googleapis.com/nakula/banner_app_update.webp"
+    },
+    {
+      "key": "title_staff_invitation",
+      "value": "Invitation to join company"
+    },
+    {
+      "key": "title_staff_invitation_info",
+      "value": "You will need to log out and login again to accept the invitation."
+    },
+    {
+      "key": "button_logout_and_join",
+      "value": "Logout & Join"
+    },
+    {
+      "key": "text_invitation_title",
+      "value": "Hey %1$s,"
+    },
+    {
+      "key": "text_invitation_sub_title",
+      "value": "%1$s has invited you to join them on Workex app, mark your attendance and track your payments as %2$s at %3$s"
+    },
+    {
+      "key": "message_signing_out",
+      "value": "Logging Out.."
+    },
+    {
+      "key": "error_could_not_signout",
+      "value": "Could Not Logout"
+    },
+    {
+      "key": "button_logout_and_search_jobs",
+      "value": "Logout and Search Jobs"
+    },
+    {
+      "key": "title_staff_exit_dialog",
+      "value": "Looking for new Job?"
+    },
+    {
+      "key": "text_exit_view_title",
+      "value": "Hey %1$s,"
+    },
+    {
+      "key": "title_staff_exit_view_info",
+      "value": "Looking for new Job?"
+    },
+    {
+      "key": "title_staff_exit_view_sub_info",
+      "value": "You will need to log out and login again as Candidate to search and Apply on your dream jobs."
+    },
+    {
+      "key": "text_staff_exit_description",
+      "value": "You will be able to search for your dream job after your full and final settlement date %1$s is over. You will still be able to access your payslips in your candidate profile."
+    }
+  ],
+  "my_feed": [
+    {
+      "key": "label_no_feed",
+      "value": "No Feeds found"
+    },
+    {
+      "key": "label_new_feed",
+      "value": "%1$d new feed"
+    },
+    {
+      "key": "label_pending_requests",
+      "value": "PENDING REQUESTS"
+    },
+    {
+      "key": "label_pending_request_desc",
+      "value": "%1$s Request awaiting your response"
+    },
+    {
+      "key": "label_pending_requests_desc",
+      "value": "%1$s Requests awaiting your response"
+    },
+    {
+      "key": "button_see_details",
+      "value": "See Details"
+    }
+  ],
+  "payroll": [
+    {
+      "key": "label_search_for_staff",
+      "value": "Search for Staff"
+    },
+    {
+      "key": "label_no_payroll_data",
+      "value": "No Payroll Data Found!"
+    },
+    {
+      "key": "label_unpaid_salary",
+      "value": "Total unpaid salary"
+    },
+    {
+      "key": "label_paid",
+      "value": "Paid"
+    },
+    {
+      "key": "button_mark_as_paid",
+      "value": "Mark as Paid"
+    },
+    {
+      "key": "label_total_salary",
+      "value": "Total Salary %1$s"
+    },
+    {
+      "key": "label_total_monthly_salary",
+      "value": "Total Monthly Salary %1$s"
+    },
+    {
+      "key": "label_total_weekly_salary",
+      "value": "Total Weekly Salary %1$s"
+    },
+    {
+      "key": "label_total_daily_salary",
+      "value": "Total Daily Salary %1$s"
+    },
+    {
+      "key": "label_mark_as_paid_after",
+      "value": "* You can mark the salary as paid only after %1$s as it is %2$s"
+    },
+    {
+      "key": "label_payout_title",
+      "value": "Payout"
+    },
+    {
+      "key": "label_pending",
+      "value": "Pending"
+    },
+    {
+      "key": "label_received_on",
+      "value": "Salary Received on %1$s"
+    },
+    {
+      "key": "label_paid_on",
+      "value": "Paid On %1$s"
+    },
+    {
+      "key": "label_salary_received",
+      "value": "Salary Received"
+    },
+    {
+      "key": "label_salary_paid",
+      "value": "Paid"
+    },
+    {
+      "key": "label_salary_breakdown",
+      "value": "Salary Breakdown"
+    },
+    {
+      "key": "label_total",
+      "value": "Total"
+    },
+    {
+      "key": "label_rupees",
+      "value": "Rs %1$s"
+    },
+    {
+      "key": "label_select_year",
+      "value": "Select Year"
+    },
+    {
+      "key": "label_select_year_and_month",
+      "value": "Select Year and Month"
+    },
+    {
+      "key": "label_error_staff_managed_from_year",
+      "value": "Staff is managed from this year!"
+    },
+    {
+      "key": "label_error_staff_managed_from_month",
+      "value": "Staff is managed from this month!"
+    },
+    {
+      "key": "label_error_you_managed_from_year",
+      "value": "You are being managed from this year!"
+    },
+    {
+      "key": "label_error_you_managed_from_month",
+      "value": "You are being managed from this month!"
+    },
+    {
+      "key": "label_salary_marked_as_paid",
+      "value": "Salary Marked as Paid"
+    },
+    {
+      "key": "error_could_mark_salary_as_paid",
+      "value": "Could not mark salary as paid!"
+    },
+    {
+      "key": "label_marking_salary_as_paid",
+      "value": "Marking salary as paid"
+    },
+    {
+      "key": "label_mark_salary_as_paid_confirm_title",
+      "value": "Mark salary as paid?"
+    },
+    {
+      "key": "label_mark_salary_as_paid_confirm_body",
+      "value": "Are you sure you want to mark salary as paid for this selected period?"
+    },
+    {
+      "key": "label_error_cannot_select_future_date",
+      "value": "You can't select a future date"
+    },
+    {
+      "key": "title_my_payments",
+      "value": "My Payments"
+    },
+    {
+      "key": "title_manage_staff",
+      "value": "Manage Staff"
+    },
+    {
+      "key": "label_payslip_details",
+      "value": "Payslip Details"
+    },
+    {
+      "key": "label_rupee_salary",
+      "value": "₹ %1$s"
+    },
+    {
+      "key": "label_salary_history_title",
+      "value": "Salary History"
+    },
+    {
+      "key": "label_no_revised_salary_data",
+      "value": "No Salary revised data found.."
+    },
+    {
+      "key": "label_salary_revised_on",
+      "value": "Salary Revised On %1$s"
+    },
+    {
+      "key": "label_ctc",
+      "value": "CTC"
+    },
+    {
+      "key": "label_in_hand",
+      "value": "In-Hand"
+    },
+    {
+      "key": "label_button_view_details",
+      "value": "View Details"
+    },
+    {
+      "key": "label_components",
+      "value": "Components"
+    },
+    {
+      "key": "label_amount",
+      "value": "Amount"
+    },
+    {
+      "key": "label_reached_limit_title",
+      "value": "You have reached the total staff limit"
+    },
+    {
+      "key": "label_reached_limit_desc",
+      "value": "To add and manage more staff, please upgrade your plan"
+    },
+    {
+      "key": "label_limit_card_count_text",
+      "value": "%1$d+ Employee's"
+    },
+    {
+      "key": "label_limit_card_desc",
+      "value": "<![CDATA[To view more staff renew your subscription. <font color=\"#4884FF\" size=\"16\"><b>Renew Plan</b></font>]]>"
+    }
+  ],
+  "employer_onboarding_intro": [
+    {
+      "key": "title_manage_staff",
+      "value": "A single & intuitive platform for effortless staff management!"
+    },
+    {
+      "key": "button_add_staff",
+      "value": "ADD YOUR FIRST STAFF"
+    },
+    {
+      "key": "title_hire_staff",
+      "value": "The best platform to hire the right candidates"
+    },
+    {
+      "key": "button_post_job",
+      "value": "POST A FREE JOB"
+    }
+  ],
+  "business_account": [
+    {
+      "key": "label_your_business_accounts",
+      "value": "Your Business Accounts"
+    },
+    {
+      "key": "label_button_text_create_business_account",
+      "value": "+ CREATE BUSINESS ACCOUNT"
+    },
+    {
+      "key": "title_create_business_info",
+      "value": "If you have your own business for which you would like to do the following, please create an account by clicking below."
+    },
+    {
+      "key": "message_switching_to_business",
+      "value": "Switching to business view…"
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_switch_to_desc",
+      "value": "You will be logged out from your current account."
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No"
+    },
+    {
+      "key": "message_creating_account",
+      "value": "Creating your business account…"
+    },
+    {
+      "key": "error_create_account",
+      "value": "Could not create account, Please try again!"
+    },
+    {
+      "key": "label_create_business_message",
+      "value": "You want to create business account?"
+    },
+    {
+      "key": "button_create",
+      "value": "Create"
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "text_business_location",
+      "value": "%1$s, %2$s"
+    }
+  ]
+}

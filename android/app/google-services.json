@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "358066907449",
+    "firebase_url": "https://workexjobapp.firebaseio.com",
+    "project_id": "workexjobapp",
+    "storage_bucket": "workexjobapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358066907449:android:400f2ac3eafb33b0",
+        "android_client_info": {
+          "package_name": "com.workexjobapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358066907449-5enjbfff9gu76q795injsisqr8el0o92.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.workexjobapp",
+            "certificate_hash": "d135df258eefa8bcdc670cf87066ced63b9031ce"
+          }
+        },
+        {
+          "client_id": "358066907449-8sf18sjt030uss48na3phjev3d8lv3eo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.workexjobapp",
+            "certificate_hash": "934accdecb6052f8f9832aea6dfa2f3be5967357"
+          }
+        },
+        {
+          "client_id": "358066907449-9f203ff8efl5390e3t7huqcnbp9lidq3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.workexjobapp",
+            "certificate_hash": "01db4047b2c6b44235115f51ec627fac42bfd106"
+          }
+        },
+        {
+          "client_id": "358066907449-ddt5in5i33rrbauaaellvhgq0343fh8s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.workexjobapp",
+            "certificate_hash": "141269d243aa998aee96557f5354c925b261ca4e"
+          }
+        },
+        {
+          "client_id": "358066907449-k50qkhnhtm3ks2qfo7b40tuaa7lih51r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.workexjobapp",
+            "certificate_hash": "8fd03fd90b45ed05f0f499107573e5a775d0b12e"
+          }
+        },
+        {
+          "client_id": "358066907449-60ismmh92vtjcnt13mgf3m6ql99hlmeh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMwvgU9lVQWrxkUWQOlyc7BslTJbkLCCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358066907449-60ismmh92vtjcnt13mgf3m6ql99hlmeh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "358066907449-95om833frtd1vbgjdid6p8i6sht24pp8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.workexjobiosapp.prod"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

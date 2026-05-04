@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:android="http://schemas.android.com/apk/res/android" width="18" height="18" viewBox="0 0 18 18">
+<path d="M3.9167,5.25L14.0833,5.25A1.6667,1.6667 0,0 1,15.75 6.9167L15.75,13.3333A1.6667,1.6667 0,0 1,14.0833 15L3.9167,15A1.6667,1.6667 0,0 1,2.25 13.3333L2.25,6.9167A1.6667,1.6667 0,0 1,3.9167 5.25z" strokeLineJoin="round" stroke-width="1.2" fill="#00000000" stroke="#597E8D" fill-rule="evenOdd" strokeLineCap="round"/>
+	<path d="M6,5.25L6,3.75C6,2.9216 6.6716,2.25 7.5,2.25L10.5,2.25C11.3284,2.25 12,2.9216 12,3.75L12,5.25" strokeLineJoin="round" stroke-width="1.2" fill="#00000000" stroke="#597E8D" fill-rule="evenOdd" strokeLineCap="round"/>
+	<path d="M9,9L9,9.0075" strokeLineJoin="round" stroke-width="1.2" fill="#00000000" stroke="#597E8D" fill-rule="evenOdd" strokeLineCap="round"/>
+	<path d="M2.25,9.75C6.4957,11.8894 11.5043,11.8894 15.75,9.75" strokeLineJoin="round" stroke-width="1.2" fill="#00000000" stroke="#597E8D" fill-rule="evenOdd" strokeLineCap="round"/>
+</svg>

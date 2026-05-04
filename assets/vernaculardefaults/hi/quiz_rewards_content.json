@@ -1,0 +1,829 @@
+{
+  "common_data": [
+    {
+      "key": "generic_error_message",
+      "value": "कोई गड़बड़ हो गयी! कृपया पुन: प्रयास करें।"
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "इंटरनेट कनेक्टिविटी की जांच करें!"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "लोड हो रहा है, कृपया प्रतीक्षा करें…"
+    }
+  ],
+  "hiring_rewards": [
+    {
+      "key": "label_my_rewards",
+      "value": "आप नियुक्त करें! आप कमाएं!"
+    },
+    {
+      "key": "label_hi_user",
+      "value": "कमाए हुए"
+    },
+    {
+      "key": "label_rewards_count",
+      "value": "%1$d क्रेडिट्स"
+    },
+    {
+      "key": "label_rewards_sub_title",
+      "value": "अब तक!"
+    },
+    {
+      "key": "label_how_rewards_works",
+      "value": "रिवार्ड्स कैसे काम करता है"
+    },
+    {
+      "key": "video_how_rewards_works",
+      "value": "https://www.youtube.com/watch?v=D7jpuKV3n78",
+      "type": "VIDEO",
+      "ui_meta": {
+        "image_url": "https://storage.googleapis.com/nakula/hiring-rewards/thumb_how_rewards_work.png",
+        "video_url": "https://www.youtube.com/watch?v=D7jpuKV3n78"
+      }
+    },
+    {
+      "key": "label_rewards_rules_title",
+      "value": "हर नियुक्ति पे आपको 250 के क्रेडिट मिलेंगे।"
+    },
+    {
+      "key": "label_rewards_rules_sub_title",
+      "value": "यहां देखिए यह कैसे काम करता है।"
+    },
+    {
+      "key": "button_invite_friends",
+      "value": "मित्रों को आमंत्रित करें।"
+    },
+    {
+      "key": "invite_friends_share",
+      "value": "%1$s ने आपको Workex एप्लीकेशन के माध्यम से Rs 250 क्रेडिट कमाने के लिए आमंत्रित किया है। अपना रिवॉर्ड पाने के लिए यहाँ क्लिक करें - - https://z2y3u.app.goo.gl/SyDZ"
+    },
+    {
+      "key": "button_claim_rewards",
+      "value": "अपने 250 क्लेम करें!"
+    },
+    {
+      "key": "button_claim_more_rewards",
+      "value": "और रिवॉर्ड का क्लेम करें।"
+    },
+    {
+      "key": "label_step_1",
+      "value": "Claim Hiring ' पे क्लिक करें और उस नौकरी का चयन करें जिसपे आपको रिवॉर्ड क्लेम करना है।"
+    },
+    {
+      "key": "label_step_2",
+      "value": "चयन कि गयी नौकरी के उम्मीदवार कि सूची में से अपनी नियुक्ति का चयन करें।"
+    },
+    {
+      "key": "label_step_3",
+      "value": "आपको नियुक्ति का प्रमाण देना पड़ेगा (optional )"
+    },
+    {
+      "key": "label_step_4",
+      "value": "आप अपना रिवॉर्ड क्लेम करने के लिए तैयार हैं।"
+    },
+    {
+      "key": "title_what_are_rewards",
+      "value": "हायरिंग रिवार्ड्स क्या हैं?"
+    },
+    {
+      "key": "text_rewards_rules",
+      "value": "- Workex रिवार्ड्स हमारे द्वारा चलाये गए रिवॉर्ड प्रोग्राम में जीते जाने वाले Workex वॉलेट के क्रेडिट्स हैं। <>- इन क्रेडिट्स का इस्तेमाल केवल और उम्मीदवारों को अनलॉक करने में किया जा सकता है पर नौकरी को लाइव रखने में नहीं। <>- इस प्रोग्राम से जीते गए क्रेडिट्स जीतने की तारीख से सिर्फ एक महीने तक ही वैध हैं। <>- ये रिवॉर्ड सिर्फ 29th Feb 2020 के बाद डाली गयी नौकरियों पे ही क्लेम करा जा सकता है। <>- मार्क की जाने वाली नियुक्तियों के प्रमाण के लिए डॉक्यूमेंट अपलोड करना अच्छा रहेगा और इससे क्लेम का वेरिफिकेशन भी तेज़ी से हो पाएगा। <>- यह रिवॉर्ड प्रोग्राम 31 December 2020 तक वैध है। आज ही अपनी नियुक्तियों को चुनें।"
+    },
+    {
+      "key": "button_got_it",
+      "value": "ठीक है, समझ आ गया"
+    },
+    {
+      "key": "label_select_candidate",
+      "value": "उम्मीदवार का चयन करें"
+    },
+    {
+      "key": "hint_search_candidate",
+      "value": "उम्मीदवार खोजें"
+    },
+    {
+      "key": "button_upload_documents",
+      "value": "डॉक्यूमेंट अपलोड करें"
+    },
+    {
+      "key": "label_no_candidates",
+      "value": "कोई उम्मीदवार नहीं मिला!"
+    },
+    {
+      "key": "title_upload_document",
+      "value": "डॉक्यूमेंट अपलोड करें"
+    },
+    {
+      "key": "label_submit",
+      "value": "सबमिट करें"
+    },
+    {
+      "key": "label_final_steps",
+      "value": "बस एक आखिरी पड़ाव और फिर ये 250 क्रेडिट्स आपके होंगे"
+    },
+    {
+      "key": "sub_label_final_steps",
+      "value": "दिए गए ऑफर लेटर या नियुक्ति से सम्बंधित अन्य किसी डॉक्यूमेंट को अपलोड करें"
+    },
+    {
+      "key": "label_claim_rewards",
+      "value": "रिवॉर्ड क्लेम करें"
+    },
+    {
+      "key": "label_job_selection_title",
+      "value": "नियुक्ति हो गयी? अब कमाने का समय आ गया।"
+    },
+    {
+      "key": "label_job_selection_sub_title",
+      "value": "हर नियुक्ति पे 250 क्रेडिट्स कमाने के लिए जारी रखिये।"
+    },
+    {
+      "key": "label_choose_job",
+      "value": "जिस नौकरी पे रिवॉर्ड क्लेम करने हैं उसका चयन करें।"
+    },
+    {
+      "key": "warning_rewards_not_avaiale_for_job",
+      "value": "इस नौकरी पे आप इस प्रोग्राम के तहत रिवॉर्ड क्लेम नहीं कर सकते हैं।"
+    },
+    {
+      "key": "label_claim_rewards_success",
+      "value": "आपका रिवॉर्ड क्लेम सबमिट हो गया है।"
+    },
+    {
+      "key": "label_claim_rewards_info",
+      "value": "क्लेम सबमिट करने के लिए आपका धन्यवाद। आपका क्लेम वेरीफाई होते ही आपके अकाउंट में %1$d क्रेडिट्स डाल दिए जाएंगे।"
+    },
+    {
+      "key": "label_claim_rewards_failed",
+      "value": "रिवॉर्ड क्लेम विफल रहा। सपोर्ट टीम से संपर्क करें।"
+    },
+    {
+      "key": "label_credit_claimed",
+      "value": "क्रेडिट क्लेम हो गया।"
+    },
+    {
+      "key": "label_upload_document",
+      "value": "डॉक्यूमेंट अपलोड करें।"
+    },
+    {
+      "key": "label_upload_document",
+      "value": "डॉक्यूमेंट व्यू करें"
+    },
+    {
+      "key": "label_upload_document",
+      "value": "डॉक्यूमेंट हटाएँ"
+    }
+  ],
+  "candidate_learn": [
+    {
+      "key": "label_view_all",
+      "value": "<![CDATA[सारे देखें>]]>"
+    },
+    {
+      "key": "message_best_job_hunting",
+      "value": "नौकरी खोजने, नियुक्ति करने और पर्सनालिटी की बेस्ट टिप्स"
+    },
+    {
+      "key": "title_learn",
+      "value": "सीखें"
+    },
+    {
+      "key": "title_career_tv",
+      "value": "कैरियर टीवी"
+    },
+    {
+      "key": "label_hi_name",
+      "value": "Hi, %1$s!"
+    },
+    {
+      "key": "label_learn_question",
+      "value": "आज आप क्या सीखना चाहेंगे?"
+    },
+    {
+      "key": "label_challenge_of_the_week",
+      "value": "सप्ताह के चैलेंज"
+    },
+    {
+      "key": "label_see_all",
+      "value": "सारे देखें"
+    },
+    {
+      "key": "error_no_topic_found",
+      "value": "विषय लोड करने में असमर्थ!"
+    },
+    {
+      "key": "label_course_count",
+      "value": "%1$d पाठ्यक्रम"
+    },
+    {
+      "key": "label_view_count",
+      "value": "%1$d व्यूज"
+    },
+    {
+      "key": "label_like_count",
+      "value": "%1$d लाइक्स"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा विषय को शेयर कर रहे हैं...."
+    },
+    {
+      "key": "label_new",
+      "value": "नए"
+    }
+  ],
+  "topic_detail": [
+    {
+      "key": "label_likes",
+      "value": "लाइक्स "
+    },
+    {
+      "key": "label_views",
+      "value": "व्यूज"
+    },
+    {
+      "key": "label_shares",
+      "value": "शेयर्स"
+    },
+    {
+      "key": "label_video_blog_count",
+      "value": "%1$d वीडियो और ब्लॉग"
+    },
+    {
+      "key": "label_new",
+      "value": "नए"
+    },
+    {
+      "key": "error_no_blog_found",
+      "value": "ब्लॉग लोड करने में असमर्थ!"
+    },
+    {
+      "key": "message_sharing_topic",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा विषय को शेयर कर रहे हैं...."
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा ब्लॉग को शेयर कर रहे हैं...."
+    }
+  ],
+  "video_blog_detail": [
+    {
+      "key": "label_like",
+      "value": "लाइक करें"
+    },
+    {
+      "key": "label_unlike",
+      "value": "%1$d लाइक्स"
+    },
+    {
+      "key": "label_share",
+      "value": "शेयर करें"
+    },
+    {
+      "key": "label_related_course",
+      "value": "संबंधित कोर्स"
+    },
+    {
+      "key": "error_youtube_player",
+      "value": "यूट्यूब प्लेयर शुरू करने में कोई एरर आ गया (%1$s)"
+    },
+    {
+      "key": "message_sharing_blog",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा ब्लॉग को शेयर कर रहे हैं...."
+    },
+    {
+      "key": "label_by_author_channel",
+      "value": "%1$s तक"
+    }
+  ],
+  "quiz_detail": [
+    {
+      "key": "label_count_question",
+      "value": "%1$d प्रश्न"
+    },
+    {
+      "key": "label_quiz_duration",
+      "value": "%1$d मिनट"
+    },
+    {
+      "key": "message_sharing_quiz",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा क्विज को शेयर कर रहे हैं...."
+    }
+  ],
+  "quiz_detail_play": [
+    {
+      "key": "label_quiz_taken_count",
+      "value": "%1$d ने इस क्विज को अब तक लिया"
+    },
+    {
+      "key": "label_quiz_question_completed",
+      "value": "प्रश्न पूरा हो गया"
+    },
+    {
+      "key": "button_quiz_play",
+      "value": "क्विज शुरू करें"
+    }
+  ],
+  "quiz_detail_play_again": [
+    {
+      "key": "label_your_last_score",
+      "value": "आपका पिछला स्कोर"
+    },
+    {
+      "key": "label_score_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "label_quiz_message_positive_percentile",
+      "value": "आपने Workex प्लेयर्स से %1$d बेहतर प्रदर्शन किया ।"
+    },
+    {
+      "key": "label_quiz_message_negative_percentile",
+      "value": "आपने Workex प्लेयर्स से %1$d बेहतर प्रदर्शन किया ।"
+    },
+    {
+      "key": "button_quiz_share",
+      "value": "रिजल्ट शेयर करें"
+    },
+    {
+      "key": "button_quiz_play_next",
+      "value": "अगला क्विज खेलें"
+    },
+    {
+      "key": "message_sharing_quiz",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा क्विज को शेयर कर रहे हैं...."
+    }
+  ],
+  "quiz_detail_play_wait": [
+    {
+      "key": "label_your_last_score",
+      "value": "आपका पिछला स्कोर"
+    },
+    {
+      "key": "label_score_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "label_quiz_message_negative_percentile",
+      "value": "आपने Workex प्लेयर्स से %1$d बेहतर प्रदर्शन किया ।"
+    },
+    {
+      "key": "label_day",
+      "value": "दिन"
+    },
+    {
+      "key": "button_quiz_wait",
+      "value": "%1$s में फिर से खेलें"
+    },
+    {
+      "key": "button_quiz_again",
+      "value": "फिर से चालू करें"
+    }
+  ],
+  "quiz_play": [
+    {
+      "key": "label_quiz_timer",
+      "value": "%1$s:%2$s"
+    },
+    {
+      "key": "button_back",
+      "value": "वापस जाएं"
+    },
+    {
+      "key": "button_next",
+      "value": "आगे बढ़ें"
+    },
+    {
+      "key": "button_verify",
+      "value": "वेरीफाई करें"
+    },
+    {
+      "key": "button_submit",
+      "value": "सबमिट करें"
+    },
+    {
+      "key": "error_no_question_found",
+      "value": "क्षमा करें, हम आपके लिए कोई भी प्रश्न नहीं खोज पाए!"
+    },
+    {
+      "key": "error_question_not_load",
+      "value": "प्रश्न लोड नहीं हो सके!"
+    },
+    {
+      "key": "message_fetching_question_list",
+      "value": "सवाल ला रहे हैं ..."
+    },
+    {
+      "key": "message_publishing_result",
+      "value": "परिणाम निकाल रहे हैं ..."
+    },
+    {
+      "key": "label_are_you_sure",
+      "value": "क्या आप निश्चित हैं?"
+    },
+    {
+      "key": "message_quiz_quit",
+      "value": "यदि आप अभी एग्जिट करते हैं तो आपकी साड़ी प्रोग्रेस खो जाएगी, क्या आप अभी भी क्विट करना चाहते हैं?"
+    },
+    {
+      "key": "button_yes",
+      "value": "हाँ"
+    },
+    {
+      "key": "button_no",
+      "value": "नहीं, खेलते रहेंगे"
+    },
+    {
+      "key": "label_times_up",
+      "value": "समय समाप्त हुआ।"
+    },
+    {
+      "key": "message_times_up",
+      "value": "आप दिए गए समय में सारे प्रश्नों का उत्तर नहीं दे पाए। चिंता मत करिये, अगला क्विज खेलिए और अपनी गति बढ़ाइए।"
+    },
+    {
+      "key": "button_play_next_quiz",
+      "value": "अगला क्विज खेलें"
+    },
+    {
+      "key": "label_next_quiz_detail",
+      "value": "%1$d प्रश्न       ·    %2$d मिनट"
+    },
+    {
+      "key": "label_next_quiz",
+      "value": "अगला क्विज"
+    }
+  ],
+  "quiz_play_question_text": [
+    {
+      "key": "label_select_multiple",
+      "value": "आप एक से अधिक जवाब का चयन कर सकते"
+    }
+  ],
+  "quiz_play_question_image": [
+    {
+      "key": "label_select_multiple",
+      "value": "आप एक से अधिक जवाब का चयन कर सकते"
+    }
+  ],
+  "quiz_result": [
+    {
+      "key": "label_congratulations",
+      "value": "बधाई हो %1$s!"
+    },
+    {
+      "key": "label_failure",
+      "value": "उह ओह! %1$s!"
+    },
+    {
+      "key": "label_your_score",
+      "value": "आपका स्कोर"
+    },
+    {
+      "key": "label_score_count",
+      "value": "%1$d/%2$d"
+    },
+    {
+      "key": "label_answer_correct",
+      "value": "उत्तर सही हैं"
+    },
+    {
+      "key": "label_performed_better",
+      "value": "%1$s better performed than Workex Quiz players."
+    },
+    {
+      "key": "label_not_satisfied",
+      "value": "अपने प्रदर्शन से संतुष्ट नहीं?"
+    },
+    {
+      "key": "label_share_quiz",
+      "value": "क्विज शेयर करें"
+    },
+    {
+      "key": "label_play_next_quiz",
+      "value": "अगला क्विज खेलें"
+    },
+    {
+      "key": "label_play_again",
+      "value": "फिर से खेलें"
+    },
+    {
+      "key": "message_sharing_quiz",
+      "value": "कृपया प्रतीक्षा करें, हम आपके पसंदीदा क्विज को शेयर कर रहे हैं...."
+    }
+  ],
+  "quiz_list": [
+    {
+      "key": "title_all_quiz",
+      "value": "सारे क्विज"
+    },
+    {
+      "key": "label_quiz_count",
+      "value": "%1$d क्विज़"
+    },
+    {
+      "key": "error_no_quiz_found",
+      "value": "क्विज़ लोड करने में असमर्थ!"
+    },
+    {
+      "key": "label_played",
+      "value": "%1$d खेले हुए"
+    }
+  ],
+  "billing_detail": [
+    {
+      "key": "label_add_gst_details",
+      "value": "जीएसटी विवरण जोड़ें"
+    },
+    {
+      "key": "hint_gst_number",
+      "value": "जीएसटी नंबर"
+    },
+    {
+      "key": "label_not_gst_registered",
+      "value": "मैं जीएसटी पंजीकृत नहीं हूँ"
+    },
+    {
+      "key": "hint_state",
+      "value": "राज्य"
+    },
+    {
+      "key": "hint_address",
+      "value": "पता"
+    },
+    {
+      "key": "hint_gst_email",
+      "value": "ईमेल"
+    },
+    {
+      "key": "button_gst_save",
+      "value": "सेव करें"
+    },
+    {
+      "key": "label_tax_detail",
+      "value": "कर विवरण"
+    },
+    {
+      "key": "label_save",
+      "value": "सेव करें"
+    },
+    {
+      "key": "label_update",
+      "value": "अपडेट करें"
+    },
+    {
+      "key": "message_gst_saved_successfully",
+      "value": "जीएसटी विवरण सफलतापूर्वक सेव हो गया।"
+    },
+    {
+      "key": "error_enter_gst",
+      "value": "जीएसटी नंबर दर्ज करें!"
+    },
+    {
+      "key": "error_select_state",
+      "value": "राज्य का चयन करें!"
+    },
+    {
+      "key": "error_enter_address",
+      "value": "कृपया पता दर्ज करें!"
+    },
+    {
+      "key": "error_enter_your_email",
+      "value": "ईमेल दर्ज करें!"
+    },
+    {
+      "key": "error_enter_valid_gst",
+      "value": "वैध जीएसटी नंबर दर्ज करें!"
+    },
+    {
+      "key": "error_select_valid_state",
+      "value": "मान्य राज्य का नाम दर्ज करें!"
+    },
+    {
+      "key": "error_enter_valid_address",
+      "value": "कृपया विस्तृत पता डालें!"
+    },
+    {
+      "key": "error_enter_valid_email",
+      "value": "कृपया वैध ईमेल दर्ज़ करें!"
+    },
+    {
+      "key": "message_add_tax_detail",
+      "value": "सही टैक्स इनवॉइस के लिए अपना जीएसटी विवरण डालें।"
+    }
+  ],
+  "language_selection": [
+    {
+      "key": "button_next",
+      "value": "आगे बढ़ें"
+    },
+    {
+      "key": "error_select_language",
+      "value": "कृपया एक भाषा चुनें!"
+    }
+  ],
+  "role_selection": [
+    {
+      "key": "label_change_language",
+      "value": "<![CDATA[Change Language: <font color=\"#F25F79\">%1$s</font>]]>"
+    },
+    {
+      "key": "message_recruiter",
+      "value": "नौकरी पोस्ट करें, आवेदकों को कॉल करें, उन्हें शॉर्टलिस्ट करें और नियुक्त करें"
+    },
+    {
+      "key": "button_recruiter",
+      "value": "नियुक्त करें"
+    },
+    {
+      "key": "message_candidate",
+      "value": "आपके कार्य अनुभव, हुनर और इंट्रेस्ट्स के लिए नौकरियां"
+    },
+    {
+      "key": "button_candidate",
+      "value": "नौकरी खोजें"
+    }
+  ],
+  "change_language": [
+    {
+      "key": "label_change_language_default",
+      "value": "Change Language"
+    },
+    {
+      "key": "button_set_language",
+      "value": "भाषा सेट करें"
+    },
+    {
+      "key": "title_choose_language",
+      "value": "अपनी पसंदीदा भाषा चुनें"
+    },
+    {
+      "key": "label_available_in",
+      "value": "अब 10 अलग-अलग भाषाओं पर वर्कएक्स उपलब्ध है"
+    }
+  ],
+  "refer_earn": [
+    {
+      "key": "label_refer_earn",
+      "value": "रेफ़र करें और जीतें"
+    },
+    {
+      "key": "label_edit",
+      "value": "एडिट करें"
+    },
+    {
+      "key": "label_share_now",
+      "value": "शेयर करें"
+    },
+    {
+      "key": "label_upi_details",
+      "value": "UPI डिटेल"
+    },
+    {
+      "key": "label_total_rewards",
+      "value": "कुल इनाम"
+    },
+    {
+      "key": "label_rupee_symbol",
+      "value": "\u20B9%1$s"
+    },
+    {
+      "key": "label_plus_sign",
+      "value": "+"
+    },
+    {
+      "key": "label_message_refer",
+      "value": "\"शेयर करें\" बटन का इस्तेमाल कर के अपने मित्रों के साथ हमारी app शेयर करें और 300 INR तक UPI में कैशबैक और 150 तक  फ्री क्रेडिट्स जीतें"
+    },
+    {
+      "key": "label_refer_code",
+      "value": "आपका रेफरल कोड"
+    },
+    {
+      "key": "label_watch_video",
+      "value": "और जानने के लिए वीडियो देखें!"
+    },
+    {
+      "key": "message_watch_video",
+      "value": "जानिये की कैसे अनिल - जो की एक स्मार्ट वर्कस नियोक्ता हैं - ने अपनी हायरिंग को पहले से और सस्ता किया।"
+    },
+    {
+      "key": "label_how_works",
+      "value": "कैसे काम करता है"
+    },
+    {
+      "key": "label_referrals",
+      "value": "रेफरल"
+    },
+    {
+      "key": "label_reward",
+      "value": "इनाम"
+    },
+    {
+      "key": "error_youtube_player",
+      "value": "YouTubePlayer को शुरू करने में दिक्कत आयी। (%1$s)"
+    },
+    {
+      "key": "label_add_upi",
+      "value": "+UPI डिटेल डालें"
+    },
+    {
+      "key": "label_cashback",
+      "value": "कैशबैक"
+    },
+    {
+      "key": "label_credit",
+      "value": "क्रेडिट"
+    },
+    {
+      "key": "button_add_upi",
+      "value": "UPI डालें"
+    },
+    {
+      "key": "button_remind_recruiter",
+      "value": "नियोक्ता को याद दिलाएं"
+    },
+    {
+      "key": "label_rs_amount",
+      "value": "रु. %1$s"
+    },
+    {
+      "key": "label_upto_rs_amount",
+      "value": "रु. %1$s तक"
+    },
+    {
+      "key": "label_referred_by",
+      "value": "Referred By"
+    }
+  ],
+  "add_upi": [
+    {
+      "key": "title",
+      "value": "UPI डालें"
+    },
+    {
+      "key": "desc",
+      "value": "अपने किसी भी UPI app से UPI ईद (उदा. anilk@okicici) डालें"
+    },
+    {
+      "key": "desc_condition",
+      "value": "UPI ID बाद में नहीं बदल सकते। कृपया ध्यान से रजिस्टर करें।"
+    },
+    {
+      "key": "hint",
+      "value": "UPI डालें"
+    },
+    {
+      "key": "success_upi",
+      "value": "%1$s की UPI डिटेल"
+    },
+    {
+      "key": "button_verify",
+      "value": "वेरीफाई करें"
+    },
+    {
+      "key": "button_save",
+      "value": "सेव करें"
+    },
+    {
+      "key": "error",
+      "value": "UPI खली नहीं हो सकता"
+    },
+    {
+      "key": "invalid",
+      "value": "वैध UPI ID डालें"
+    }
+  ],
+  "add_referral_code": [
+    {
+      "key": "title",
+      "value": "रेफरल कोड डालें"
+    },
+    {
+      "key": "desc",
+      "value": "यह वो कोड है जो आपके कांटेक्ट ने शेयर किया आपको Workex पे रेफ़र करते समय"
+    },
+    {
+      "key": "hint",
+      "value": "रेफरल कोड"
+    },
+    {
+      "key": "button_verify",
+      "value": "वेरीफाई करें"
+    },
+    {
+      "key": "button_save",
+      "value": "सेव करें"
+    },
+    {
+      "key": "error",
+      "value": "रेफरल कोड खली नहीं हो सकता"
+    },
+    {
+      "key": "invalid",
+      "value": "कृपया वैध रेफरल कोड डालें"
+    }
+  ]
+}

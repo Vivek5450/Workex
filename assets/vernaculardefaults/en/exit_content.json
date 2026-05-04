@@ -1,0 +1,634 @@
+{
+  "common_data": [
+    {
+      "key": "generic_error_message",
+      "value": "Something went wrong! Please try again."
+    },
+    {
+      "key": "error_message_check_internet_connectivity",
+      "value": "Please check the internet connectivity!"
+    },
+    {
+      "key": "message_loading_wait",
+      "value": "Loading, please wait…"
+    }
+  ],
+  "array_staff_resignation_works": [
+    {
+      "key": "item_1",
+      "value": "Send resignation request by specifying last working date",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_calendar.png"
+    },
+    {
+      "key": "item_2",
+      "value": "Your resignation gets initiated or completed once manager approves",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_tick.png"
+    },
+    {
+      "key": "item_3",
+      "value": "After last working date, you can login again to find jobs on Workex",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_search_job.png"
+    }
+  ],
+  "array_staff_exit": [
+    {
+      "key": "item_1",
+      "value": "Specify the last working date and F&F (full n final) date",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_card.png"
+    },
+    {
+      "key": "item_2",
+      "value": "No attendance by staff after last working date",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_calendar.png"
+    },
+    {
+      "key": "item_3",
+      "value": "Clear all your salary dues by F&F date",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_clear.png"
+    },
+    {
+      "key": "item_4",
+      "value": "Even manage exit for employees who have already left",
+      "desc": "https://storage.googleapis.com/nakula/ic_emp_exit.png"
+    }
+  ],
+  "array_exit_reason_employee": [
+    {
+      "key": "CAREER_CHANGE",
+      "value": "Career Change"
+    },
+    {
+      "key": "GROWTH",
+      "value": "Growth"
+    },
+    {
+      "key": "HEALTH_REASON",
+      "value": "Health Issue"
+    },
+    {
+      "key": "OTHER",
+      "value": "OTHER"
+    }
+  ],
+  "apply_resignation": [
+    {
+      "key": "title_resignation",
+      "value": "Resignation"
+    },
+    {
+      "key": "label_how_it_works",
+      "value": "How It Works?"
+    },
+    {
+      "key": "button_apply_resignation",
+      "value": "Apply For Resignation"
+    }
+  ],
+  "current_employment": [
+    {
+      "key": "title_current_employment",
+      "value": "Current Employment"
+    },
+    {
+      "key": "label_type_salary",
+      "value": "%1$s Salary"
+    },
+    {
+      "key": "label_rupee_salary",
+      "value": "₹ %1$s"
+    },
+    {
+      "key": "label_joining_date",
+      "value": "Joining Date"
+    },
+    {
+      "key": "label_manager",
+      "value": "Manager"
+    },
+    {
+      "key": "label_location",
+      "value": "Location"
+    },
+    {
+      "key": "label_department",
+      "value": "Department"
+    },
+    {
+      "key": "label_emp_code",
+      "value": "Employee Code"
+    },
+    {
+      "key": "button_apply_resignation",
+      "value": "Apply For Resignation"
+    },
+    {
+      "key": "button_apply_resignation_desc",
+      "value": "Send resignation request to manager"
+    },
+    {
+      "key": "label_resignation_status",
+      "value": "Resignation Status (%1$s)"
+    },
+    {
+      "key": "label_resignation_status_desc",
+      "value": "Lorem ipsum is dummy text"
+    },
+    {
+      "key": "label_applied_resignation",
+      "value": "Applied for Resignation Successfully"
+    },
+    {
+      "key": "label_resignation_accepted",
+      "value": "Resignation Accepted"
+    },
+    {
+      "key": "label_resignation_rejected",
+      "value": "Resignation Rejected"
+    },
+    {
+      "key": "label_exit_status",
+      "value": "Exit Status (%1$s)"
+    },
+    {
+      "key": "label_exit_initiated_manager",
+      "value": "Manager has Initiated Exit Process"
+    },
+    {
+      "key": "label_exit_completed",
+      "value": "Exit Completed"
+    },
+    {
+      "key": "label_exit_cancelled",
+      "value": "Exit Cancelled"
+    },
+    {
+      "key": "label_last_date",
+      "value": "Last working day: %1$s"
+    },
+    {
+      "key": "label_ff_date",
+      "value": "F&F Date: %1$s"
+    },
+    {
+      "key": "label_requested",
+      "value": "APPLIED"
+    },
+    {
+      "key": "label_accepted",
+      "value": "ACCEPTED"
+    },
+    {
+      "key": "label_rejected",
+      "value": "REJECTED"
+    },
+    {
+      "key": "label_initiated",
+      "value": "INITIATED"
+    },
+    {
+      "key": "label_cancelled",
+      "value": "CANCELLED"
+    },
+    {
+      "key": "label_completed",
+      "value": "COMPLETED"
+    },
+    {
+      "key": "label_employment_history_title",
+      "value": "Employment Details"
+    },
+    {
+      "key": "label_employment_history_sub_title",
+      "value": "View salary details and Download payslips"
+    },
+    {
+      "key": "label_employment_history_error",
+      "value": "We have not found any Work History at WorkEx Platform"
+    },
+    {
+      "key": "label_crn_code",
+      "value": "Your CRN Code"
+    },
+    {
+      "key": "label_branch",
+      "value": "Branch"
+    },
+    {
+      "key": "label_active",
+      "value": "Active"
+    }
+  ],
+  "staff_search_jobs": [
+    {
+      "key": "title_search_jobs",
+      "value": "Search Jobs"
+    },
+    {
+      "key": "label_search_jobs",
+      "value": "You can not search for jobs at this moment"
+    },
+    {
+      "key": "label_search_jobs_desc",
+      "value": "You can search from thousands of jobs on Workex platform after you have exited your current organization.\n\nPlease apply for resignation below to initiate your exit process or if you have already left. After your manager's approval and last working date, you will be able to login again to find jobs."
+    },
+    {
+      "key": "button_apply_resignation",
+      "value": "Apply For Resignation"
+    },
+    {
+      "key": "button_apply_resignation_desc",
+      "value": "Send resignation request to manager"
+    }
+  ],
+  "staff_resignation": [
+    {
+      "key": "title_apply_resignation",
+      "value": "Apply For Resignation"
+    },
+    {
+      "key": "label_apply_resignation_desc",
+      "value": "Send your resignation request to your manager. After his/her approval and last working date, you can start finding jobs on Workex."
+    },
+    {
+      "key": "hint_choose_reason",
+      "value": "Choose a Reason"
+    },
+    {
+      "key": "hint_last_date",
+      "value": "Your Last Working Day"
+    },
+    {
+      "key": "button_submit",
+      "value": "Submit"
+    },
+    {
+      "key": "title_last_date",
+      "value": "Select Last Date"
+    },
+    {
+      "key": "title_last_date",
+      "value": "Select Last Date"
+    },
+    {
+      "key": "error_select_reason",
+      "value": "Please select a resignation reason!"
+    },
+    {
+      "key": "error_select_valid_reason",
+      "value": "Please select a valid resignation reason from given options only!"
+    },
+    {
+      "key": "error_select_last_date",
+      "value": "Please select your last working day!"
+    },
+    {
+      "key": "message_resignation_initiated_success",
+      "value": "Your resignation request is submitted successfully."
+    }
+  ],
+  "pending_requests": [
+    {
+      "key": "title_pending_requests",
+      "value": "Pending Requests"
+    },
+    {
+      "key": "label_resignation_applied",
+      "value": "%1$s applied for resignation"
+    },
+    {
+      "key": "label_resignation_applied_desc",
+      "value": "Approve / Reject resignation status to initiate or complete the exit process of your employee."
+    },
+    {
+      "key": "label_resignation_rejected_desc",
+      "value": "You have rejected their resignation request, You can re-initiate the process from staff detail page."
+    },
+    {
+      "key": "button_see_details",
+      "value": "See Details"
+    },
+    {
+      "key": "button_reject",
+      "value": "Reject"
+    },
+    {
+      "key": "button_accept",
+      "value": "Accept"
+    },
+    {
+      "key": "label_exit_reject",
+      "value": "Reject Resignation"
+    },
+    {
+      "key": "label_exit_reject_desc",
+      "value": "Are you sure? you want to reject %1$s's Resignation request!"
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No"
+    },
+    {
+      "key": "label_all_request_clear",
+      "value": "No Request Left"
+    },
+    {
+      "key": "label_all_request_clear_desc",
+      "value": "You have taken actions on all resignation requests, Thank you!"
+    },
+    {
+      "key": "button_ok",
+      "value": "Okay"
+    }
+  ],
+  "initiate_exit": [
+    {
+      "key": "title_initiate_exit",
+      "value": "Initiate Exit"
+    },
+    {
+      "key": "label_how_it_works",
+      "value": "How It Works?"
+    },
+    {
+      "key": "button_staff_exit",
+      "value": "Staff Exit"
+    },
+    {
+      "key": "label_last_working_day",
+      "value": "Last Working Day"
+    },
+    {
+      "key": "label_ff_day",
+      "value": "F&F Date"
+    },
+    {
+      "key": "label_cancel_exit",
+      "value": "Are you sure?"
+    },
+    {
+      "key": "label_cancel_exit_desc",
+      "value": "By cancelling the exit process, the employee will continue working with your company. Are you sure you want to cancel the exit?"
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No"
+    }
+  ],
+  "add_exit_details": [
+    {
+      "key": "title_add_exit_details",
+      "value": "Add Exit Details"
+    },
+    {
+      "key": "title_add_exit_review",
+      "value": "Final Exit Review"
+    },
+    {
+      "key": "title_add_confirm_to_delete",
+      "value": "Confirm to Delete Details"
+    },
+    {
+      "key": "button_done",
+      "value": "Done"
+    },
+    {
+      "key": "button_next",
+      "value": "Next"
+    },
+    {
+      "key": "button_confirm_delete",
+      "value": "Confirm & Delete"
+    },
+    {
+      "key": "label_exit_successfully",
+      "value": "Employee exit completed successfully."
+    },
+    {
+      "key": "label_exit_successfully_desc",
+      "value": "1) You can still view the staff details\n2) Now your staff can not mark attendance\n3) You will not be able to change their attendance\n4) You will not be able to add any salary component"
+    },
+    {
+      "key": "button_ok",
+      "value": "OK"
+    },
+    {
+      "key": "label_exit_confirm_delete",
+      "value": "Please note: By performing this action, you are confirming to delete all the salary components added and attendance marked after last working date."
+    },
+    {
+      "key": "button_cancel",
+      "value": "Cancel"
+    }
+  ],
+  "add_exit_details_fragment": [
+    {
+      "key": "hint_choose_reason",
+      "value": "Choose a Reason"
+    },
+    {
+      "key": "hint_last_date",
+      "value": "Last Working Day"
+    },
+    {
+      "key": "hint_ff_date",
+      "value": "F&F Date"
+    },{
+      "key": "error_select_reason",
+      "value": "Please select a exit reason!"
+    },
+    {
+      "key": "error_select_valid_reason",
+      "value": "Please select a valid exit reason from given options only!"
+    },
+    {
+      "key": "title_last_date",
+      "value": "Select Last Working Date"
+    },
+    {
+      "key": "title_ff_date",
+      "value": "Select F&F Date"
+    },
+    {
+      "key": "label_ff_reset",
+      "value": "F&F Date is changed!"
+    },
+    {
+      "key": "label_ff_reset_desc",
+      "value": "F&F Date can only be after last working date, please recheck F&F Date!"
+    },
+    {
+      "key": "button_ok",
+      "value": "Okay"
+    }
+  ],
+  "staff_exit_review": [
+    {
+      "key": "label_exit_review",
+      "value": "Rate/Review before exit"
+    },
+    {
+      "key": "label_staff_name_designation",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "key": "label_exit_review_desc",
+      "value": "Take a moment to rate and review this employee as this would be helpful for them in their subsequent employments"
+    }
+  ],
+  "staff_exit_past_details": [
+    {
+      "key": "label_staff_name",
+      "value": "Staff Name"
+    },
+    {
+      "key": "label_application_date",
+      "value": "Application Date: %1$s"
+    },
+    {
+      "key": "label_last_date",
+      "value": "Last working day: %1$s"
+    },
+    {
+      "key": "label_ff_date",
+      "value": "F&F Date: %1$s"
+    },
+    {
+      "key": "label_exit_note",
+      "value": "Please note: Salary components listed below  have been added after the last working date and these will need to be resolved before staff exit is accepted"
+    },
+    {
+      "key": "label_attendance_history",
+      "value": "Attendance registered after last working day"
+    },
+    {
+      "key": "button_load_more",
+      "value": "Load more"
+    },
+    {
+      "key": "label_payment_history",
+      "value": "Salary components added after last working day"
+    },
+    {
+      "key": "label_rupee_amount",
+      "value": "\u20B9 %1$d"
+    },
+    {
+      "key": "label_over_time_added",
+      "value": "Overtime Added"
+    },
+    {
+      "key": "label_late_fine_deducted",
+      "value": "Late-fine Deducted"
+    },
+    {
+      "key": "label_amount_added",
+      "value": "Amount Added"
+    },
+    {
+      "key": "label_allowance_added",
+      "value": "Allowance Added"
+    },
+    {
+      "key": "label_bonus_added",
+      "value": "Bonus Added"
+    },
+    {
+      "key": "label_general_deducted",
+      "value": "General Deducted"
+    },
+    {
+      "key": "label_pf_deducted",
+      "value": "PF Deducted"
+    },
+    {
+      "key": "label_esi_deducted",
+      "value": "ESI Deducted"
+    },
+    {
+      "key": "label_advance_deducted",
+      "value": "Advance Deducted"
+    },
+    {
+      "key": "label_other_deducted",
+      "value": "Other Deducted"
+    },
+    {
+      "key": "label_lwf_deducted",
+      "value": "LWF Deducted"
+    },
+    {
+      "key": "label_pt_deducted",
+      "value": "PT Deducted"
+    },
+    {
+      "key": "label_income_tax_deducted",
+      "value": "Income Tax Deducted"
+    },
+    {
+      "key": "label_amount_deducted",
+      "value": "Amount Deducted"
+    }
+  ],
+  "update_exit": [
+    {
+      "key": "title_update_exit",
+      "value": "Update Exit"
+    },
+    {
+      "key": "label_exit_requested",
+      "value": "EXIT REQUESTED"
+    },
+    {
+      "key": "label_exit_denied",
+      "value": "EXIT DENIED"
+    },
+    {
+      "key": "label_exit_initiated",
+      "value": "EXIT INITIATED"
+    },
+    {
+      "key": "label_last_working_day",
+      "value": "Last Working Day"
+    },
+    {
+      "key": "label_ff_day",
+      "value": "F&F Date"
+    },
+    {
+      "key": "button_edit_exit",
+      "value": "Edit exit details"
+    },
+    {
+      "key": "button_cancel_exit",
+      "value": "Cancel exit process"
+    },
+    {
+      "key": "label_exit_cancel",
+      "value": "Cancel Exit"
+    },
+    {
+      "key": "label_exit_cancel_desc",
+      "value": "Are you sure? you want to cancel %1$s's exit process!"
+    },
+    {
+      "key": "button_yes",
+      "value": "Yes"
+    },
+    {
+      "key": "button_no",
+      "value": "No"
+    },
+    {
+      "key": "message_exit_cancelled",
+      "value": "Exit process is cancelled successfully."
+    }
+  ]
+}
